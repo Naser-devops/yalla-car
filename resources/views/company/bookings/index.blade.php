@@ -1,0 +1,2 @@
+@extends('layouts.company')
+@section('content')<div class="container page-space"><h1>الحجوزات / Bookings</h1><section data-bookings data-role="{{ auth()->user()->role->value }}"><p role="status"></p><div data-list class="stack"></div></section></div>@endsection

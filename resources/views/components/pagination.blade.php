@@ -1,0 +1,1 @@
+<nav class="pagination" aria-label="Pagination"><button type="button" class="button outline" disabled><span data-i18n="page.prev">السابق</span></button><span data-i18n="page.none">لا توجد صفحات نتائج</span><button type="button" class="button outline" disabled><span data-i18n="page.next">التالي</span></button></nav>

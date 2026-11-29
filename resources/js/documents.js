@@ -1,0 +1,9 @@
+import {api,element,label} from './api.js';
+document.querySelectorAll('[data-documents]').forEach(root=>{
+ const form=root.querySelector('form'), list=root.querySelector('[data-list]'), output=root.querySelector('[role=status]');
+ const kind=root.dataset.documents;
+ const parent=()=>root.querySelector('[name=parent_id]').value;
+ async function load(){try{const result=await api(`/api/v1/${kind}/${parent()}/documents`);list.replaceChildren();for(const doc of result.data){const row=element('div','',{className:'panel'});row.append(element('p',`${doc.id} · ${doc.type} · ${doc.status} · ${doc.expires_at||'—'}${doc.superseded_at?' · replaced':''}`));row.append(element('a',label('Download','تنزيل'),{href:`/api/v1/documents/${kind}/${doc.id}/file`,className:'button outline'}));if(root.dataset.review==='true'&&!doc.superseded_at){for(const status of ['verified','rejected']){const button=element('button',status,{type:'button',className:'button outline'});button.onclick=async()=>{const reason=status==='rejected'?prompt(label('Rejection reason','سبب الرفض')):null;if(status==='rejected'&&!reason)return;try{await api(`/api/v1/documents/${kind}/${doc.id}`,{method:'PATCH',body:{status,rejection_reason:reason}});await load();}catch(e){output.textContent=e.message;}};row.append(button);}}list.append(row);}output.textContent=result.data.length?'':label('No documents.','لا توجد وثائق.');}catch(e){output.textContent=e.message;}}
+ root.querySelector('[data-load]').onclick=load;
+ form.addEventListener('submit',async e=>{e.preventDefault();const button=form.querySelector('[type=submit]');button.disabled=true;try{await api(`/api/v1/${kind}/${parent()}/documents`,{method:'POST',body:new FormData(form)});form.reset();await load();}catch(error){output.textContent=error.message;}finally{button.disabled=false;}});
+});

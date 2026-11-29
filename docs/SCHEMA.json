@@ -1,0 +1,2328 @@
+{
+    "activity_logs": [
+        {
+            "COLUMN_NAME": "id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "user_id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "action",
+            "COLUMN_TYPE": "varchar(100)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "subject_type",
+            "COLUMN_TYPE": "varchar(100)",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "subject_id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "description",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "metadata",
+            "COLUMN_TYPE": "longtext",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "ip_address",
+            "COLUMN_TYPE": "varchar(45)",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "user_agent",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "created_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "current_timestamp()",
+            "COLUMN_KEY": "MUL"
+        }
+    ],
+    "bookings": [
+        {
+            "COLUMN_NAME": "id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "booking_reference",
+            "COLUMN_TYPE": "varchar(50)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "UNI"
+        },
+        {
+            "COLUMN_NAME": "user_id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "car_id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "company_agreement_id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "driver_name",
+            "COLUMN_TYPE": "varchar(150)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "driver_email",
+            "COLUMN_TYPE": "varchar(255)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "driver_phone",
+            "COLUMN_TYPE": "varchar(25)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "driver_license_number",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "pickup_city",
+            "COLUMN_TYPE": "varchar(100)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "pickup_location",
+            "COLUMN_TYPE": "varchar(255)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "start_at",
+            "COLUMN_TYPE": "datetime",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "end_at",
+            "COLUMN_TYPE": "datetime",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "rental_days",
+            "COLUMN_TYPE": "int(10) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "turnover_minutes",
+            "COLUMN_TYPE": "smallint(5) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "120",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "daily_price",
+            "COLUMN_TYPE": "decimal(12,3)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "rental_amount",
+            "COLUMN_TYPE": "decimal(12,3)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "insurance_amount",
+            "COLUMN_TYPE": "decimal(12,3)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "0.000",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "insurance_excess",
+            "COLUMN_TYPE": "decimal(12,3)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "fees_amount",
+            "COLUMN_TYPE": "decimal(12,3)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "0.000",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "deposit_amount",
+            "COLUMN_TYPE": "decimal(12,3)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "total_price",
+            "COLUMN_TYPE": "decimal(12,3)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "commission_rate",
+            "COLUMN_TYPE": "decimal(5,2)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "commission_amount",
+            "COLUMN_TYPE": "decimal(12,3)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "currency",
+            "COLUMN_TYPE": "char(3)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "'JOD'",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "enum('pending','awaiting_payment','confirmed','active','completed','rejected','cancelled','expired','no_show')",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "'pending'",
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "approved_by",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "approved_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "confirmed_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "rejected_by",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "rejected_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "rejection_reason",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "expires_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "cancelled_by",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "cancelled_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "cancellation_reason",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "cancellation_fee",
+            "COLUMN_TYPE": "decimal(12,3)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "0.000",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "picked_up_at",
+            "COLUMN_TYPE": "datetime",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "returned_at",
+            "COLUMN_TYPE": "datetime",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "terms_version",
+            "COLUMN_TYPE": "varchar(50)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "terms_accepted_at",
+            "COLUMN_TYPE": "datetime",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "rental_terms_snapshot",
+            "COLUMN_TYPE": "longtext",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "created_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "updated_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        }
+    ],
+    "booking_inspections": [
+        {
+            "COLUMN_NAME": "id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "booking_id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "created_by",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "type",
+            "COLUMN_TYPE": "enum('pickup','return')",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "odometer_km",
+            "COLUMN_TYPE": "int(10) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "fuel_level",
+            "COLUMN_TYPE": "tinyint(3) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "condition_notes",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "damage_description",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "enum('draft','submitted','confirmed','disputed')",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "'draft'",
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "inspected_at",
+            "COLUMN_TYPE": "datetime",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "customer_confirmed_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "company_confirmed_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "reviewed_by",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "reviewed_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "review_notes",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "created_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "updated_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        }
+    ],
+    "booking_status_histories": [
+        {
+            "COLUMN_NAME": "id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "booking_id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "changed_by",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "from_status",
+            "COLUMN_TYPE": "varchar(30)",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "to_status",
+            "COLUMN_TYPE": "varchar(30)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "reason",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "created_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "current_timestamp()",
+            "COLUMN_KEY": ""
+        }
+    ],
+    "cache": [
+        {
+            "COLUMN_NAME": "key",
+            "COLUMN_TYPE": "varchar(255)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "value",
+            "COLUMN_TYPE": "mediumtext",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "expiration",
+            "COLUMN_TYPE": "int(11)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        }
+    ],
+    "cache_locks": [
+        {
+            "COLUMN_NAME": "key",
+            "COLUMN_TYPE": "varchar(255)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "owner",
+            "COLUMN_TYPE": "varchar(255)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "expiration",
+            "COLUMN_TYPE": "int(11)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        }
+    ],
+    "cars": [
+        {
+            "COLUMN_NAME": "id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "company_id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "brand",
+            "COLUMN_TYPE": "varchar(100)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "model",
+            "COLUMN_TYPE": "varchar(100)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "year",
+            "COLUMN_TYPE": "smallint(5) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "registration_number",
+            "COLUMN_TYPE": "varchar(50)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "UNI"
+        },
+        {
+            "COLUMN_NAME": "category",
+            "COLUMN_TYPE": "enum('economy','family','suv','luxury')",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "transmission",
+            "COLUMN_TYPE": "enum('automatic','manual')",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "fuel_type",
+            "COLUMN_TYPE": "enum('petrol','diesel','hybrid','electric')",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "seats",
+            "COLUMN_TYPE": "tinyint(3) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "daily_price",
+            "COLUMN_TYPE": "decimal(12,3)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "deposit_amount",
+            "COLUMN_TYPE": "decimal(12,3)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "insurance_description",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "insurance_excess",
+            "COLUMN_TYPE": "decimal(12,3)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "mandatory_fee",
+            "COLUMN_TYPE": "decimal(12,3)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "mileage_limit",
+            "COLUMN_TYPE": "int(10) unsigned",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "fuel_policy",
+            "COLUMN_TYPE": "varchar(100)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "cancellation_policy",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "pickup_city",
+            "COLUMN_TYPE": "varchar(100)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "pickup_location",
+            "COLUMN_TYPE": "varchar(255)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "description",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "enum('active','inactive','maintenance')",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "'inactive'",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "verification_status",
+            "COLUMN_TYPE": "enum('pending','verified','rejected')",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "'pending'",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "created_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "updated_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "deleted_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        }
+    ],
+    "car_documents": [
+        {
+            "COLUMN_NAME": "id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "car_id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "type",
+            "COLUMN_TYPE": "enum('vehicle_registration','insurance_policy')",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "document_number",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "file_path",
+            "COLUMN_TYPE": "varchar(500)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "mime_type",
+            "COLUMN_TYPE": "varchar(100)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "file_size",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "issued_at",
+            "COLUMN_TYPE": "date",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "expires_at",
+            "COLUMN_TYPE": "date",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "enum('pending','verified','rejected')",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "'pending'",
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "reviewed_by",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "reviewed_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "rejection_reason",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "superseded_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "created_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "updated_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        }
+    ],
+    "car_feature": [
+        {
+            "COLUMN_NAME": "car_id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "feature_id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        }
+    ],
+    "car_images": [
+        {
+            "COLUMN_NAME": "id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "car_id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "path",
+            "COLUMN_TYPE": "varchar(500)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "image_type",
+            "COLUMN_TYPE": "varchar(30)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "position",
+            "COLUMN_TYPE": "smallint(5) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "alt_text",
+            "COLUMN_TYPE": "varchar(255)",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "created_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "updated_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        }
+    ],
+    "car_unavailabilities": [
+        {
+            "COLUMN_NAME": "id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "car_id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "created_by",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "start_at",
+            "COLUMN_TYPE": "datetime",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "end_at",
+            "COLUMN_TYPE": "datetime",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "type",
+            "COLUMN_TYPE": "enum('maintenance','manual_block','external_booking')",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "reason",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "created_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "updated_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        }
+    ],
+    "companies": [
+        {
+            "COLUMN_NAME": "id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "owner_id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "UNI"
+        },
+        {
+            "COLUMN_NAME": "name",
+            "COLUMN_TYPE": "varchar(200)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "registration_number",
+            "COLUMN_TYPE": "varchar(100)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "UNI"
+        },
+        {
+            "COLUMN_NAME": "founded_year",
+            "COLUMN_TYPE": "smallint(5) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "declared_fleet_size",
+            "COLUMN_TYPE": "int(10) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "email",
+            "COLUMN_TYPE": "varchar(255)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "phone",
+            "COLUMN_TYPE": "varchar(25)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "city",
+            "COLUMN_TYPE": "varchar(100)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "address",
+            "COLUMN_TYPE": "varchar(255)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "description",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "enum('pending','approved','rejected','suspended','archived')",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "'pending'",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "approved_by",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "approved_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "rejection_reason",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "suspended_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "created_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "updated_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "deleted_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "offered_commission_rate",
+            "COLUMN_TYPE": "decimal(5,2)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "10.00",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "offered_agreement_version",
+            "COLUMN_TYPE": "varchar(50)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "'academic-2026-1'",
+            "COLUMN_KEY": ""
+        }
+    ],
+    "company_agreements": [
+        {
+            "COLUMN_NAME": "id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "company_id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "accepted_by",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "agreement_version",
+            "COLUMN_TYPE": "varchar(50)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "commission_rate",
+            "COLUMN_TYPE": "decimal(5,2)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "document_path",
+            "COLUMN_TYPE": "varchar(500)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "document_hash",
+            "COLUMN_TYPE": "varchar(64)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "accepted_at",
+            "COLUMN_TYPE": "datetime",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "superseded_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "created_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "updated_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        }
+    ],
+    "company_bank_accounts": [
+        {
+            "COLUMN_NAME": "id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "company_id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "UNI"
+        },
+        {
+            "COLUMN_NAME": "bank_name",
+            "COLUMN_TYPE": "varchar(150)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "account_holder_name",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "iban",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "iban_last_four",
+            "COLUMN_TYPE": "varchar(4)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "enum('pending','verified','rejected')",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "'pending'",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "verified_by",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "verified_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "created_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "updated_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        }
+    ],
+    "company_documents": [
+        {
+            "COLUMN_NAME": "id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "company_id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "type",
+            "COLUMN_TYPE": "enum('company_registration','business_license','transport_license','tax_certificate','signatory_id','authorization_letter','bank_proof')",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "document_number",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "file_path",
+            "COLUMN_TYPE": "varchar(500)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "mime_type",
+            "COLUMN_TYPE": "varchar(100)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "file_size",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "issued_at",
+            "COLUMN_TYPE": "date",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "expires_at",
+            "COLUMN_TYPE": "date",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "enum('pending','verified','rejected')",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "'pending'",
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "reviewed_by",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "reviewed_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "rejection_reason",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "superseded_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "created_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "updated_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        }
+    ],
+    "failed_jobs": [
+        {
+            "COLUMN_NAME": "id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "uuid",
+            "COLUMN_TYPE": "varchar(255)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "UNI"
+        },
+        {
+            "COLUMN_NAME": "connection",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "queue",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "payload",
+            "COLUMN_TYPE": "longtext",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "exception",
+            "COLUMN_TYPE": "longtext",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "failed_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "current_timestamp()",
+            "COLUMN_KEY": ""
+        }
+    ],
+    "features": [
+        {
+            "COLUMN_NAME": "id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "name_en",
+            "COLUMN_TYPE": "varchar(100)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "name_ar",
+            "COLUMN_TYPE": "varchar(100)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "slug",
+            "COLUMN_TYPE": "varchar(100)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "UNI"
+        },
+        {
+            "COLUMN_NAME": "is_active",
+            "COLUMN_TYPE": "tinyint(1)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "1",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "created_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "updated_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        }
+    ],
+    "inspection_images": [
+        {
+            "COLUMN_NAME": "id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "inspection_id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "path",
+            "COLUMN_TYPE": "varchar(500)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "angle",
+            "COLUMN_TYPE": "varchar(30)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "file_hash",
+            "COLUMN_TYPE": "varchar(64)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "captured_at",
+            "COLUMN_TYPE": "datetime",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "uploaded_at",
+            "COLUMN_TYPE": "datetime",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "created_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "updated_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        }
+    ],
+    "jobs": [
+        {
+            "COLUMN_NAME": "id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "queue",
+            "COLUMN_TYPE": "varchar(255)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "payload",
+            "COLUMN_TYPE": "longtext",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "attempts",
+            "COLUMN_TYPE": "tinyint(3) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "reserved_at",
+            "COLUMN_TYPE": "int(10) unsigned",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "available_at",
+            "COLUMN_TYPE": "int(10) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "created_at",
+            "COLUMN_TYPE": "int(10) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        }
+    ],
+    "job_batches": [
+        {
+            "COLUMN_NAME": "id",
+            "COLUMN_TYPE": "varchar(255)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "name",
+            "COLUMN_TYPE": "varchar(255)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "total_jobs",
+            "COLUMN_TYPE": "int(11)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "pending_jobs",
+            "COLUMN_TYPE": "int(11)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "failed_jobs",
+            "COLUMN_TYPE": "int(11)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "failed_job_ids",
+            "COLUMN_TYPE": "longtext",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "options",
+            "COLUMN_TYPE": "mediumtext",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "cancelled_at",
+            "COLUMN_TYPE": "int(11)",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "created_at",
+            "COLUMN_TYPE": "int(11)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "finished_at",
+            "COLUMN_TYPE": "int(11)",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        }
+    ],
+    "migrations": [
+        {
+            "COLUMN_NAME": "id",
+            "COLUMN_TYPE": "int(10) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "migration",
+            "COLUMN_TYPE": "varchar(255)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "batch",
+            "COLUMN_TYPE": "int(11)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        }
+    ],
+    "password_reset_tokens": [
+        {
+            "COLUMN_NAME": "email",
+            "COLUMN_TYPE": "varchar(255)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "token",
+            "COLUMN_TYPE": "varchar(255)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "created_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        }
+    ],
+    "payments": [
+        {
+            "COLUMN_NAME": "id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "booking_id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "payment_reference",
+            "COLUMN_TYPE": "varchar(100)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "UNI"
+        },
+        {
+            "COLUMN_NAME": "provider",
+            "COLUMN_TYPE": "varchar(50)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "provider_transaction_id",
+            "COLUMN_TYPE": "varchar(255)",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "idempotency_key",
+            "COLUMN_TYPE": "varchar(100)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "UNI"
+        },
+        {
+            "COLUMN_NAME": "payment_method",
+            "COLUMN_TYPE": "varchar(30)",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "amount",
+            "COLUMN_TYPE": "decimal(12,3)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "currency",
+            "COLUMN_TYPE": "char(3)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "'JOD'",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "enum('pending','paid','failed','refund_pending','partially_refunded','refunded')",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "'pending'",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "paid_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "failed_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "failure_code",
+            "COLUMN_TYPE": "varchar(100)",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "created_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "updated_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "stripe_checkout_session_id",
+            "COLUMN_TYPE": "varchar(255)",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": "UNI"
+        },
+        {
+            "COLUMN_NAME": "stripe_payment_intent_id",
+            "COLUMN_TYPE": "varchar(255)",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": "UNI"
+        },
+        {
+            "COLUMN_NAME": "checkout_url",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "checkout_expires_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "charge_currency",
+            "COLUMN_TYPE": "char(3)",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "charge_amount_minor",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "conversion_snapshot",
+            "COLUMN_TYPE": "longtext",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        }
+    ],
+    "personal_access_tokens": [
+        {
+            "COLUMN_NAME": "id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "tokenable_type",
+            "COLUMN_TYPE": "varchar(255)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "tokenable_id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "name",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "token",
+            "COLUMN_TYPE": "varchar(64)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "UNI"
+        },
+        {
+            "COLUMN_NAME": "abilities",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "last_used_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "expires_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "created_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "updated_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        }
+    ],
+    "refunds": [
+        {
+            "COLUMN_NAME": "id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "payment_id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "requested_by",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "refund_reference",
+            "COLUMN_TYPE": "varchar(100)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "UNI"
+        },
+        {
+            "COLUMN_NAME": "provider_refund_id",
+            "COLUMN_TYPE": "varchar(255)",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": "UNI"
+        },
+        {
+            "COLUMN_NAME": "idempotency_key",
+            "COLUMN_TYPE": "varchar(100)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "UNI"
+        },
+        {
+            "COLUMN_NAME": "amount",
+            "COLUMN_TYPE": "decimal(12,3)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "reason",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "enum('pending','processing','completed','failed')",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "'pending'",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "initiated_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "processed_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "created_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "updated_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "charge_amount_minor",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        }
+    ],
+    "reviews": [
+        {
+            "COLUMN_NAME": "id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "booking_id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "UNI"
+        },
+        {
+            "COLUMN_NAME": "rating",
+            "COLUMN_TYPE": "tinyint(3) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "comment",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "enum('published','hidden')",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "'published'",
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "created_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "updated_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        }
+    ],
+    "sessions": [
+        {
+            "COLUMN_NAME": "id",
+            "COLUMN_TYPE": "varchar(255)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "user_id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": "MUL"
+        },
+        {
+            "COLUMN_NAME": "ip_address",
+            "COLUMN_TYPE": "varchar(45)",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "user_agent",
+            "COLUMN_TYPE": "text",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "payload",
+            "COLUMN_TYPE": "longtext",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "last_activity",
+            "COLUMN_TYPE": "int(11)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "MUL"
+        }
+    ],
+    "stripe_webhook_events": [
+        {
+            "COLUMN_NAME": "id",
+            "COLUMN_TYPE": "varchar(255)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "type",
+            "COLUMN_TYPE": "varchar(255)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "processed_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "current_timestamp()",
+            "COLUMN_KEY": ""
+        }
+    ],
+    "users": [
+        {
+            "COLUMN_NAME": "id",
+            "COLUMN_TYPE": "bigint(20) unsigned",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "PRI"
+        },
+        {
+            "COLUMN_NAME": "name",
+            "COLUMN_TYPE": "varchar(150)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "email",
+            "COLUMN_TYPE": "varchar(255)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": "UNI"
+        },
+        {
+            "COLUMN_NAME": "phone",
+            "COLUMN_TYPE": "varchar(25)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "email_verified_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "password",
+            "COLUMN_TYPE": "varchar(255)",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": null,
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "role",
+            "COLUMN_TYPE": "enum('admin','company','customer')",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "'customer'",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "enum('active','suspended','inactive')",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "'active'",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "remember_token",
+            "COLUMN_TYPE": "varchar(100)",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "created_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "updated_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        },
+        {
+            "COLUMN_NAME": "deleted_at",
+            "COLUMN_TYPE": "timestamp",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "NULL",
+            "COLUMN_KEY": ""
+        }
+    ]
+}

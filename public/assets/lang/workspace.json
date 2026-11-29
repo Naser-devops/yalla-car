@@ -1,0 +1,5674 @@
+{
+  "2": {
+    "en": "2",
+    "ar": "2"
+  },
+  "4": {
+    "en": "4",
+    "ar": "4"
+  },
+  "5": {
+    "en": "5",
+    "ar": "5"
+  },
+  "7": {
+    "en": "7",
+    "ar": "7"
+  },
+  "name": {
+    "en": "Name",
+    "ar": "الاسم"
+  },
+  "Name": {
+    "en": "Name",
+    "ar": "الاسم"
+  },
+  "الاسم": {
+    "en": "Name",
+    "ar": "الاسم"
+  },
+  "email": {
+    "en": "Email",
+    "ar": "البريد الإلكتروني"
+  },
+  "Email": {
+    "en": "Email",
+    "ar": "البريد الإلكتروني"
+  },
+  "البريد الإلكتروني": {
+    "en": "Email",
+    "ar": "البريد الإلكتروني"
+  },
+  "phone": {
+    "en": "Phone",
+    "ar": "الهاتف"
+  },
+  "Phone": {
+    "en": "Phone",
+    "ar": "رقم الهاتف"
+  },
+  "الهاتف": {
+    "en": "Phone",
+    "ar": "الهاتف"
+  },
+  "password": {
+    "en": "Password",
+    "ar": "كلمة المرور"
+  },
+  "Password": {
+    "en": "Password",
+    "ar": "كلمة المرور"
+  },
+  "كلمة المرور": {
+    "en": "Password",
+    "ar": "كلمة المرور"
+  },
+  "status": {
+    "en": "Status",
+    "ar": "الحالة"
+  },
+  "Status": {
+    "en": "Status",
+    "ar": "الحالة"
+  },
+  "الحالة": {
+    "en": "Status",
+    "ar": "الحالة"
+  },
+  "owner_id": {
+    "en": "Owner ID",
+    "ar": "رقم المالك"
+  },
+  "Owner ID": {
+    "en": "Owner ID",
+    "ar": "رقم المالك"
+  },
+  "رقم المالك": {
+    "en": "Owner ID",
+    "ar": "رقم المالك"
+  },
+  "owner id": {
+    "en": "Owner ID",
+    "ar": "رقم المالك"
+  },
+  "company_id": {
+    "en": "Company ID",
+    "ar": "رقم الشركة"
+  },
+  "Company ID": {
+    "en": "Company ID",
+    "ar": "رقم الشركة"
+  },
+  "رقم الشركة": {
+    "en": "Company ID",
+    "ar": "رقم الشركة"
+  },
+  "company id": {
+    "en": "Company ID",
+    "ar": "رقم الشركة"
+  },
+  "registration_number": {
+    "en": "Registration number",
+    "ar": "رقم التسجيل"
+  },
+  "Registration number": {
+    "en": "Registration number",
+    "ar": "رقم التسجيل"
+  },
+  "رقم التسجيل": {
+    "en": "Registration number",
+    "ar": "رقم التسجيل"
+  },
+  "registration number": {
+    "en": "Registration number",
+    "ar": "رقم التسجيل"
+  },
+  "founded_year": {
+    "en": "Year founded",
+    "ar": "سنة التأسيس"
+  },
+  "Year founded": {
+    "en": "Year founded",
+    "ar": "سنة التأسيس"
+  },
+  "سنة التأسيس": {
+    "en": "Year established",
+    "ar": "سنة التأسيس"
+  },
+  "founded year": {
+    "en": "Year founded",
+    "ar": "سنة التأسيس"
+  },
+  "declared_fleet_size": {
+    "en": "Fleet size",
+    "ar": "عدد سيارات الأسطول"
+  },
+  "Fleet size": {
+    "en": "Fleet size",
+    "ar": "عدد السيارات"
+  },
+  "عدد سيارات الأسطول": {
+    "en": "Fleet size",
+    "ar": "عدد سيارات الأسطول"
+  },
+  "declared fleet size": {
+    "en": "Fleet size",
+    "ar": "عدد سيارات الأسطول"
+  },
+  "city": {
+    "en": "City",
+    "ar": "المدينة"
+  },
+  "City": {
+    "en": "City",
+    "ar": "المدينة"
+  },
+  "المدينة": {
+    "en": "City",
+    "ar": "المدينة"
+  },
+  "address": {
+    "en": "Address",
+    "ar": "العنوان"
+  },
+  "Address": {
+    "en": "Address",
+    "ar": "العنوان"
+  },
+  "العنوان": {
+    "en": "Address",
+    "ar": "العنوان"
+  },
+  "description": {
+    "en": "Description",
+    "ar": "الوصف"
+  },
+  "Description": {
+    "en": "Description",
+    "ar": "الوصف"
+  },
+  "الوصف": {
+    "en": "Description",
+    "ar": "الوصف"
+  },
+  "rejection_reason": {
+    "en": "Rejection reason",
+    "ar": "سبب الرفض"
+  },
+  "Rejection reason": {
+    "en": "Rejection reason",
+    "ar": "سبب الرفض"
+  },
+  "سبب الرفض": {
+    "en": "Rejection reason",
+    "ar": "سبب الرفض"
+  },
+  "rejection reason": {
+    "en": "Rejection reason",
+    "ar": "سبب الرفض"
+  },
+  "brand": {
+    "en": "Brand",
+    "ar": "الماركة"
+  },
+  "Brand": {
+    "en": "Brand",
+    "ar": "الماركة"
+  },
+  "الماركة": {
+    "en": "Brand",
+    "ar": "الماركة"
+  },
+  "model": {
+    "en": "Model",
+    "ar": "الطراز"
+  },
+  "Model": {
+    "en": "Model",
+    "ar": "الموديل"
+  },
+  "الطراز": {
+    "en": "Model",
+    "ar": "الطراز"
+  },
+  "year": {
+    "en": "Year",
+    "ar": "السنة"
+  },
+  "Year": {
+    "en": "Year",
+    "ar": "السنة"
+  },
+  "السنة": {
+    "en": "Year",
+    "ar": "السنة"
+  },
+  "category": {
+    "en": "Category",
+    "ar": "الفئة"
+  },
+  "Category": {
+    "en": "Category",
+    "ar": "الفئة"
+  },
+  "الفئة": {
+    "en": "Category",
+    "ar": "الفئة"
+  },
+  "transmission": {
+    "en": "Transmission",
+    "ar": "ناقل الحركة"
+  },
+  "Transmission": {
+    "en": "Transmission",
+    "ar": "ناقل الحركة"
+  },
+  "ناقل الحركة": {
+    "en": "Transmission",
+    "ar": "ناقل الحركة"
+  },
+  "fuel_type": {
+    "en": "Fuel type",
+    "ar": "نوع الوقود"
+  },
+  "Fuel type": {
+    "en": "Fuel type",
+    "ar": "نوع الوقود"
+  },
+  "نوع الوقود": {
+    "en": "Fuel type",
+    "ar": "نوع الوقود"
+  },
+  "fuel type": {
+    "en": "Fuel type",
+    "ar": "نوع الوقود"
+  },
+  "seats": {
+    "en": "Seats",
+    "ar": "المقاعد"
+  },
+  "Seats": {
+    "en": "Seats",
+    "ar": "المقاعد"
+  },
+  "المقاعد": {
+    "en": "Seats",
+    "ar": "المقاعد"
+  },
+  "daily_price": {
+    "en": "Daily price",
+    "ar": "السعر اليومي"
+  },
+  "Daily price": {
+    "en": "Daily price",
+    "ar": "السعر اليومي"
+  },
+  "السعر اليومي": {
+    "en": "Daily price",
+    "ar": "السعر اليومي"
+  },
+  "daily price": {
+    "en": "Daily price",
+    "ar": "السعر اليومي"
+  },
+  "deposit_amount": {
+    "en": "Deposit amount",
+    "ar": "قيمة الوديعة"
+  },
+  "Deposit amount": {
+    "en": "Deposit amount",
+    "ar": "قيمة الوديعة"
+  },
+  "قيمة الوديعة": {
+    "en": "Deposit amount",
+    "ar": "قيمة الوديعة"
+  },
+  "deposit amount": {
+    "en": "Deposit amount",
+    "ar": "قيمة الوديعة"
+  },
+  "insurance_description": {
+    "en": "Insurance description",
+    "ar": "تفاصيل التأمين"
+  },
+  "Insurance description": {
+    "en": "Insurance description",
+    "ar": "تفاصيل التأمين"
+  },
+  "تفاصيل التأمين": {
+    "en": "Insurance description",
+    "ar": "تفاصيل التأمين"
+  },
+  "insurance description": {
+    "en": "Insurance description",
+    "ar": "تفاصيل التأمين"
+  },
+  "insurance_excess": {
+    "en": "Insurance excess",
+    "ar": "التحمل التأميني"
+  },
+  "Insurance excess": {
+    "en": "Insurance excess",
+    "ar": "التحمل التأميني"
+  },
+  "التحمل التأميني": {
+    "en": "Insurance excess",
+    "ar": "التحمل التأميني"
+  },
+  "insurance excess": {
+    "en": "Insurance excess",
+    "ar": "التحمل التأميني"
+  },
+  "mandatory_fee": {
+    "en": "Mandatory fee",
+    "ar": "الرسوم الإلزامية"
+  },
+  "Mandatory fee": {
+    "en": "Mandatory fee",
+    "ar": "الرسوم الإلزامية"
+  },
+  "الرسوم الإلزامية": {
+    "en": "Mandatory fees",
+    "ar": "الرسوم الإلزامية"
+  },
+  "mandatory fee": {
+    "en": "Mandatory fee",
+    "ar": "الرسوم الإلزامية"
+  },
+  "fuel_policy": {
+    "en": "Fuel policy",
+    "ar": "سياسة الوقود"
+  },
+  "Fuel policy": {
+    "en": "Fuel policy",
+    "ar": "سياسة الوقود"
+  },
+  "سياسة الوقود": {
+    "en": "Fuel policy",
+    "ar": "سياسة الوقود"
+  },
+  "fuel policy": {
+    "en": "Fuel policy",
+    "ar": "سياسة الوقود"
+  },
+  "pickup_city": {
+    "en": "Pickup city",
+    "ar": "مدينة الاستلام"
+  },
+  "Pickup city": {
+    "en": "Pickup city",
+    "ar": "مدينة الاستلام"
+  },
+  "مدينة الاستلام": {
+    "en": "Pick-up city",
+    "ar": "مدينة الاستلام"
+  },
+  "pickup city": {
+    "en": "Pickup city",
+    "ar": "مدينة الاستلام"
+  },
+  "pickup_location": {
+    "en": "Pickup location",
+    "ar": "موقع الاستلام"
+  },
+  "Pickup location": {
+    "en": "Pickup location",
+    "ar": "مكان الاستلام"
+  },
+  "موقع الاستلام": {
+    "en": "Pickup location",
+    "ar": "موقع الاستلام"
+  },
+  "pickup location": {
+    "en": "Pickup location",
+    "ar": "موقع الاستلام"
+  },
+  "verification_status": {
+    "en": "Verification status",
+    "ar": "حالة التوثيق"
+  },
+  "Verification status": {
+    "en": "Verification status",
+    "ar": "حالة التوثيق"
+  },
+  "حالة التوثيق": {
+    "en": "Verification status",
+    "ar": "حالة التوثيق"
+  },
+  "verification status": {
+    "en": "Verification status",
+    "ar": "حالة التوثيق"
+  },
+  "bank_name": {
+    "en": "Bank name",
+    "ar": "اسم البنك"
+  },
+  "Bank name": {
+    "en": "Bank name",
+    "ar": "اسم البنك"
+  },
+  "اسم البنك": {
+    "en": "Bank name",
+    "ar": "اسم البنك"
+  },
+  "bank name": {
+    "en": "Bank name",
+    "ar": "اسم البنك"
+  },
+  "account_holder_name": {
+    "en": "Account holder name",
+    "ar": "اسم صاحب الحساب"
+  },
+  "Account holder name": {
+    "en": "Account holder name",
+    "ar": "اسم صاحب الحساب"
+  },
+  "اسم صاحب الحساب": {
+    "en": "Account holder name",
+    "ar": "اسم صاحب الحساب"
+  },
+  "account holder name": {
+    "en": "Account holder name",
+    "ar": "اسم صاحب الحساب"
+  },
+  "iban": {
+    "en": "IBAN",
+    "ar": "رقم الحساب المصرفي الدولي"
+  },
+  "IBAN": {
+    "en": "IBAN",
+    "ar": "رقم الحساب المصرفي الدولي"
+  },
+  "رقم الحساب المصرفي الدولي": {
+    "en": "IBAN",
+    "ar": "رقم الحساب المصرفي الدولي"
+  },
+  "pending": {
+    "en": "Pending",
+    "ar": "قيد الانتظار"
+  },
+  "Pending": {
+    "en": "Pending",
+    "ar": "قيد المراجعة"
+  },
+  "قيد الانتظار": {
+    "en": "Pending",
+    "ar": "قيد الانتظار"
+  },
+  "active": {
+    "en": "Active",
+    "ar": "نشط"
+  },
+  "Active": {
+    "en": "Active",
+    "ar": "نشطة"
+  },
+  "نشط": {
+    "en": "Active",
+    "ar": "نشط"
+  },
+  "inactive": {
+    "en": "Inactive",
+    "ar": "غير نشط"
+  },
+  "Inactive": {
+    "en": "Inactive",
+    "ar": "غير نشط"
+  },
+  "غير نشط": {
+    "en": "Inactive",
+    "ar": "غير نشط"
+  },
+  "suspended": {
+    "en": "Suspended",
+    "ar": "موقوف"
+  },
+  "Suspended": {
+    "en": "Suspended",
+    "ar": "موقوف"
+  },
+  "موقوف": {
+    "en": "Suspended",
+    "ar": "موقوف"
+  },
+  "approved": {
+    "en": "Approved",
+    "ar": "موافق عليه"
+  },
+  "Approved": {
+    "en": "Approved",
+    "ar": "مقبولة"
+  },
+  "موافق عليه": {
+    "en": "Approved",
+    "ar": "موافق عليه"
+  },
+  "rejected": {
+    "en": "Rejected",
+    "ar": "مرفوض"
+  },
+  "Rejected": {
+    "en": "Rejected",
+    "ar": "مرفوضة"
+  },
+  "مرفوض": {
+    "en": "Rejected",
+    "ar": "مرفوض"
+  },
+  "archived": {
+    "en": "Archived",
+    "ar": "مؤرشف"
+  },
+  "Archived": {
+    "en": "Archived",
+    "ar": "مؤرشف"
+  },
+  "مؤرشف": {
+    "en": "Archived",
+    "ar": "مؤرشف"
+  },
+  "verified": {
+    "en": "Verified",
+    "ar": "موثق"
+  },
+  "Verified": {
+    "en": "Verified",
+    "ar": "موثق"
+  },
+  "موثق": {
+    "en": "Verified",
+    "ar": "موثق"
+  },
+  "maintenance": {
+    "en": "Maintenance",
+    "ar": "صيانة"
+  },
+  "Maintenance": {
+    "en": "Maintenance",
+    "ar": "صيانة"
+  },
+  "صيانة": {
+    "en": "Maintenance",
+    "ar": "صيانة"
+  },
+  "awaiting_payment": {
+    "en": "Awaiting payment",
+    "ar": "بانتظار الدفع"
+  },
+  "Awaiting payment": {
+    "en": "Awaiting payment",
+    "ar": "بانتظار الدفع"
+  },
+  "بانتظار الدفع": {
+    "en": "Awaiting payment",
+    "ar": "بانتظار الدفع"
+  },
+  "awaiting payment": {
+    "en": "Awaiting payment",
+    "ar": "بانتظار الدفع"
+  },
+  "confirmed": {
+    "en": "Confirmed",
+    "ar": "مؤكد"
+  },
+  "Confirmed": {
+    "en": "Confirmed",
+    "ar": "مؤكد"
+  },
+  "مؤكد": {
+    "en": "Confirmed",
+    "ar": "مؤكد"
+  },
+  "completed": {
+    "en": "Completed",
+    "ar": "مكتمل"
+  },
+  "Completed": {
+    "en": "Completed",
+    "ar": "المكتملة"
+  },
+  "مكتمل": {
+    "en": "Completed",
+    "ar": "مكتمل"
+  },
+  "cancelled": {
+    "en": "Cancelled",
+    "ar": "ملغى"
+  },
+  "Cancelled": {
+    "en": "Cancelled",
+    "ar": "الملغاة"
+  },
+  "ملغى": {
+    "en": "Cancelled",
+    "ar": "ملغى"
+  },
+  "expired": {
+    "en": "Expired",
+    "ar": "منتهي الصلاحية"
+  },
+  "Expired": {
+    "en": "Expired",
+    "ar": "منتهي الصلاحية"
+  },
+  "منتهي الصلاحية": {
+    "en": "Expired",
+    "ar": "منتهي الصلاحية"
+  },
+  "no_show": {
+    "en": "No show",
+    "ar": "عدم الحضور"
+  },
+  "No show": {
+    "en": "No show",
+    "ar": "عدم الحضور"
+  },
+  "عدم الحضور": {
+    "en": "No show",
+    "ar": "عدم الحضور"
+  },
+  "no show": {
+    "en": "No show",
+    "ar": "عدم الحضور"
+  },
+  "paid": {
+    "en": "Paid",
+    "ar": "مدفوع"
+  },
+  "Paid": {
+    "en": "Paid",
+    "ar": "مدفوع"
+  },
+  "مدفوع": {
+    "en": "Paid",
+    "ar": "مدفوع"
+  },
+  "failed": {
+    "en": "Failed",
+    "ar": "فشل"
+  },
+  "Failed": {
+    "en": "Failed",
+    "ar": "فشل"
+  },
+  "فشل": {
+    "en": "Failed",
+    "ar": "فشل"
+  },
+  "partially_refunded": {
+    "en": "Partially refunded",
+    "ar": "مسترد جزئيًا"
+  },
+  "Partially refunded": {
+    "en": "Partially refunded",
+    "ar": "مسترد جزئيًا"
+  },
+  "مسترد جزئيًا": {
+    "en": "Partially refunded",
+    "ar": "مسترد جزئيًا"
+  },
+  "partially refunded": {
+    "en": "Partially refunded",
+    "ar": "مسترد جزئيًا"
+  },
+  "refunded": {
+    "en": "Refunded",
+    "ar": "مسترد"
+  },
+  "Refunded": {
+    "en": "Refunded",
+    "ar": "مسترد"
+  },
+  "مسترد": {
+    "en": "Refunded",
+    "ar": "مسترد"
+  },
+  "refund_pending": {
+    "en": "Refund pending",
+    "ar": "الاسترداد قيد الانتظار"
+  },
+  "Refund pending": {
+    "en": "Refund pending",
+    "ar": "الاسترداد قيد الانتظار"
+  },
+  "الاسترداد قيد الانتظار": {
+    "en": "Refund pending",
+    "ar": "الاسترداد قيد الانتظار"
+  },
+  "refund pending": {
+    "en": "Refund pending",
+    "ar": "الاسترداد قيد الانتظار"
+  },
+  "processing": {
+    "en": "Processing",
+    "ar": "قيد المعالجة"
+  },
+  "Processing": {
+    "en": "Processing",
+    "ar": "قيد المعالجة"
+  },
+  "قيد المعالجة": {
+    "en": "Processing",
+    "ar": "قيد المعالجة"
+  },
+  "succeeded": {
+    "en": "Succeeded",
+    "ar": "ناجح"
+  },
+  "Succeeded": {
+    "en": "Succeeded",
+    "ar": "ناجح"
+  },
+  "ناجح": {
+    "en": "Succeeded",
+    "ar": "ناجح"
+  },
+  "requested": {
+    "en": "Requested",
+    "ar": "مطلوب"
+  },
+  "Requested": {
+    "en": "Requested",
+    "ar": "مطلوب"
+  },
+  "مطلوب": {
+    "en": "Requested",
+    "ar": "مطلوب"
+  },
+  "disputed": {
+    "en": "Disputed",
+    "ar": "معترض عليه"
+  },
+  "Disputed": {
+    "en": "Disputed",
+    "ar": "معترض عليه"
+  },
+  "معترض عليه": {
+    "en": "Disputed",
+    "ar": "معترض عليه"
+  },
+  "draft": {
+    "en": "Draft",
+    "ar": "مسودة"
+  },
+  "Draft": {
+    "en": "Draft",
+    "ar": "مسودة"
+  },
+  "مسودة": {
+    "en": "Draft",
+    "ar": "مسودة"
+  },
+  "published": {
+    "en": "Published",
+    "ar": "منشور"
+  },
+  "Published": {
+    "en": "Published",
+    "ar": "منشور"
+  },
+  "منشور": {
+    "en": "Published",
+    "ar": "منشور"
+  },
+  "economy": {
+    "en": "Economy",
+    "ar": "اقتصادية"
+  },
+  "Economy": {
+    "en": "Economy",
+    "ar": "اقتصادية"
+  },
+  "اقتصادية": {
+    "en": "Economy",
+    "ar": "اقتصادية"
+  },
+  "family": {
+    "en": "Family",
+    "ar": "عائلية"
+  },
+  "Family": {
+    "en": "Family",
+    "ar": "عائلية"
+  },
+  "عائلية": {
+    "en": "Family",
+    "ar": "عائلية"
+  },
+  "suv": {
+    "en": "SUV",
+    "ar": "متعددة الاستخدامات"
+  },
+  "SUV": {
+    "en": "SUV",
+    "ar": "متعددة الاستخدامات"
+  },
+  "متعددة الاستخدامات": {
+    "en": "SUV",
+    "ar": "متعددة الاستخدامات"
+  },
+  "luxury": {
+    "en": "Luxury",
+    "ar": "فاخرة"
+  },
+  "Luxury": {
+    "en": "Luxury",
+    "ar": "فاخرة"
+  },
+  "فاخرة": {
+    "en": "Luxury",
+    "ar": "فاخرة"
+  },
+  "automatic": {
+    "en": "Automatic",
+    "ar": "أوتوماتيك"
+  },
+  "Automatic": {
+    "en": "Automatic",
+    "ar": "أوتوماتيك"
+  },
+  "أوتوماتيك": {
+    "en": "Automatic",
+    "ar": "أوتوماتيك"
+  },
+  "manual": {
+    "en": "Manual",
+    "ar": "يدوي"
+  },
+  "Manual": {
+    "en": "Manual",
+    "ar": "يدوي"
+  },
+  "يدوي": {
+    "en": "Manual",
+    "ar": "يدوي"
+  },
+  "petrol": {
+    "en": "Petrol",
+    "ar": "بنزين"
+  },
+  "Petrol": {
+    "en": "Petrol",
+    "ar": "بنزين"
+  },
+  "بنزين": {
+    "en": "Petrol",
+    "ar": "بنزين"
+  },
+  "diesel": {
+    "en": "Diesel",
+    "ar": "ديزل"
+  },
+  "Diesel": {
+    "en": "Diesel",
+    "ar": "ديزل"
+  },
+  "ديزل": {
+    "en": "Diesel",
+    "ar": "ديزل"
+  },
+  "hybrid": {
+    "en": "Hybrid",
+    "ar": "هجين"
+  },
+  "Hybrid": {
+    "en": "Hybrid",
+    "ar": "هايبرد"
+  },
+  "هجين": {
+    "en": "Hybrid",
+    "ar": "هجين"
+  },
+  "electric": {
+    "en": "Electric",
+    "ar": "كهربائية"
+  },
+  "Electric": {
+    "en": "Electric",
+    "ar": "كهرباء"
+  },
+  "كهربائية": {
+    "en": "Electric",
+    "ar": "كهربائية"
+  },
+  "manual_block": {
+    "en": "Manual block",
+    "ar": "حجب يدوي"
+  },
+  "Manual block": {
+    "en": "Manual block",
+    "ar": "حجب يدوي"
+  },
+  "حجب يدوي": {
+    "en": "Manual block",
+    "ar": "حجب يدوي"
+  },
+  "manual block": {
+    "en": "Manual block",
+    "ar": "حجب يدوي"
+  },
+  "external_booking": {
+    "en": "External booking",
+    "ar": "حجز خارجي"
+  },
+  "External booking": {
+    "en": "External booking",
+    "ar": "حجز خارجي"
+  },
+  "حجز خارجي": {
+    "en": "External booking",
+    "ar": "حجز خارجي"
+  },
+  "external booking": {
+    "en": "External booking",
+    "ar": "حجز خارجي"
+  },
+  "pickup": {
+    "en": "Pickup",
+    "ar": "الاستلام"
+  },
+  "Pickup": {
+    "en": "Pickup",
+    "ar": "الاستلام"
+  },
+  "الاستلام": {
+    "en": "Pickup",
+    "ar": "الاستلام"
+  },
+  "return": {
+    "en": "Return",
+    "ar": "الإرجاع"
+  },
+  "Return": {
+    "en": "Return",
+    "ar": "الإرجاع"
+  },
+  "الإرجاع": {
+    "en": "Return",
+    "ar": "الإرجاع"
+  },
+  "front": {
+    "en": "Front",
+    "ar": "الأمام"
+  },
+  "Front": {
+    "en": "Front",
+    "ar": "الأمام"
+  },
+  "الأمام": {
+    "en": "Front",
+    "ar": "الأمام"
+  },
+  "rear": {
+    "en": "Rear",
+    "ar": "الخلف"
+  },
+  "Rear": {
+    "en": "Rear",
+    "ar": "الخلف"
+  },
+  "الخلف": {
+    "en": "Rear",
+    "ar": "الخلف"
+  },
+  "left": {
+    "en": "Left",
+    "ar": "اليسار"
+  },
+  "Left": {
+    "en": "Left",
+    "ar": "اليسار"
+  },
+  "اليسار": {
+    "en": "Left",
+    "ar": "اليسار"
+  },
+  "right": {
+    "en": "Right",
+    "ar": "اليمين"
+  },
+  "Right": {
+    "en": "Right",
+    "ar": "اليمين"
+  },
+  "اليمين": {
+    "en": "Right",
+    "ar": "اليمين"
+  },
+  "interior": {
+    "en": "Interior",
+    "ar": "المقصورة"
+  },
+  "Interior": {
+    "en": "Interior",
+    "ar": "المقصورة"
+  },
+  "المقصورة": {
+    "en": "Interior",
+    "ar": "المقصورة"
+  },
+  "damage": {
+    "en": "Damage",
+    "ar": "الأضرار"
+  },
+  "Damage": {
+    "en": "Damage",
+    "ar": "الأضرار"
+  },
+  "الأضرار": {
+    "en": "Damage",
+    "ar": "الأضرار"
+  },
+  "company_registration": {
+    "en": "Company registration",
+    "ar": "السجل التجاري للشركة"
+  },
+  "Company registration": {
+    "en": "Company registration",
+    "ar": "السجل التجاري للشركة"
+  },
+  "السجل التجاري للشركة": {
+    "en": "Company registration",
+    "ar": "السجل التجاري للشركة"
+  },
+  "company registration": {
+    "en": "Company registration",
+    "ar": "السجل التجاري للشركة"
+  },
+  "business_license": {
+    "en": "Business license",
+    "ar": "رخصة المهن"
+  },
+  "Business license": {
+    "en": "Business license",
+    "ar": "رخصة المهن"
+  },
+  "رخصة المهن": {
+    "en": "Business license",
+    "ar": "رخصة المهن"
+  },
+  "business license": {
+    "en": "Business license",
+    "ar": "رخصة المهن"
+  },
+  "transport_license": {
+    "en": "Transport license",
+    "ar": "ترخيص النقل"
+  },
+  "Transport license": {
+    "en": "Transport license",
+    "ar": "ترخيص النقل"
+  },
+  "ترخيص النقل": {
+    "en": "Transport license",
+    "ar": "ترخيص النقل"
+  },
+  "transport license": {
+    "en": "Transport license",
+    "ar": "ترخيص النقل"
+  },
+  "tax_certificate": {
+    "en": "Tax certificate",
+    "ar": "الشهادة الضريبية"
+  },
+  "Tax certificate": {
+    "en": "Tax certificate",
+    "ar": "الشهادة الضريبية"
+  },
+  "الشهادة الضريبية": {
+    "en": "Tax certificate",
+    "ar": "الشهادة الضريبية"
+  },
+  "tax certificate": {
+    "en": "Tax certificate",
+    "ar": "الشهادة الضريبية"
+  },
+  "signatory_id": {
+    "en": "Signatory ID",
+    "ar": "هوية المفوض بالتوقيع"
+  },
+  "Signatory ID": {
+    "en": "Signatory ID",
+    "ar": "هوية المفوض بالتوقيع"
+  },
+  "هوية المفوض بالتوقيع": {
+    "en": "Signatory ID",
+    "ar": "هوية المفوض بالتوقيع"
+  },
+  "signatory id": {
+    "en": "Signatory ID",
+    "ar": "هوية المفوض بالتوقيع"
+  },
+  "authorization_letter": {
+    "en": "Authorization letter",
+    "ar": "كتاب التفويض"
+  },
+  "Authorization letter": {
+    "en": "Authorization letter",
+    "ar": "كتاب التفويض"
+  },
+  "كتاب التفويض": {
+    "en": "Authorization letter",
+    "ar": "كتاب التفويض"
+  },
+  "authorization letter": {
+    "en": "Authorization letter",
+    "ar": "كتاب التفويض"
+  },
+  "bank_proof": {
+    "en": "Bank proof",
+    "ar": "إثبات الحساب البنكي"
+  },
+  "Bank proof": {
+    "en": "Bank proof",
+    "ar": "إثبات الحساب البنكي"
+  },
+  "إثبات الحساب البنكي": {
+    "en": "Bank proof",
+    "ar": "إثبات الحساب البنكي"
+  },
+  "bank proof": {
+    "en": "Bank proof",
+    "ar": "إثبات الحساب البنكي"
+  },
+  "vehicle_registration": {
+    "en": "Vehicle registration",
+    "ar": "ترخيص المركبة"
+  },
+  "Vehicle registration": {
+    "en": "Vehicle registration",
+    "ar": "رقم تسجيل السيارة"
+  },
+  "ترخيص المركبة": {
+    "en": "Vehicle registration",
+    "ar": "ترخيص المركبة"
+  },
+  "vehicle registration": {
+    "en": "Vehicle registration",
+    "ar": "ترخيص المركبة"
+  },
+  "insurance_policy": {
+    "en": "Insurance policy",
+    "ar": "وثيقة التأمين"
+  },
+  "Insurance policy": {
+    "en": "Insurance policy",
+    "ar": "وثيقة التأمين"
+  },
+  "وثيقة التأمين": {
+    "en": "Insurance policy",
+    "ar": "وثيقة التأمين"
+  },
+  "insurance policy": {
+    "en": "Insurance policy",
+    "ar": "وثيقة التأمين"
+  },
+  "Odometer": {
+    "en": "Odometer",
+    "ar": "عداد المسافة"
+  },
+  "عداد المسافة": {
+    "en": "Odometer",
+    "ar": "عداد المسافة"
+  },
+  "Fuel": {
+    "en": "Fuel",
+    "ar": "الوقود"
+  },
+  "الوقود": {
+    "en": "Fuel",
+    "ar": "الوقود"
+  },
+  "Fuel %": {
+    "en": "Fuel %",
+    "ar": "نسبة الوقود %"
+  },
+  "نسبة الوقود %": {
+    "en": "Fuel %",
+    "ar": "نسبة الوقود %"
+  },
+  "Review notes": {
+    "en": "Review notes",
+    "ar": "ملاحظات المراجعة"
+  },
+  "ملاحظات المراجعة": {
+    "en": "Review notes",
+    "ar": "ملاحظات المراجعة"
+  },
+  "Record review": {
+    "en": "Record review",
+    "ar": "تسجيل المراجعة"
+  },
+  "تسجيل المراجعة": {
+    "en": "Record review",
+    "ar": "تسجيل المراجعة"
+  },
+  "Condition": {
+    "en": "Condition",
+    "ar": "حالة المركبة"
+  },
+  "حالة المركبة": {
+    "en": "Condition",
+    "ar": "حالة المركبة"
+  },
+  "Evidence": {
+    "en": "Evidence",
+    "ar": "صور الإثبات"
+  },
+  "صور الإثبات": {
+    "en": "Evidence",
+    "ar": "صور الإثبات"
+  },
+  "Upload evidence": {
+    "en": "Upload evidence",
+    "ar": "رفع صور الإثبات"
+  },
+  "رفع صور الإثبات": {
+    "en": "Upload evidence",
+    "ar": "رفع صور الإثبات"
+  },
+  "Rating": {
+    "en": "Rating",
+    "ar": "التقييم"
+  },
+  "التقييم": {
+    "en": "Rating",
+    "ar": "التقييم"
+  },
+  "Comment": {
+    "en": "Comment",
+    "ar": "التعليق"
+  },
+  "التعليق": {
+    "en": "Comment",
+    "ar": "التعليق"
+  },
+  "Image": {
+    "en": "Image",
+    "ar": "الصورة"
+  },
+  "الصورة": {
+    "en": "Image",
+    "ar": "الصورة"
+  },
+  "Position": {
+    "en": "Position",
+    "ar": "الترتيب"
+  },
+  "الترتيب": {
+    "en": "Sort by",
+    "ar": "الترتيب"
+  },
+  "Alt text": {
+    "en": "Alt text",
+    "ar": "النص البديل"
+  },
+  "النص البديل": {
+    "en": "Alt text",
+    "ar": "النص البديل"
+  },
+  "Upload": {
+    "en": "Upload",
+    "ar": "رفع"
+  },
+  "رفع": {
+    "en": "Upload",
+    "ar": "رفع"
+  },
+  "Start (Amman)": {
+    "en": "Start (Amman)",
+    "ar": "البداية (توقيت عمّان)"
+  },
+  "البداية (توقيت عمّان)": {
+    "en": "Start (Amman)",
+    "ar": "البداية (توقيت عمّان)"
+  },
+  "End (Amman)": {
+    "en": "End (Amman)",
+    "ar": "النهاية (توقيت عمّان)"
+  },
+  "النهاية (توقيت عمّان)": {
+    "en": "End (Amman)",
+    "ar": "النهاية (توقيت عمّان)"
+  },
+  "Reason": {
+    "en": "Reason",
+    "ar": "السبب"
+  },
+  "السبب": {
+    "en": "Reason",
+    "ar": "السبب"
+  },
+  "Add block": {
+    "en": "Add block",
+    "ar": "إضافة حجب"
+  },
+  "إضافة حجب": {
+    "en": "Add block",
+    "ar": "إضافة حجب"
+  },
+  "Reference": {
+    "en": "Reference",
+    "ar": "الرقم المرجعي"
+  },
+  "الرقم المرجعي": {
+    "en": "Reference",
+    "ar": "الرقم المرجعي"
+  },
+  "Customer": {
+    "en": "Customer",
+    "ar": "العميل"
+  },
+  "العميل": {
+    "en": "Customer",
+    "ar": "العميل"
+  },
+  "Pickup (UTC)": {
+    "en": "Pickup (UTC)",
+    "ar": "الاستلام (التوقيت العالمي)"
+  },
+  "الاستلام (التوقيت العالمي)": {
+    "en": "Pickup (UTC)",
+    "ar": "الاستلام (التوقيت العالمي)"
+  },
+  "ID": {
+    "en": "ID",
+    "ar": "الرقم"
+  },
+  "الرقم": {
+    "en": "ID",
+    "ar": "الرقم"
+  },
+  "Payment ID": {
+    "en": "Payment ID",
+    "ar": "رقم الدفعة"
+  },
+  "رقم الدفعة": {
+    "en": "Payment ID",
+    "ar": "رقم الدفعة"
+  },
+  "Amount JOD": {
+    "en": "Amount JOD",
+    "ar": "المبلغ بالدينار الأردني"
+  },
+  "المبلغ بالدينار الأردني": {
+    "en": "Amount JOD",
+    "ar": "المبلغ بالدينار الأردني"
+  },
+  "Commission %": {
+    "en": "Commission %",
+    "ar": "نسبة العمولة %"
+  },
+  "نسبة العمولة %": {
+    "en": "Commission %",
+    "ar": "نسبة العمولة %"
+  },
+  "Daily budget JOD": {
+    "en": "Daily budget JOD",
+    "ar": "الميزانية اليومية بالدينار"
+  },
+  "الميزانية اليومية بالدينار": {
+    "en": "Daily budget JOD",
+    "ar": "الميزانية اليومية بالدينار"
+  },
+  "Passengers": {
+    "en": "Passengers",
+    "ar": "الركاب"
+  },
+  "الركاب": {
+    "en": "Passengers",
+    "ar": "الركاب"
+  },
+  "Pickup date": {
+    "en": "Pickup date",
+    "ar": "تاريخ الاستلام"
+  },
+  "تاريخ الاستلام": {
+    "en": "Pickup date",
+    "ar": "تاريخ الاستلام"
+  },
+  "Return date": {
+    "en": "Return date",
+    "ar": "تاريخ الإرجاع"
+  },
+  "تاريخ الإرجاع": {
+    "en": "Return date",
+    "ar": "تاريخ الإرجاع"
+  },
+  "Trip purpose": {
+    "en": "Trip purpose",
+    "ar": "غرض الرحلة"
+  },
+  "غرض الرحلة": {
+    "en": "Trip purpose",
+    "ar": "غرض الرحلة"
+  },
+  "Business": {
+    "en": "Business",
+    "ar": "الأعمال"
+  },
+  "الأعمال": {
+    "en": "Business",
+    "ar": "الأعمال"
+  },
+  "Not submitted": {
+    "en": "Not submitted",
+    "ar": "لم يُقدَّم"
+  },
+  "لم يُقدَّم": {
+    "en": "Not submitted",
+    "ar": "لم يُقدَّم"
+  },
+  "Current:": {
+    "en": "Current:",
+    "ar": "الحالة الحالية:"
+  },
+  "الحالة الحالية:": {
+    "en": "Current:",
+    "ar": "الحالة الحالية:"
+  },
+  "Company:": {
+    "en": "Company:",
+    "ar": "الشركة:"
+  },
+  "الشركة:": {
+    "en": "Company:",
+    "ar": "الشركة:"
+  },
+  "Customer:": {
+    "en": "Customer:",
+    "ar": "العميل:"
+  },
+  "العميل:": {
+    "en": "Customer:",
+    "ar": "العميل:"
+  },
+  "Agreement commission:": {
+    "en": "Agreement commission:",
+    "ar": "عمولة الاتفاقية:"
+  },
+  "عمولة الاتفاقية:": {
+    "en": "Agreement commission:",
+    "ar": "عمولة الاتفاقية:"
+  },
+  "% of rental amount. Academic test transactions; no payouts.": {
+    "en": "% of rental amount. Academic test transactions; no payouts.",
+    "ar": "% من مبلغ الإيجار. معاملات تجريبية أكاديمية؛ لا تُنفذ تحويلات مالية."
+  },
+  "% من مبلغ الإيجار. معاملات تجريبية أكاديمية؛ لا تُنفذ تحويلات مالية.": {
+    "en": "% of rental amount. Academic test transactions; no payouts.",
+    "ar": "% من مبلغ الإيجار. معاملات تجريبية أكاديمية؛ لا تُنفذ تحويلات مالية."
+  },
+  "I accept version": {
+    "en": "I accept version",
+    "ar": "أوافق على الإصدار"
+  },
+  "أوافق على الإصدار": {
+    "en": "I accept version",
+    "ar": "أوافق على الإصدار"
+  },
+  "/ أوافق على الاتفاقية": {
+    "en": "",
+    "ar": ""
+  },
+  "": {
+    "en": "",
+    "ar": ""
+  },
+  "Available for your dates": {
+    "en": "Available for your dates",
+    "ar": "متاحة في تواريخك"
+  },
+  "متاحة في تواريخك": {
+    "en": "Available for your dates",
+    "ar": "متاحة في تواريخك"
+  },
+  "Verified company and vehicle": {
+    "en": "Verified company and vehicle",
+    "ar": "الشركة والمركبة موثقتان"
+  },
+  "الشركة والمركبة موثقتان": {
+    "en": "Verified company and vehicle",
+    "ar": "الشركة والمركبة موثقتان"
+  },
+  "Within your daily budget": {
+    "en": "Within your daily budget",
+    "ar": "ضمن ميزانيتك اليومية"
+  },
+  "ضمن ميزانيتك اليومية": {
+    "en": "Within your daily budget",
+    "ar": "ضمن ميزانيتك اليومية"
+  },
+  "Enough seats for your group": {
+    "en": "Enough seats for your group",
+    "ar": "مقاعد كافية لمجموعتك"
+  },
+  "مقاعد كافية لمجموعتك": {
+    "en": "Enough seats for your group",
+    "ar": "مقاعد كافية لمجموعتك"
+  },
+  "Category matches your trip purpose": {
+    "en": "Category matches your trip purpose",
+    "ar": "الفئة تناسب غرض رحلتك"
+  },
+  "الفئة تناسب غرض رحلتك": {
+    "en": "Category matches your trip purpose",
+    "ar": "الفئة تناسب غرض رحلتك"
+  },
+  "Rules-based recommendations from eligible inventory. No external AI.": {
+    "en": "Rules-based recommendations from eligible inventory. No external AI.",
+    "ar": "اقتراحات وفق قواعد محددة من السيارات المؤهلة، دون ذكاء اصطناعي خارجي."
+  },
+  "اقتراحات وفق قواعد محددة من السيارات المؤهلة، دون ذكاء اصطناعي خارجي.": {
+    "en": "Rules-based recommendations from eligible inventory. No external AI.",
+    "ar": "اقتراحات وفق قواعد محددة من السيارات المؤهلة، دون ذكاء اصطناعي خارجي."
+  },
+  "Hashes detect file changes; they do not prove real-world authenticity. Human review determines disputes.": {
+    "en": "Hashes detect file changes; they do not prove real-world authenticity. Human review determines disputes.",
+    "ar": "تكشف البصمات الرقمية تغيّر الملفات، لكنها لا تثبت صحتها في الواقع. تُحسم الاعتراضات بالمراجعة البشرية."
+  },
+  "تكشف البصمات الرقمية تغيّر الملفات، لكنها لا تثبت صحتها في الواقع. تُحسم الاعتراضات بالمراجعة البشرية.": {
+    "en": "Hashes detect file changes; they do not prove real-world authenticity. Human review determines disputes.",
+    "ar": "تكشف البصمات الرقمية تغيّر الملفات، لكنها لا تثبت صحتها في الواقع. تُحسم الاعتراضات بالمراجعة البشرية."
+  },
+  "Changing these details resets verification. No payouts are executed.": {
+    "en": "Changing these details resets verification. No payouts are executed.",
+    "ar": "تغيير هذه البيانات يلغي التوثيق السابق ويتطلب مراجعة جديدة. لا تُنفذ تحويلات مالية."
+  },
+  "تغيير هذه البيانات يلغي التوثيق السابق ويتطلب مراجعة جديدة. لا تُنفذ تحويلات مالية.": {
+    "en": "Changing these details resets verification. No payouts are executed.",
+    "ar": "تغيير هذه البيانات يلغي التوثيق السابق ويتطلب مراجعة جديدة. لا تُنفذ تحويلات مالية."
+  },
+  "Existing accepted agreements and bookings are preserved. Owner acceptance is required.": {
+    "en": "Existing accepted agreements and bookings are preserved. Owner acceptance is required.",
+    "ar": "تبقى الاتفاقيات المقبولة والحجوزات السابقة محفوظة. يلزم قبول المالك للعرض الجديد."
+  },
+  "تبقى الاتفاقيات المقبولة والحجوزات السابقة محفوظة. يلزم قبول المالك للعرض الجديد.": {
+    "en": "Existing accepted agreements and bookings are preserved. Owner acceptance is required.",
+    "ar": "تبقى الاتفاقيات المقبولة والحجوزات السابقة محفوظة. يلزم قبول المالك للعرض الجديد."
+  },
+  "Company approval is required before Stripe test payment. Deposit is separate at pickup. Times below are Asia/Amman (UTC+03:00).": {
+    "en": "Company approval is required before Stripe test payment. Deposit is separate at pickup. Times below are Asia/Amman (UTC+03:00).",
+    "ar": "تلزم موافقة الشركة قبل الدفع عبر Stripe. تُحصّل الوديعة منفصلة عند الاستلام. الأوقات أدناه بتوقيت عمّان (UTC+03:00)."
+  },
+  "تلزم موافقة الشركة قبل الدفع التجريبي عبر Stripe. تُحصّل الوديعة منفصلة عند الاستلام. الأوقات أدناه بتوقيت عمّان (UTC+03:00).": {
+    "en": "Company approval is required before Stripe test payment. Deposit is separate at pickup. Times below are Asia/Amman (UTC+03:00).",
+    "ar": "تلزم موافقة الشركة قبل الدفع عبر Stripe. تُحصّل الوديعة منفصلة عند الاستلام. الأوقات أدناه بتوقيت عمّان (UTC+03:00)."
+  },
+  "Cancellation: full eligible refund at least 48h before pickup, or within 4h of confirmation and more than 24h before pickup; otherwise 10% at 24–48h, 25% below 24h. Academic demo policy.": {
+    "en": "Cancellation: full eligible refund at least 48h before pickup, or within 4h of confirmation and more than 24h before pickup; otherwise 10% at 24–48h, 25% below 24h. Academic demo policy.",
+    "ar": "الإلغاء: استرداد كامل للمبلغ المؤهل قبل الاستلام بـ48 ساعة على الأقل، أو خلال 4 ساعات من التأكيد مع بقاء أكثر من 24 ساعة للاستلام. خلاف ذلك يُخصم 10% عند بقاء 24–48 ساعة، و25% عند بقاء أقل من 24 ساعة. سياسة للعرض الأكاديمي."
+  },
+  "الإلغاء: استرداد كامل للمبلغ المؤهل قبل الاستلام بـ48 ساعة على الأقل، أو خلال 4 ساعات من التأكيد مع بقاء أكثر من 24 ساعة للاستلام. خلاف ذلك يُخصم 10% عند بقاء 24–48 ساعة، و25% عند بقاء أقل من 24 ساعة. سياسة للعرض الأكاديمي.": {
+    "en": "Cancellation: full eligible refund at least 48h before pickup, or within 4h of confirmation and more than 24h before pickup; otherwise 10% at 24–48h, 25% below 24h. Academic demo policy.",
+    "ar": "الإلغاء: استرداد كامل للمبلغ المؤهل قبل الاستلام بـ48 ساعة على الأقل، أو خلال 4 ساعات من التأكيد مع بقاء أكثر من 24 ساعة للاستلام. خلاف ذلك يُخصم 10% عند بقاء 24–48 ساعة، و25% عند بقاء أقل من 24 ساعة. سياسة للعرض الأكاديمي."
+  },
+  "Checkout was cancelled. You can return to your booking and retry before its deadline.": {
+    "en": "Checkout was cancelled. You can return to your booking and retry before its deadline.",
+    "ar": "أُلغيت عملية الدفع. يمكنك العودة إلى الحجز والمحاولة قبل انتهاء المهلة."
+  },
+  "أُلغيت عملية الدفع. يمكنك العودة إلى الحجز والمحاولة قبل انتهاء المهلة.": {
+    "en": "Checkout was cancelled. You can return to your booking and retry before its deadline.",
+    "ar": "أُلغيت عملية الدفع. يمكنك العودة إلى الحجز والمحاولة قبل انتهاء المهلة."
+  },
+  "Payment is being verified on the server. This page does not confirm your booking.": {
+    "en": "Payment is being verified on the server. This page does not confirm your booking.",
+    "ar": "يجري التحقق من الدفع على الخادم. ظهور هذه الصفحة لا يؤكد الحجز."
+  },
+  "يجري التحقق من الدفع على الخادم. ظهور هذه الصفحة لا يؤكد الحجز.": {
+    "en": "Payment is being verified on the server. This page does not confirm your booking.",
+    "ar": "يجري التحقق من الدفع على الخادم. ظهور هذه الصفحة لا يؤكد الحجز."
+  },
+  "Profile saved.": {
+    "en": "Profile saved.",
+    "ar": "تم حفظ الملف الشخصي."
+  },
+  "تم حفظ الملف الشخصي.": {
+    "en": "Profile saved.",
+    "ar": "تم حفظ الملف الشخصي."
+  },
+  "Invalid credentials or inactive account.": {
+    "en": "Invalid credentials or inactive account.",
+    "ar": "بيانات الدخول غير صحيحة أو الحساب غير نشط."
+  },
+  "بيانات الدخول غير صحيحة أو الحساب غير نشط.": {
+    "en": "Invalid credentials or inactive account.",
+    "ar": "بيانات الدخول غير صحيحة أو الحساب غير نشط."
+  },
+  "If this account exists, a password reset link has been sent.": {
+    "en": "If this account exists, a password reset link has been sent.",
+    "ar": "إذا كان الحساب موجودًا، فقد أُرسل رابط إعادة تعيين كلمة المرور."
+  },
+  "إذا كان الحساب موجودًا، فقد أُرسل رابط إعادة تعيين كلمة المرور.": {
+    "en": "If this account exists, a password reset link has been sent.",
+    "ar": "إذا كان الحساب موجودًا، فقد أُرسل رابط إعادة تعيين كلمة المرور."
+  },
+  "Vehicle is not eligible or available for this period.": {
+    "en": "Vehicle is not eligible or available for this period.",
+    "ar": "المركبة غير مؤهلة أو غير متاحة لهذه الفترة."
+  },
+  "المركبة غير مؤهلة أو غير متاحة لهذه الفترة.": {
+    "en": "Vehicle is not eligible or available for this period.",
+    "ar": "المركبة غير مؤهلة أو غير متاحة لهذه الفترة."
+  },
+  "Required current verified documents are missing.": {
+    "en": "Required current verified documents are missing.",
+    "ar": "الوثائق المطلوبة السارية والموثقة غير مكتملة."
+  },
+  "الوثائق المطلوبة السارية والموثقة غير مكتملة.": {
+    "en": "Required current verified documents are missing.",
+    "ar": "الوثائق المطلوبة السارية والموثقة غير مكتملة."
+  },
+  "Choose a future rental period of at most 365 days.": {
+    "en": "Choose a future rental period of at most 365 days.",
+    "ar": "اختر فترة إيجار مستقبلية لا تتجاوز 365 يومًا."
+  },
+  "اختر فترة إيجار مستقبلية لا تتجاوز 365 يومًا.": {
+    "en": "Choose a future rental period of at most 365 days.",
+    "ar": "اختر فترة إيجار مستقبلية لا تتجاوز 365 يومًا."
+  },
+  "This booking transition is not allowed.": {
+    "en": "This booking transition is not allowed.",
+    "ar": "لا يُسمح بتغيير الحجز إلى هذه الحالة."
+  },
+  "لا يُسمح بتغيير الحجز إلى هذه الحالة.": {
+    "en": "This booking transition is not allowed.",
+    "ar": "لا يُسمح بتغيير الحجز إلى هذه الحالة."
+  },
+  "Booking deadline has passed.": {
+    "en": "Booking deadline has passed.",
+    "ar": "انتهت مهلة الحجز."
+  },
+  "انتهت مهلة الحجز.": {
+    "en": "Booking deadline has passed.",
+    "ar": "انتهت مهلة الحجز."
+  },
+  "A rejection reason is required.": {
+    "en": "A rejection reason is required.",
+    "ar": "يجب إدخال سبب الرفض."
+  },
+  "يجب إدخال سبب الرفض.": {
+    "en": "A rejection reason is required.",
+    "ar": "يجب إدخال سبب الرفض."
+  },
+  "You cannot deactivate your own account.": {
+    "en": "You cannot deactivate your own account.",
+    "ar": "لا يمكنك تعطيل حسابك الخاص."
+  },
+  "لا يمكنك تعطيل حسابك الخاص.": {
+    "en": "You cannot deactivate your own account.",
+    "ar": "لا يمكنك تعطيل حسابك الخاص."
+  },
+  "Administrator accounts are not managed here.": {
+    "en": "Administrator accounts are not managed here.",
+    "ar": "لا تُدار حسابات المسؤولين من هذه الصفحة."
+  },
+  "لا تُدار حسابات المسؤولين من هذه الصفحة.": {
+    "en": "Administrator accounts are not managed here.",
+    "ar": "لا تُدار حسابات المسؤولين من هذه الصفحة."
+  },
+  "Unexpected server response.": {
+    "en": "Unexpected server response.",
+    "ar": "استجابة غير متوقعة من الخادم."
+  },
+  "استجابة غير متوقعة من الخادم.": {
+    "en": "Unexpected server response.",
+    "ar": "استجابة غير متوقعة من الخادم."
+  },
+  "Request failed.": {
+    "en": "Request failed.",
+    "ar": "تعذر إتمام الطلب."
+  },
+  "تعذر إتمام الطلب.": {
+    "en": "Request failed.",
+    "ar": "تعذر إتمام الطلب."
+  },
+  "Forbidden": {
+    "en": "Forbidden",
+    "ar": "غير مصرح لك بهذا الإجراء"
+  },
+  "غير مصرح لك بهذا الإجراء": {
+    "en": "Forbidden",
+    "ar": "غير مصرح لك بهذا الإجراء"
+  },
+  "Unauthenticated.": {
+    "en": "Unauthenticated.",
+    "ar": "يرجى تسجيل الدخول."
+  },
+  "يرجى تسجيل الدخول.": {
+    "en": "Unauthenticated.",
+    "ar": "يرجى تسجيل الدخول."
+  },
+  "CSRF token mismatch.": {
+    "en": "CSRF token mismatch.",
+    "ar": "انتهت جلسة الصفحة. أعد تحميلها ثم حاول مجددًا."
+  },
+  "انتهت جلسة الصفحة. أعد تحميلها ثم حاول مجددًا.": {
+    "en": "CSRF token mismatch.",
+    "ar": "انتهت جلسة الصفحة. أعد تحميلها ثم حاول مجددًا."
+  },
+  "Too Many Attempts.": {
+    "en": "Too Many Attempts.",
+    "ar": "محاولات كثيرة. انتظر قليلًا ثم حاول مجددًا."
+  },
+  "محاولات كثيرة. انتظر قليلًا ثم حاول مجددًا.": {
+    "en": "Too Many Attempts.",
+    "ar": "محاولات كثيرة. انتظر قليلًا ثم حاول مجددًا."
+  },
+  "JOD": {
+    "en": "JOD",
+    "ar": "د.أ"
+  },
+  "د.أ": {
+    "en": "JOD",
+    "ar": "د.أ"
+  },
+  "km": {
+    "en": "km",
+    "ar": "كم"
+  },
+  "كم": {
+    "en": "km",
+    "ar": "كم"
+  },
+  "amman": {
+    "en": "Amman",
+    "ar": "عمّان"
+  },
+  "Amman": {
+    "en": "Amman",
+    "ar": "عمّان"
+  },
+  "عمّان": {
+    "en": "Amman",
+    "ar": "عمّان"
+  },
+  "aqaba": {
+    "en": "Aqaba",
+    "ar": "العقبة"
+  },
+  "Aqaba": {
+    "en": "Aqaba",
+    "ar": "العقبة"
+  },
+  "العقبة": {
+    "en": "Aqaba",
+    "ar": "العقبة"
+  },
+  "irbid": {
+    "en": "Irbid",
+    "ar": "إربد"
+  },
+  "Irbid": {
+    "en": "Irbid",
+    "ar": "إربد"
+  },
+  "إربد": {
+    "en": "Irbid",
+    "ar": "إربد"
+  },
+  "zarqa": {
+    "en": "Zarqa",
+    "ar": "الزرقاء"
+  },
+  "Zarqa": {
+    "en": "Zarqa",
+    "ar": "الزرقاء"
+  },
+  "الزرقاء": {
+    "en": "Zarqa",
+    "ar": "الزرقاء"
+  },
+  "الحجوزات / Bookings | Yalla Car": {
+    "en": "Bookings | Yalla Car",
+    "ar": "الحجوزات"
+  },
+  "Bookings | Yalla Car": {
+    "en": "Bookings | Yalla Car",
+    "ar": "الحجوزات"
+  },
+  "الحجوزات": {
+    "en": "Bookings",
+    "ar": "الحجوزات"
+  },
+  "الحجوزات / Bookings": {
+    "en": "Bookings",
+    "ar": "الحجوزات"
+  },
+  "Bookings": {
+    "en": "Bookings",
+    "ar": "الحجوزات"
+  },
+  "Booking actions / إدارة الحجوزات": {
+    "en": "Booking actions",
+    "ar": "إدارة الحجوزات"
+  },
+  "Booking actions": {
+    "en": "Booking actions",
+    "ar": "إدارة الحجوزات"
+  },
+  "إدارة الحجوزات": {
+    "en": "Booking actions",
+    "ar": "إدارة الحجوزات"
+  },
+  "السيارات / Cars | Yalla Car": {
+    "en": "Cars | Yalla Car",
+    "ar": "السيارات"
+  },
+  "Cars | Yalla Car": {
+    "en": "Cars | Yalla Car",
+    "ar": "السيارات"
+  },
+  "السيارات": {
+    "en": "Vehicles",
+    "ar": "السيارات"
+  },
+  "السيارات / Cars": {
+    "en": "Cars",
+    "ar": "السيارات"
+  },
+  "Cars": {
+    "en": "Cars",
+    "ar": "السيارات"
+  },
+  "مراجعة الشركات / Company review": {
+    "en": "Company review",
+    "ar": "مراجعة الشركات"
+  },
+  "Company review": {
+    "en": "Company review",
+    "ar": "مراجعة الشركات"
+  },
+  "مراجعة الشركات": {
+    "en": "Company review",
+    "ar": "مراجعة الشركات"
+  },
+  "الشركات / Companies": {
+    "en": "Companies",
+    "ar": "الشركات"
+  },
+  "Companies": {
+    "en": "Companies",
+    "ar": "الشركات"
+  },
+  "الشركات": {
+    "en": "Companies",
+    "ar": "الشركات"
+  },
+  "Bank review / مراجعة البنوك": {
+    "en": "Bank review",
+    "ar": "مراجعة البنوك"
+  },
+  "Bank review": {
+    "en": "Bank review",
+    "ar": "مراجعة البنوك"
+  },
+  "مراجعة البنوك": {
+    "en": "Bank review",
+    "ar": "مراجعة البنوك"
+  },
+  "Offer company commission / عرض عمولة الشركة": {
+    "en": "Offer company commission",
+    "ar": "عرض عمولة الشركة"
+  },
+  "Offer company commission": {
+    "en": "Offer company commission",
+    "ar": "عرض عمولة الشركة"
+  },
+  "عرض عمولة الشركة": {
+    "en": "Offer company commission",
+    "ar": "عرض عمولة الشركة"
+  },
+  "Issue offer / إصدار عرض": {
+    "en": "Issue offer",
+    "ar": "إصدار عرض"
+  },
+  "Issue offer": {
+    "en": "Issue offer",
+    "ar": "إصدار عرض"
+  },
+  "إصدار عرض": {
+    "en": "Issue offer",
+    "ar": "إصدار عرض"
+  },
+  "الشركات / Companies | Yalla Car": {
+    "en": "Companies | Yalla Car",
+    "ar": "الشركات"
+  },
+  "Companies | Yalla Car": {
+    "en": "Companies | Yalla Car",
+    "ar": "الشركات"
+  },
+  "العملاء / Customers": {
+    "en": "Customers",
+    "ar": "العملاء"
+  },
+  "Customers": {
+    "en": "Customers",
+    "ar": "العملاء"
+  },
+  "العملاء": {
+    "en": "Customers",
+    "ar": "العملاء"
+  },
+  "إجمالي المدفوعات / Gross captured": {
+    "en": "Gross captured",
+    "ar": "إجمالي المدفوعات"
+  },
+  "Gross captured": {
+    "en": "Gross captured",
+    "ar": "إجمالي المدفوعات"
+  },
+  "إجمالي المدفوعات": {
+    "en": "Gross captured",
+    "ar": "إجمالي المدفوعات"
+  },
+  "آخر الحجوزات / Recent bookings": {
+    "en": "Recent bookings",
+    "ar": "آخر الحجوزات"
+  },
+  "Recent bookings": {
+    "en": "Recent bookings",
+    "ar": "آخر الحجوزات"
+  },
+  "آخر الحجوزات": {
+    "en": "Recent bookings",
+    "ar": "آخر الحجوزات"
+  },
+  "النشاطات الأخيرة / Recent activities": {
+    "en": "Recent activities",
+    "ar": "النشاطات الأخيرة"
+  },
+  "Recent activities": {
+    "en": "Recent activities",
+    "ar": "النشاطات الأخيرة"
+  },
+  "النشاطات الأخيرة": {
+    "en": "Recent activity",
+    "ar": "النشاطات الأخيرة"
+  },
+  "Stripe TEST transactions / المعاملات التجريبية": {
+    "en": "Stripe TEST transactions",
+    "ar": "المعاملات التجريبية"
+  },
+  "Stripe TEST transactions": {
+    "en": "Stripe TEST transactions",
+    "ar": "المعاملات التجريبية"
+  },
+  "المعاملات التجريبية": {
+    "en": "Stripe TEST transactions",
+    "ar": "المعاملات التجريبية"
+  },
+  "Payments / المدفوعات": {
+    "en": "Payments",
+    "ar": "المدفوعات"
+  },
+  "Payments": {
+    "en": "Payments",
+    "ar": "المدفوعات"
+  },
+  "المدفوعات": {
+    "en": "Payments",
+    "ar": "المدفوعات"
+  },
+  "Refund / استرداد": {
+    "en": "Refund",
+    "ar": "استرداد"
+  },
+  "Refund": {
+    "en": "Refund",
+    "ar": "استرداد"
+  },
+  "استرداد": {
+    "en": "Refund",
+    "ar": "استرداد"
+  },
+  "Submit TEST refund / استرداد تجريبي": {
+    "en": "Submit TEST refund",
+    "ar": "استرداد تجريبي"
+  },
+  "Submit TEST refund": {
+    "en": "Submit TEST refund",
+    "ar": "استرداد تجريبي"
+  },
+  "استرداد تجريبي": {
+    "en": "Submit TEST refund",
+    "ar": "استرداد تجريبي"
+  },
+  "العملاء / Customers | Yalla Car": {
+    "en": "Customers | Yalla Car",
+    "ar": "العملاء"
+  },
+  "Customers | Yalla Car": {
+    "en": "Customers | Yalla Car",
+    "ar": "العملاء"
+  },
+  "استعادة كلمة المرور / Reset password": {
+    "en": "Reset password",
+    "ar": "استعادة كلمة المرور"
+  },
+  "Reset password": {
+    "en": "Reset password",
+    "ar": "استعادة كلمة المرور"
+  },
+  "استعادة كلمة المرور": {
+    "en": "Reset password",
+    "ar": "استعادة كلمة المرور"
+  },
+  "إرسال / Submit": {
+    "en": "Submit",
+    "ar": "إرسال"
+  },
+  "Submit": {
+    "en": "Submit",
+    "ar": "إرسال"
+  },
+  "إرسال": {
+    "en": "Submit",
+    "ar": "إرسال"
+  },
+  "Forgot password / نسيت كلمة المرور": {
+    "en": "Forgot password",
+    "ar": "نسيت كلمة المرور"
+  },
+  "Forgot password": {
+    "en": "Forgot password",
+    "ar": "نسيت كلمة المرور"
+  },
+  "نسيت كلمة المرور": {
+    "en": "Forgot password",
+    "ar": "نسيت كلمة المرور"
+  },
+  "لوحة الشركة والوثائق / Company workspace and documents": {
+    "en": "Company workspace and documents",
+    "ar": "لوحة الشركة والوثائق"
+  },
+  "Company workspace and documents": {
+    "en": "Company workspace and documents",
+    "ar": "لوحة الشركة والوثائق"
+  },
+  "لوحة الشركة والوثائق": {
+    "en": "Company workspace and documents",
+    "ar": "لوحة الشركة والوثائق"
+  },
+  "اسم المسؤول / Owner name": {
+    "en": "Owner name",
+    "ar": "اسم المسؤول"
+  },
+  "Owner name": {
+    "en": "Owner name",
+    "ar": "اسم المسؤول"
+  },
+  "اسم المسؤول": {
+    "en": "Owner name",
+    "ar": "اسم المسؤول"
+  },
+  "يمكن رفع الوثائق بعد التسجيل / Upload documents after registration.": {
+    "en": "Upload documents after registration.",
+    "ar": "يمكن رفع الوثائق بعد التسجيل"
+  },
+  "Upload documents after registration.": {
+    "en": "Upload documents after registration.",
+    "ar": "يمكن رفع الوثائق بعد التسجيل"
+  },
+  "يمكن رفع الوثائق بعد التسجيل": {
+    "en": "Upload documents after registration.",
+    "ar": "يمكن رفع الوثائق بعد التسجيل"
+  },
+  "السيارة / Vehicle": {
+    "en": "Vehicle",
+    "ar": "السيارة"
+  },
+  "Vehicle": {
+    "en": "Vehicle",
+    "ar": "السيارة"
+  },
+  "السيارة": {
+    "en": "Vehicle",
+    "ar": "السيارة"
+  },
+  "Features / المميزات": {
+    "en": "Features",
+    "ar": "المميزات"
+  },
+  "Features": {
+    "en": "Features",
+    "ar": "المميزات"
+  },
+  "المميزات": {
+    "en": "Features",
+    "ar": "المميزات"
+  },
+  "حفظ / Save": {
+    "en": "Save",
+    "ar": "حفظ"
+  },
+  "Save": {
+    "en": "Save",
+    "ar": "حفظ"
+  },
+  "حفظ": {
+    "en": "Save",
+    "ar": "حفظ"
+  },
+  "Images / الصور": {
+    "en": "Images",
+    "ar": "الصور"
+  },
+  "Images": {
+    "en": "Images",
+    "ar": "الصور"
+  },
+  "الصور": {
+    "en": "Images",
+    "ar": "الصور"
+  },
+  "Availability block / حجب التوفر": {
+    "en": "Availability block",
+    "ar": "حجب التوفر"
+  },
+  "Availability block": {
+    "en": "Availability block",
+    "ar": "حجب التوفر"
+  },
+  "حجب التوفر": {
+    "en": "Availability block",
+    "ar": "حجب التوفر"
+  },
+  "الأسطول / Fleet": {
+    "en": "Fleet",
+    "ar": "الأسطول"
+  },
+  "Fleet": {
+    "en": "Fleet",
+    "ar": "الأسطول"
+  },
+  "الأسطول": {
+    "en": "Fleet",
+    "ar": "الأسطول"
+  },
+  "إضافة سيارة / Add vehicle": {
+    "en": "Add vehicle",
+    "ar": "إضافة سيارة"
+  },
+  "Add vehicle": {
+    "en": "Add vehicle",
+    "ar": "إضافة سيارة"
+  },
+  "إضافة سيارة": {
+    "en": "Add vehicle",
+    "ar": "إضافة سيارة"
+  },
+  "لوحة الشركة / Company workspace": {
+    "en": "Company workspace",
+    "ar": "لوحة الشركة"
+  },
+  "Company workspace": {
+    "en": "Company workspace",
+    "ar": "لوحة الشركة"
+  },
+  "لوحة الشركة": {
+    "en": "Company dashboard",
+    "ar": "لوحة الشركة"
+  },
+  "Status / الحالة:": {
+    "en": "Status",
+    "ar": "الحالة:"
+  },
+  "الحالة:": {
+    "en": "Status",
+    "ar": "الحالة:"
+  },
+  "Accept agreement / قبول": {
+    "en": "Accept agreement",
+    "ar": "قبول"
+  },
+  "Accept agreement": {
+    "en": "Accept agreement",
+    "ar": "قبول"
+  },
+  "قبول": {
+    "en": "Accept agreement",
+    "ar": "قبول"
+  },
+  "Profile / بيانات الشركة": {
+    "en": "Profile",
+    "ar": "بيانات الشركة"
+  },
+  "Profile": {
+    "en": "Profile",
+    "ar": "الملف الشخصي"
+  },
+  "بيانات الشركة": {
+    "en": "Profile",
+    "ar": "بيانات الشركة"
+  },
+  "Save / حفظ": {
+    "en": "Save",
+    "ar": "حفظ"
+  },
+  "Bank details / بيانات البنك": {
+    "en": "Bank details",
+    "ar": "بيانات البنك"
+  },
+  "Bank details": {
+    "en": "Bank details",
+    "ar": "بيانات البنك"
+  },
+  "بيانات البنك": {
+    "en": "Bank details",
+    "ar": "بيانات البنك"
+  },
+  "Submit / إرسال": {
+    "en": "Submit",
+    "ar": "إرسال"
+  },
+  "إيرادات تجريبية / TEST revenue": {
+    "en": "TEST revenue",
+    "ar": "إيرادات تجريبية"
+  },
+  "TEST revenue": {
+    "en": "TEST revenue",
+    "ar": "إيرادات تجريبية"
+  },
+  "إيرادات تجريبية": {
+    "en": "TEST revenue",
+    "ar": "إيرادات تجريبية"
+  },
+  "الوثائق الخاصة / Private documents": {
+    "en": "Private documents",
+    "ar": "الوثائق الخاصة"
+  },
+  "Private documents": {
+    "en": "Private documents",
+    "ar": "الوثائق الخاصة"
+  },
+  "الوثائق الخاصة": {
+    "en": "Private documents",
+    "ar": "الوثائق الخاصة"
+  },
+  "الشركة / Company": {
+    "en": "Company",
+    "ar": "الشركة"
+  },
+  "Company": {
+    "en": "Company",
+    "ar": "الشركة"
+  },
+  "الشركة": {
+    "en": "Company",
+    "ar": "الشركة"
+  },
+  "السيارة / Car": {
+    "en": "Car",
+    "ar": "السيارة"
+  },
+  "Car": {
+    "en": "Car",
+    "ar": "السيارة"
+  },
+  "عرض / Load": {
+    "en": "Load",
+    "ar": "عرض"
+  },
+  "Load": {
+    "en": "Load",
+    "ar": "عرض"
+  },
+  "عرض": {
+    "en": "Load",
+    "ar": "عرض"
+  },
+  "النوع / Type": {
+    "en": "Type",
+    "ar": "النوع"
+  },
+  "Type": {
+    "en": "Type",
+    "ar": "النوع"
+  },
+  "النوع": {
+    "en": "Type",
+    "ar": "النوع"
+  },
+  "ملف / File": {
+    "en": "File",
+    "ar": "ملف"
+  },
+  "File": {
+    "en": "File",
+    "ar": "ملف"
+  },
+  "ملف": {
+    "en": "File",
+    "ar": "ملف"
+  },
+  "تاريخ الإصدار / Issued": {
+    "en": "Issued",
+    "ar": "تاريخ الإصدار"
+  },
+  "Issued": {
+    "en": "Issued",
+    "ar": "تاريخ الإصدار"
+  },
+  "تاريخ الإصدار": {
+    "en": "Issued",
+    "ar": "تاريخ الإصدار"
+  },
+  "تاريخ الانتهاء / Expires": {
+    "en": "Expires",
+    "ar": "تاريخ الانتهاء"
+  },
+  "Expires": {
+    "en": "Expires",
+    "ar": "تاريخ الانتهاء"
+  },
+  "تاريخ الانتهاء": {
+    "en": "Expires",
+    "ar": "تاريخ الانتهاء"
+  },
+  "رفع وثيقة / Upload": {
+    "en": "Upload",
+    "ar": "رفع وثيقة"
+  },
+  "رفع وثيقة": {
+    "en": "Upload",
+    "ar": "رفع وثيقة"
+  },
+  "إضافة / Create": {
+    "en": "Create",
+    "ar": "إضافة"
+  },
+  "Create": {
+    "en": "Create",
+    "ar": "إضافة"
+  },
+  "إضافة": {
+    "en": "Create",
+    "ar": "إضافة"
+  },
+  "بحث / Search": {
+    "en": "Search",
+    "ar": "بحث"
+  },
+  "Search": {
+    "en": "Search",
+    "ar": "بحث"
+  },
+  "بحث": {
+    "en": "Search",
+    "ar": "بحث"
+  },
+  "الحالة / Status": {
+    "en": "Status",
+    "ar": "الحالة"
+  },
+  "الكل / All": {
+    "en": "All",
+    "ar": "الكل"
+  },
+  "All": {
+    "en": "All",
+    "ar": "الكل"
+  },
+  "الكل": {
+    "en": "All",
+    "ar": "الكل"
+  },
+  "الترتيب / Order": {
+    "en": "Order",
+    "ar": "الترتيب"
+  },
+  "Order": {
+    "en": "Order",
+    "ar": "الترتيب"
+  },
+  "الأحدث / Newest": {
+    "en": "Newest",
+    "ar": "الأحدث"
+  },
+  "Newest": {
+    "en": "Newest",
+    "ar": "الأحدث"
+  },
+  "الأحدث": {
+    "en": "Newest",
+    "ar": "الأحدث"
+  },
+  "الأقدم / Oldest": {
+    "en": "Oldest",
+    "ar": "الأقدم"
+  },
+  "Oldest": {
+    "en": "Oldest",
+    "ar": "الأقدم"
+  },
+  "الأقدم": {
+    "en": "Oldest",
+    "ar": "الأقدم"
+  },
+  "الاسم / Record": {
+    "en": "Record",
+    "ar": "الاسم"
+  },
+  "Record": {
+    "en": "Record",
+    "ar": "الاسم"
+  },
+  "التفاصيل / Details": {
+    "en": "Details",
+    "ar": "التفاصيل"
+  },
+  "Details": {
+    "en": "Details",
+    "ar": "التفاصيل"
+  },
+  "التفاصيل": {
+    "en": "Details",
+    "ar": "التفاصيل"
+  },
+  "الإجراءات / Actions": {
+    "en": "Actions",
+    "ar": "الإجراءات"
+  },
+  "Actions": {
+    "en": "Actions",
+    "ar": "الإجراءات"
+  },
+  "الإجراءات": {
+    "en": "Actions",
+    "ar": "الإجراءات"
+  },
+  "السابق / Previous": {
+    "en": "Previous",
+    "ar": "السابق"
+  },
+  "Previous": {
+    "en": "Previous",
+    "ar": "السابق"
+  },
+  "السابق": {
+    "en": "Previous",
+    "ar": "السابق"
+  },
+  "التالي / Next": {
+    "en": "Next",
+    "ar": "التالي"
+  },
+  "Next": {
+    "en": "Next",
+    "ar": "التالي"
+  },
+  "التالي": {
+    "en": "Next",
+    "ar": "التالي"
+  },
+  "إدارة السجل / Edit record": {
+    "en": "Edit record",
+    "ar": "إدارة السجل"
+  },
+  "Edit record": {
+    "en": "Edit record",
+    "ar": "إدارة السجل"
+  },
+  "إدارة السجل": {
+    "en": "Edit record",
+    "ar": "إدارة السجل"
+  },
+  "إغلاق / Close": {
+    "en": "Close",
+    "ar": "إغلاق"
+  },
+  "Close": {
+    "en": "Close",
+    "ar": "إغلاق"
+  },
+  "إغلاق": {
+    "en": "Close",
+    "ar": "إغلاق"
+  },
+  "طلب حجز / Booking request": {
+    "en": "Booking request",
+    "ar": "طلب حجز"
+  },
+  "Booking request": {
+    "en": "Booking request",
+    "ar": "طلب حجز"
+  },
+  "طلب حجز": {
+    "en": "Booking request",
+    "ar": "طلب حجز"
+  },
+  "Pickup / الاستلام": {
+    "en": "Pickup",
+    "ar": "الاستلام"
+  },
+  "Return / الإرجاع": {
+    "en": "Return",
+    "ar": "الإرجاع"
+  },
+  "Name / الاسم": {
+    "en": "Name",
+    "ar": "الاسم"
+  },
+  "Phone / الهاتف": {
+    "en": "Phone",
+    "ar": "الهاتف"
+  },
+  "License / الرخصة": {
+    "en": "License",
+    "ar": "الرخصة"
+  },
+  "License": {
+    "en": "License",
+    "ar": "الرخصة"
+  },
+  "الرخصة": {
+    "en": "License",
+    "ar": "الرخصة"
+  },
+  "أوافق على الشروط / I accept the rental terms": {
+    "en": "I accept the rental terms",
+    "ar": "أوافق على الشروط"
+  },
+  "I accept the rental terms": {
+    "en": "I accept the rental terms",
+    "ar": "أوافق على الشروط"
+  },
+  "أوافق على الشروط": {
+    "en": "I accept the rental terms",
+    "ar": "أوافق على الشروط"
+  },
+  "إرسال الطلب / Request booking": {
+    "en": "Request booking",
+    "ar": "إرسال الطلب"
+  },
+  "Request booking": {
+    "en": "Request booking",
+    "ar": "إرسال الطلب"
+  },
+  "إرسال الطلب": {
+    "en": "Request booking",
+    "ar": "إرسال الطلب"
+  },
+  "جواز الإيجار / Rental passport ·": {
+    "en": "Rental passport ·",
+    "ar": "جواز الإيجار"
+  },
+  "Rental passport ·": {
+    "en": "Rental passport ·",
+    "ar": "جواز الإيجار"
+  },
+  "جواز الإيجار": {
+    "en": "Rental passport ·",
+    "ar": "جواز الإيجار"
+  },
+  "Confirm / تأكيد": {
+    "en": "Confirm",
+    "ar": "تأكيد"
+  },
+  "Confirm": {
+    "en": "Confirm",
+    "ar": "تأكيد"
+  },
+  "تأكيد": {
+    "en": "Confirm",
+    "ar": "تأكيد"
+  },
+  "Dispute / اعتراض": {
+    "en": "Dispute",
+    "ar": "اعتراض"
+  },
+  "Dispute": {
+    "en": "Dispute",
+    "ar": "اعتراض"
+  },
+  "اعتراض": {
+    "en": "Dispute",
+    "ar": "اعتراض"
+  },
+  "No inspection / لا يوجد فحص": {
+    "en": "No inspection",
+    "ar": "لا يوجد فحص"
+  },
+  "No inspection": {
+    "en": "No inspection",
+    "ar": "لا يوجد فحص"
+  },
+  "لا يوجد فحص": {
+    "en": "No inspection",
+    "ar": "لا يوجد فحص"
+  },
+  "Save inspection / حفظ الفحص": {
+    "en": "Save inspection",
+    "ar": "حفظ الفحص"
+  },
+  "Save inspection": {
+    "en": "Save inspection",
+    "ar": "حفظ الفحص"
+  },
+  "حفظ الفحص": {
+    "en": "Save inspection",
+    "ar": "حفظ الفحص"
+  },
+  "Review / تقييم": {
+    "en": "Review",
+    "ar": "تقييم"
+  },
+  "Review": {
+    "en": "Review",
+    "ar": "تقييم"
+  },
+  "تقييم": {
+    "en": "Review",
+    "ar": "تقييم"
+  },
+  "Publish / نشر": {
+    "en": "Publish",
+    "ar": "نشر"
+  },
+  "Publish": {
+    "en": "Publish",
+    "ar": "نشر"
+  },
+  "نشر": {
+    "en": "Publish",
+    "ar": "نشر"
+  },
+  "Stripe TEST payment / دفع تجريبي": {
+    "en": "Stripe TEST payment",
+    "ar": "دفع تجريبي"
+  },
+  "Stripe TEST payment": {
+    "en": "Stripe TEST payment",
+    "ar": "دفع تجريبي"
+  },
+  "دفع تجريبي": {
+    "en": "Stripe TEST payment",
+    "ar": "دفع تجريبي"
+  },
+  "الحجوزات وحالة الدفع / Bookings and payment status": {
+    "en": "Bookings and payment status",
+    "ar": "الحجوزات وحالة الدفع"
+  },
+  "Bookings and payment status": {
+    "en": "Bookings and payment status",
+    "ar": "الحجوزات وحالة الدفع"
+  },
+  "الحجوزات وحالة الدفع": {
+    "en": "Bookings and payment status",
+    "ar": "الحجوزات وحالة الدفع"
+  },
+  "الملف الشخصي / Profile": {
+    "en": "Profile",
+    "ar": "الملف الشخصي"
+  },
+  "الملف الشخصي": {
+    "en": "Profile",
+    "ar": "الملف الشخصي"
+  },
+  "تسجيل الخروج / Logout": {
+    "en": "Logout",
+    "ar": "تسجيل الخروج"
+  },
+  "Logout": {
+    "en": "Logout",
+    "ar": "تسجيل الخروج"
+  },
+  "تسجيل الخروج": {
+    "en": "Logout",
+    "ar": "تسجيل الخروج"
+  },
+  "المعاملات / Transactions": {
+    "en": "Transactions",
+    "ar": "المعاملات"
+  },
+  "Transactions": {
+    "en": "Transactions",
+    "ar": "المعاملات"
+  },
+  "المعاملات": {
+    "en": "Transactions",
+    "ar": "المعاملات"
+  },
+  "Smart Finder / اقتراح سيارات": {
+    "en": "Smart Finder",
+    "ar": "اقتراح سيارات"
+  },
+  "Smart Finder": {
+    "en": "Smart Finder",
+    "ar": "اقتراح سيارات"
+  },
+  "اقتراح سيارات": {
+    "en": "Smart Finder",
+    "ar": "اقتراح سيارات"
+  },
+  "المواصفات / Specifications": {
+    "en": "Specifications",
+    "ar": "المواصفات"
+  },
+  "Specifications": {
+    "en": "Specifications",
+    "ar": "المواصفات"
+  },
+  "المواصفات": {
+    "en": "Specifications",
+    "ar": "المواصفات"
+  },
+  "شروط التأجير / Rental terms": {
+    "en": "Rental terms",
+    "ar": "شروط التأجير"
+  },
+  "Rental terms": {
+    "en": "Rental terms",
+    "ar": "شروط التأجير"
+  },
+  "شروط التأجير": {
+    "en": "Rental policies",
+    "ar": "شروط التأجير"
+  },
+  "Insurance excess / التحمل:": {
+    "en": "Insurance excess",
+    "ar": "التحمل:"
+  },
+  "التحمل:": {
+    "en": "Insurance excess",
+    "ar": "التحمل:"
+  },
+  "Deposit collected separately at pickup / الوديعة منفصلة عند الاستلام:": {
+    "en": "Deposit collected separately at pickup",
+    "ar": "الوديعة منفصلة عند الاستلام:"
+  },
+  "Deposit collected separately at pickup": {
+    "en": "Deposit collected separately at pickup",
+    "ar": "الوديعة منفصلة عند الاستلام:"
+  },
+  "الوديعة منفصلة عند الاستلام:": {
+    "en": "Deposit collected separately at pickup",
+    "ar": "الوديعة منفصلة عند الاستلام:"
+  },
+  "Verified reviews / تقييمات موثقة": {
+    "en": "Verified reviews",
+    "ar": "تقييمات موثقة"
+  },
+  "Verified reviews": {
+    "en": "Verified reviews",
+    "ar": "تقييمات موثقة"
+  },
+  "تقييمات موثقة": {
+    "en": "Verified reviews",
+    "ar": "تقييمات موثقة"
+  },
+  "No verified reviews / لا توجد تقييمات موثقة": {
+    "en": "No verified reviews",
+    "ar": "لا توجد تقييمات موثقة"
+  },
+  "No verified reviews": {
+    "en": "No verified reviews",
+    "ar": "لا توجد تقييمات موثقة"
+  },
+  "لا توجد تقييمات موثقة": {
+    "en": "No verified reviews",
+    "ar": "لا توجد تقييمات موثقة"
+  },
+  "Mandatory fee / الرسوم:": {
+    "en": "Mandatory fee",
+    "ar": "الرسوم:"
+  },
+  "الرسوم:": {
+    "en": "Mandatory fee",
+    "ar": "الرسوم:"
+  },
+  "Basic insurance included / التأمين الأساسي مشمول": {
+    "en": "Basic insurance included",
+    "ar": "التأمين الأساسي مشمول"
+  },
+  "Basic insurance included": {
+    "en": "Basic insurance included",
+    "ar": "التأمين الأساسي مشمول"
+  },
+  "التأمين الأساسي مشمول": {
+    "en": "Basic insurance included",
+    "ar": "التأمين الأساسي مشمول"
+  },
+  "طلب حجز / Request booking": {
+    "en": "Request booking",
+    "ar": "طلب حجز"
+  },
+  "Academic local mail log only / سجل بريد محلي فقط": {
+    "en": "Academic local mail log only",
+    "ar": "سجل بريد محلي فقط"
+  },
+  "Academic local mail log only": {
+    "en": "Academic local mail log only",
+    "ar": "سجل بريد محلي فقط"
+  },
+  "سجل بريد محلي فقط": {
+    "en": "Academic local mail log only",
+    "ar": "سجل بريد محلي فقط"
+  },
+  "Smart Car Finder / ابحث عن سيارتك": {
+    "en": "Smart Car Finder",
+    "ar": "ابحث عن سيارتك"
+  },
+  "Smart Car Finder": {
+    "en": "Smart Car Finder",
+    "ar": "ابحث عن سيارتك"
+  },
+  "ابحث عن سيارتك": {
+    "en": "Smart Car Finder",
+    "ar": "ابحث عن سيارتك"
+  },
+  "Find matches / اقتراح سيارات": {
+    "en": "Find matches",
+    "ar": "اقتراح سيارات"
+  },
+  "Find matches": {
+    "en": "Find matches",
+    "ar": "اقتراح سيارات"
+  },
+  "اختر التواريخ للتحقق من التوفر / Select dates to check availability.": {
+    "en": "Select dates to check availability.",
+    "ar": "اختر التواريخ للتحقق من التوفر"
+  },
+  "Select dates to check availability.": {
+    "en": "Select dates to check availability.",
+    "ar": "اختر التواريخ للتحقق من التوفر"
+  },
+  "اختر التواريخ للتحقق من التوفر": {
+    "en": "Select dates to check availability.",
+    "ar": "اختر التواريخ للتحقق من التوفر"
+  },
+  "لا توجد عروض مؤهلة حاليًا / No eligible listings.": {
+    "en": "No eligible listings.",
+    "ar": "لا توجد عروض مؤهلة حاليًا"
+  },
+  "No eligible listings.": {
+    "en": "No eligible listings.",
+    "ar": "لا توجد عروض مؤهلة حاليًا"
+  },
+  "لا توجد عروض مؤهلة حاليًا": {
+    "en": "No eligible listings.",
+    "ar": "لا توجد عروض مؤهلة حاليًا"
+  },
+  "الفلاتر / Filters": {
+    "en": "Filters",
+    "ar": "الفلاتر"
+  },
+  "Filters": {
+    "en": "Filters",
+    "ar": "الفلاتر"
+  },
+  "الفلاتر": {
+    "en": "Filters",
+    "ar": "الفلاتر"
+  },
+  "Brand / الماركة": {
+    "en": "Brand",
+    "ar": "الماركة"
+  },
+  "Max JOD/day / أعلى سعر": {
+    "en": "Max JOD/day",
+    "ar": "أعلى سعر"
+  },
+  "Max JOD/day": {
+    "en": "Max JOD/day",
+    "ar": "أعلى سعر"
+  },
+  "أعلى سعر": {
+    "en": "Max JOD/day",
+    "ar": "أعلى سعر"
+  },
+  "Passengers / الركاب": {
+    "en": "Passengers",
+    "ar": "الركاب"
+  },
+  "Category / الفئة": {
+    "en": "Category",
+    "ar": "الفئة"
+  },
+  "All / الكل": {
+    "en": "All",
+    "ar": "الكل"
+  },
+  "Transmission / ناقل الحركة": {
+    "en": "Transmission",
+    "ar": "ناقل الحركة"
+  },
+  "Sort / الترتيب": {
+    "en": "Sort",
+    "ar": "الترتيب"
+  },
+  "Sort": {
+    "en": "Sort",
+    "ar": "الترتيب"
+  },
+  "Price ascending / الأقل": {
+    "en": "Price ascending",
+    "ar": "الأقل"
+  },
+  "Price ascending": {
+    "en": "Price ascending",
+    "ar": "الأقل"
+  },
+  "الأقل": {
+    "en": "Price ascending",
+    "ar": "الأقل"
+  },
+  "Price descending / الأعلى": {
+    "en": "Price descending",
+    "ar": "الأعلى"
+  },
+  "Price descending": {
+    "en": "Price descending",
+    "ar": "الأعلى"
+  },
+  "الأعلى": {
+    "en": "Price descending",
+    "ar": "الأعلى"
+  },
+  "Fuel / الوقود": {
+    "en": "Fuel",
+    "ar": "الوقود"
+  },
+  "السيارات المتاحة / Available vehicles": {
+    "en": "Available vehicles",
+    "ar": "السيارات المتاحة"
+  },
+  "Available vehicles": {
+    "en": "Available vehicles",
+    "ar": "السيارات المتاحة"
+  },
+  "السيارات المتاحة": {
+    "en": "Available cars",
+    "ar": "السيارات المتاحة"
+  },
+  "مقارنة / Compare": {
+    "en": "Compare",
+    "ar": "مقارنة"
+  },
+  "Compare": {
+    "en": "Compare",
+    "ar": "المقارنة"
+  },
+  "مقارنة": {
+    "en": "Compare",
+    "ar": "مقارنة"
+  },
+  "لا توجد سيارات متاحة للفترة المطلوبة / No eligible vehicles match this period.": {
+    "en": "No eligible vehicles match this period.",
+    "ar": "لا توجد سيارات متاحة للفترة المطلوبة"
+  },
+  "No eligible vehicles match this period.": {
+    "en": "No eligible vehicles match this period.",
+    "ar": "لا توجد سيارات متاحة للفترة المطلوبة"
+  },
+  "لا توجد سيارات متاحة للفترة المطلوبة": {
+    "en": "No eligible vehicles match this period.",
+    "ar": "لا توجد سيارات متاحة للفترة المطلوبة"
+  },
+  "Previous / السابق": {
+    "en": "Previous",
+    "ar": "السابق"
+  },
+  "Next / التالي": {
+    "en": "Next",
+    "ar": "التالي"
+  },
+  "مقارنة حتى 3 سيارات / Compare up to 3": {
+    "en": "Compare up to 3",
+    "ar": "مقارنة حتى 3 سيارات"
+  },
+  "Compare up to 3": {
+    "en": "Compare up to 3",
+    "ar": "مقارنة حتى 3 سيارات"
+  },
+  "مقارنة حتى 3 سيارات": {
+    "en": "Compare up to 3",
+    "ar": "مقارنة حتى 3 سيارات"
+  },
+  "Skip to content": {
+    "en": "Skip to content",
+    "ar": "انتقل إلى المحتوى"
+  },
+  "انتقل إلى المحتوى": {
+    "en": "Skip to content",
+    "ar": "انتقل إلى المحتوى"
+  },
+  "Home": {
+    "en": "Home",
+    "ar": "الرئيسية"
+  },
+  "الرئيسية": {
+    "en": "Home",
+    "ar": "الرئيسية"
+  },
+  "For companies": {
+    "en": "For companies",
+    "ar": "للشركات"
+  },
+  "للشركات": {
+    "en": "For companies",
+    "ar": "للشركات"
+  },
+  "My bookings": {
+    "en": "My bookings",
+    "ar": "حجوزاتي"
+  },
+  "حجوزاتي": {
+    "en": "My bookings",
+    "ar": "حجوزاتي"
+  },
+  "Sign in": {
+    "en": "Sign in",
+    "ar": "تسجيل الدخول"
+  },
+  "دخول": {
+    "en": "Sign in",
+    "ar": "دخول"
+  },
+  "A clearer, more trustworthy rental journey in Jordan.": {
+    "en": "A clearer, more trustworthy rental journey in Jordan.",
+    "ar": "بحث وحجز أكثر وضوحاً وثقة في الأردن."
+  },
+  "بحث وحجز أكثر وضوحاً وثقة في الأردن.": {
+    "en": "A clearer, more trustworthy rental journey in Jordan.",
+    "ar": "بحث وحجز أكثر وضوحاً وثقة في الأردن."
+  },
+  "About": {
+    "en": "About",
+    "ar": "من نحن"
+  },
+  "من نحن": {
+    "en": "About us",
+    "ar": "من نحن"
+  },
+  "FAQ": {
+    "en": "FAQ",
+    "ar": "الأسئلة الشائعة"
+  },
+  "الأسئلة الشائعة": {
+    "en": "Frequently asked questions",
+    "ar": "الأسئلة الشائعة"
+  },
+  "Contact": {
+    "en": "Contact",
+    "ar": "تواصل معنا"
+  },
+  "تواصل معنا": {
+    "en": "Contact",
+    "ar": "تواصل معنا"
+  },
+  "Terms": {
+    "en": "Terms",
+    "ar": "الشروط"
+  },
+  "الشروط": {
+    "en": "Terms",
+    "ar": "الشروط"
+  },
+  "Privacy": {
+    "en": "Privacy",
+    "ar": "الخصوصية"
+  },
+  "الخصوصية": {
+    "en": "Privacy",
+    "ar": "الخصوصية"
+  },
+  "Frontend preview — no live bookings or transactions.": {
+    "en": "Frontend preview — no live bookings or transactions.",
+    "ar": "نسخة معاينة للواجهات — لا حجوزات أو معاملات فعلية."
+  },
+  "نسخة معاينة للواجهات — لا حجوزات أو معاملات فعلية.": {
+    "en": "Frontend preview — no live bookings or transactions.",
+    "ar": "نسخة معاينة للواجهات — لا حجوزات أو معاملات فعلية."
+  },
+  "Frontend preview": {
+    "en": "Frontend preview",
+    "ar": "نسخة واجهات فقط"
+  },
+  "نسخة واجهات فقط": {
+    "en": "Frontend preview",
+    "ar": "نسخة واجهات فقط"
+  },
+  "Overview": {
+    "en": "Overview",
+    "ar": "نظرة عامة"
+  },
+  "نظرة عامة": {
+    "en": "Overview",
+    "ar": "نظرة عامة"
+  },
+  "Earnings": {
+    "en": "Earnings",
+    "ar": "الإيرادات"
+  },
+  "الإيرادات": {
+    "en": "Earnings",
+    "ar": "الإيرادات"
+  },
+  "Admin portal": {
+    "en": "Admin portal",
+    "ar": "لوحة الأدمن"
+  },
+  "لوحة الأدمن": {
+    "en": "Admin dashboard",
+    "ar": "لوحة الأدمن"
+  },
+  "Company approvals": {
+    "en": "Company approvals",
+    "ar": "طلبات اعتماد الشركات"
+  },
+  "طلبات الشركات": {
+    "en": "Company applications",
+    "ar": "طلبات الشركات"
+  },
+  "Data unavailable": {
+    "en": "Data unavailable",
+    "ar": "البيانات غير متاحة"
+  },
+  "البيانات غير متاحة": {
+    "en": "Data unavailable",
+    "ar": "البيانات غير متاحة"
+  },
+  "Frontend preview only. No data is submitted or saved.": {
+    "en": "Frontend preview only. No data is submitted or saved.",
+    "ar": "هذه واجهة عرض فقط. لا يتم إرسال أو حفظ أي بيانات."
+  },
+  "هذه واجهة عرض فقط. لا يتم إرسال أو حفظ أي بيانات.": {
+    "en": "Frontend preview only. No data is submitted or saved.",
+    "ar": "هذه واجهة عرض فقط. لا يتم إرسال أو حفظ أي بيانات."
+  },
+  "Pick-up city": {
+    "en": "Pick-up city",
+    "ar": "مدينة الاستلام"
+  },
+  "Choose a city": {
+    "en": "Choose a city",
+    "ar": "اختر المدينة"
+  },
+  "اختر المدينة": {
+    "en": "Choose a city",
+    "ar": "اختر المدينة"
+  },
+  "Vehicle category": {
+    "en": "Vehicle category",
+    "ar": "نوع السيارة"
+  },
+  "نوع السيارة": {
+    "en": "Vehicle category",
+    "ar": "نوع السيارة"
+  },
+  "All categories": {
+    "en": "All categories",
+    "ar": "كل الفئات"
+  },
+  "كل الفئات": {
+    "en": "All categories",
+    "ar": "كل الفئات"
+  },
+  "Search cars": {
+    "en": "Search cars",
+    "ar": "ابحث عن سيارة"
+  },
+  "ابحث عن سيارة": {
+    "en": "Search cars",
+    "ar": "ابحث عن سيارة"
+  },
+  "Car rental in Jordan": {
+    "en": "Car rental in Jordan",
+    "ar": "تأجير السيارات في الأردن"
+  },
+  "تأجير السيارات في الأردن": {
+    "en": "Car rental in Jordan",
+    "ar": "تأجير السيارات في الأردن"
+  },
+  "Rent your car with confidence": {
+    "en": "Rent your car with confidence",
+    "ar": "استأجر سيارتك بكل سهولة وثقة"
+  },
+  "استأجر سيارتك بكل سهولة وثقة": {
+    "en": "Rent your car with confidence",
+    "ar": "استأجر سيارتك بكل سهولة وثقة"
+  },
+  "Compare rental options by location and budget, and understand the terms before booking.": {
+    "en": "Compare rental options by location and budget, and understand the terms before booking.",
+    "ar": "قارن خيارات التأجير حسب موقعك وميزانيتك، وتعرّف على الشروط قبل الحجز."
+  },
+  "قارن خيارات التأجير حسب موقعك وميزانيتك، وتعرّف على الشروط قبل الحجز.": {
+    "en": "Compare rental options by location and budget, and understand the terms before booking.",
+    "ar": "قارن خيارات التأجير حسب موقعك وميزانيتك، وتعرّف على الشروط قبل الحجز."
+  },
+  "Choose your vehicle category": {
+    "en": "Choose your vehicle category",
+    "ar": "اختر فئة السيارة"
+  },
+  "اختر فئة السيارة": {
+    "en": "Choose your vehicle category",
+    "ar": "اختر فئة السيارة"
+  },
+  "Available cars": {
+    "en": "Available cars",
+    "ar": "السيارات المتاحة"
+  },
+  "Browse cars": {
+    "en": "Browse cars",
+    "ar": "عرض السيارات"
+  },
+  "عرض السيارات": {
+    "en": "Browse cars",
+    "ar": "عرض السيارات"
+  },
+  "No published offers": {
+    "en": "No published offers",
+    "ar": "لا توجد عروض منشورة"
+  },
+  "لا توجد عروض منشورة": {
+    "en": "No published offers",
+    "ar": "لا توجد عروض منشورة"
+  },
+  "Explore the search interface; live rentals are not available in this preview.": {
+    "en": "Explore the search interface; live rentals are not available in this preview.",
+    "ar": "تصفح واجهة البحث؛ لا تتوفر حجوزات فعلية في نسخة المعاينة."
+  },
+  "تصفح واجهة البحث؛ لا تتوفر حجوزات فعلية في نسخة المعاينة.": {
+    "en": "Explore the search interface; live rentals are not available in this preview.",
+    "ar": "تصفح واجهة البحث؛ لا تتوفر حجوزات فعلية في نسخة المعاينة."
+  },
+  "Why Yalla Car?": {
+    "en": "Why Yalla Car?",
+    "ar": "لماذا يلا كار؟"
+  },
+  "لماذا يلا كار؟": {
+    "en": "Why Yalla Car?",
+    "ar": "لماذا يلا كار؟"
+  },
+  "Transparent pricing": {
+    "en": "Transparent pricing",
+    "ar": "سعر واضح"
+  },
+  "سعر واضح": {
+    "en": "Transparent pricing",
+    "ar": "سعر واضح"
+  },
+  "Know the rental cost, deposit and insurance before booking.": {
+    "en": "Know the rental cost, deposit and insurance before booking.",
+    "ar": "اعرف التكلفة والوديعة والتأمين قبل الحجز."
+  },
+  "اعرف التكلفة والوديعة والتأمين قبل الحجز.": {
+    "en": "Know the rental cost, deposit and insurance before booking.",
+    "ar": "اعرف التكلفة والوديعة والتأمين قبل الحجز."
+  },
+  "Trust and documentation": {
+    "en": "Trust and documentation",
+    "ar": "ثقة وتوثيق"
+  },
+  "ثقة وتوثيق": {
+    "en": "Trust and documentation",
+    "ar": "ثقة وتوثيق"
+  },
+  "A design focused on clear rental terms and vehicle condition.": {
+    "en": "A design focused on clear rental terms and vehicle condition.",
+    "ar": "تصميم يركز على وضوح شروط الشركات وحالة السيارة."
+  },
+  "تصميم يركز على وضوح شروط الشركات وحالة السيارة.": {
+    "en": "A design focused on clear rental terms and vehicle condition.",
+    "ar": "تصميم يركز على وضوح شروط الشركات وحالة السيارة."
+  },
+  "Easier comparison": {
+    "en": "Easier comparison",
+    "ar": "اختيار أسهل"
+  },
+  "اختيار أسهل": {
+    "en": "Easier comparison",
+    "ar": "اختيار أسهل"
+  },
+  "Compare cars based on your trip needs.": {
+    "en": "Compare cars based on your trip needs.",
+    "ar": "قارن السيارات حسب احتياجات الرحلة."
+  },
+  "قارن السيارات حسب احتياجات الرحلة.": {
+    "en": "Compare cars based on your trip needs.",
+    "ar": "قارن السيارات حسب احتياجات الرحلة."
+  },
+  "How it works": {
+    "en": "How it works",
+    "ar": "كيف يعمل؟"
+  },
+  "كيف يعمل؟": {
+    "en": "How it works",
+    "ar": "كيف يعمل؟"
+  },
+  "1. Search": {
+    "en": "1. Search",
+    "ar": "1. ابحث"
+  },
+  "1. ابحث": {
+    "en": "1. Search",
+    "ar": "1. ابحث"
+  },
+  "Choose a city and rental dates.": {
+    "en": "Choose a city and rental dates.",
+    "ar": "اختر المدينة وفترة التأجير."
+  },
+  "اختر المدينة وفترة التأجير.": {
+    "en": "Choose a city and rental dates.",
+    "ar": "اختر المدينة وفترة التأجير."
+  },
+  "2. Compare": {
+    "en": "2. Compare",
+    "ar": "2. قارن"
+  },
+  "2. قارن": {
+    "en": "2. Compare",
+    "ar": "2. قارن"
+  },
+  "Review the vehicle, cost and terms.": {
+    "en": "Review the vehicle, cost and terms.",
+    "ar": "راجع السيارة والتكلفة والشروط."
+  },
+  "راجع السيارة والتكلفة والشروط.": {
+    "en": "Review the vehicle, cost and terms.",
+    "ar": "راجع السيارة والتكلفة والشروط."
+  },
+  "3. Book": {
+    "en": "3. Book",
+    "ar": "3. احجز"
+  },
+  "3. احجز": {
+    "en": "3. Book",
+    "ar": "3. احجز"
+  },
+  "Request your booking and wait for company approval before test payment.": {
+    "en": "Request your booking and wait for company approval before test payment.",
+    "ar": "أرسل الطلب، وانتظر موافقة الشركة قبل الدفع."
+  },
+  "أرسل الطلب، وانتظر موافقة الشركة قبل الدفع التجريبي.": {
+    "en": "Request your booking and wait for company approval before test payment.",
+    "ar": "أرسل الطلب، وانتظر موافقة الشركة قبل الدفع."
+  },
+  "Run a rental company?": {
+    "en": "Run a rental company?",
+    "ar": "هل تدير شركة تأجير؟"
+  },
+  "هل تدير شركة تأجير؟": {
+    "en": "Run a rental company?",
+    "ar": "هل تدير شركة تأجير؟"
+  },
+  "Explore the platform and fleet management interface.": {
+    "en": "Explore the platform and fleet management interface.",
+    "ar": "تعرّف على فكرة المنصة وواجهة إدارة الأسطول."
+  },
+  "تعرّف على فكرة المنصة وواجهة إدارة الأسطول.": {
+    "en": "Explore the platform and fleet management interface.",
+    "ar": "تعرّف على فكرة المنصة وواجهة إدارة الأسطول."
+  },
+  "Explore company access": {
+    "en": "Explore company access",
+    "ar": "انضم كشركة"
+  },
+  "انضم كشركة": {
+    "en": "Explore company access",
+    "ar": "انضم كشركة"
+  },
+  "Yalla Car": {
+    "en": "Yalla Car",
+    "ar": "يلا كار"
+  },
+  "يلا كار": {
+    "en": "Yalla Car",
+    "ar": "يلا كار"
+  },
+  "Search results": {
+    "en": "Search results",
+    "ar": "نتائج البحث"
+  },
+  "نتائج البحث": {
+    "en": "Search results",
+    "ar": "نتائج البحث"
+  },
+  "Maximum daily price (JOD)": {
+    "en": "Maximum daily price (JOD)",
+    "ar": "الحد الأعلى للسعر اليومي (د.أ)"
+  },
+  "الحد الأعلى للسعر اليومي (د.أ)": {
+    "en": "Maximum daily price (JOD)",
+    "ar": "الحد الأعلى للسعر اليومي (د.أ)"
+  },
+  "عدد المقاعد": {
+    "en": "Seats",
+    "ar": "عدد المقاعد"
+  },
+  "Any": {
+    "en": "Any",
+    "ar": "الكل"
+  },
+  "Apply filters": {
+    "en": "Apply filters",
+    "ar": "تطبيق الفلاتر"
+  },
+  "تطبيق الفلاتر": {
+    "en": "Apply filters",
+    "ar": "تطبيق الفلاتر"
+  },
+  "No results available": {
+    "en": "No results available",
+    "ar": "لا توجد نتائج متاحة"
+  },
+  "لا توجد نتائج متاحة": {
+    "en": "No results available",
+    "ar": "لا توجد نتائج متاحة"
+  },
+  "Availability and prices will appear once company data is connected.": {
+    "en": "Availability and prices will appear once company data is connected.",
+    "ar": "التوفر والأسعار ستُعرض بعد ربط بيانات الشركات."
+  },
+  "التوفر والأسعار ستُعرض بعد ربط بيانات الشركات.": {
+    "en": "Availability and prices will appear once company data is connected.",
+    "ar": "التوفر والأسعار ستُعرض بعد ربط بيانات الشركات."
+  },
+  "Preview details": {
+    "en": "Preview details",
+    "ar": "معاينة التفاصيل"
+  },
+  "معاينة التفاصيل": {
+    "en": "Preview details",
+    "ar": "معاينة التفاصيل"
+  },
+  "Compare cars": {
+    "en": "Compare cars",
+    "ar": "مقارنة السيارات"
+  },
+  "مقارنة السيارات": {
+    "en": "Compare cars",
+    "ar": "مقارنة السيارات"
+  },
+  "Compare up to three cars when offers are available.": {
+    "en": "Compare up to three cars when offers are available.",
+    "ar": "قارن حتى ثلاث سيارات عند توفر العروض."
+  },
+  "قارن حتى ثلاث سيارات عند توفر العروض.": {
+    "en": "Compare up to three cars when offers are available.",
+    "ar": "قارن حتى ثلاث سيارات عند توفر العروض."
+  },
+  "Cost and terms summary": {
+    "en": "Cost and terms summary",
+    "ar": "ملخص التكلفة والشروط"
+  },
+  "ملخص التكلفة والشروط": {
+    "en": "Cost and terms summary",
+    "ar": "ملخص التكلفة والشروط"
+  },
+  "Rental cost": {
+    "en": "Rental cost",
+    "ar": "تكلفة الإيجار"
+  },
+  "تكلفة الإيجار": {
+    "en": "Rental cost",
+    "ar": "تكلفة الإيجار"
+  },
+  "Basic insurance": {
+    "en": "Basic insurance",
+    "ar": "التأمين الأساسي"
+  },
+  "التأمين الأساسي": {
+    "en": "Basic insurance",
+    "ar": "التأمين الأساسي"
+  },
+  "Mandatory fees": {
+    "en": "Mandatory fees",
+    "ar": "الرسوم الإلزامية"
+  },
+  "Delivery": {
+    "en": "Delivery",
+    "ar": "التوصيل"
+  },
+  "التوصيل": {
+    "en": "Delivery",
+    "ar": "التوصيل"
+  },
+  "Rental total": {
+    "en": "Rental total",
+    "ar": "إجمالي الإيجار"
+  },
+  "إجمالي الإيجار": {
+    "en": "Rental total",
+    "ar": "إجمالي الإيجار"
+  },
+  "Separate refundable deposit": {
+    "en": "Separate refundable deposit",
+    "ar": "وديعة مستردة منفصلة"
+  },
+  "وديعة مستردة منفصلة": {
+    "en": "Separate refundable deposit",
+    "ar": "وديعة مستردة منفصلة"
+  },
+  "Mileage allowance": {
+    "en": "Mileage allowance",
+    "ar": "الكيلومترات المسموحة"
+  },
+  "الكيلومترات المسموحة": {
+    "en": "Mileage allowance",
+    "ar": "الكيلومترات المسموحة"
+  },
+  "Cancellation policy": {
+    "en": "Cancellation policy",
+    "ar": "شروط الإلغاء"
+  },
+  "شروط الإلغاء": {
+    "en": "Cancellation policy",
+    "ar": "شروط الإلغاء"
+  },
+  "No live quote is available in this version.": {
+    "en": "No live quote is available in this version.",
+    "ar": "لا توجد تسعيرة حقيقية في هذه النسخة."
+  },
+  "لا توجد تسعيرة حقيقية في هذه النسخة.": {
+    "en": "No live quote is available in this version.",
+    "ar": "لا توجد تسعيرة حقيقية في هذه النسخة."
+  },
+  "No vehicle selected": {
+    "en": "No vehicle selected",
+    "ar": "لم يتم تحديد سيارة"
+  },
+  "لم يتم تحديد سيارة": {
+    "en": "No vehicle selected",
+    "ar": "لم يتم تحديد سيارة"
+  },
+  "Illustrative gallery for the interface, not a rental offer.": {
+    "en": "Illustrative gallery for the interface, not a rental offer.",
+    "ar": "معرض توضيحي لمعاينة التصميم، وليس سيارة معروضة للإيجار."
+  },
+  "معرض توضيحي لمعاينة التصميم، وليس سيارة معروضة للإيجار.": {
+    "en": "Illustrative gallery for the interface, not a rental offer.",
+    "ar": "معرض توضيحي لمعاينة التصميم، وليس سيارة معروضة للإيجار."
+  },
+  "الموديل": {
+    "en": "Model",
+    "ar": "الموديل"
+  },
+  "مكان الاستلام": {
+    "en": "Pickup location",
+    "ar": "مكان الاستلام"
+  },
+  "Back to search": {
+    "en": "Back to search",
+    "ar": "العودة للبحث"
+  },
+  "العودة للبحث": {
+    "en": "Back to search",
+    "ar": "العودة للبحث"
+  },
+  "Preview checkout": {
+    "en": "Preview checkout",
+    "ar": "معاينة صفحة الحجز"
+  },
+  "معاينة صفحة الحجز": {
+    "en": "Preview checkout",
+    "ar": "معاينة صفحة الحجز"
+  },
+  "Vehicle details": {
+    "en": "Vehicle details",
+    "ar": "تفاصيل السيارة"
+  },
+  "تفاصيل السيارة": {
+    "en": "Vehicle details",
+    "ar": "تفاصيل السيارة"
+  },
+  "البحث": {
+    "en": "Search",
+    "ar": "البحث"
+  },
+  "Checkout": {
+    "en": "Checkout",
+    "ar": "الحجز"
+  },
+  "الحجز": {
+    "en": "Booking",
+    "ar": "الحجز"
+  },
+  "Full name": {
+    "en": "Full name",
+    "ar": "الاسم الكامل"
+  },
+  "الاسم الكامل": {
+    "en": "Full name",
+    "ar": "الاسم الكامل"
+  },
+  "رقم الهاتف": {
+    "en": "Phone",
+    "ar": "رقم الهاتف"
+  },
+  "Driving licence number": {
+    "en": "Driving licence number",
+    "ar": "رقم رخصة القيادة"
+  },
+  "رقم رخصة القيادة": {
+    "en": "Driving licence number",
+    "ar": "رقم رخصة القيادة"
+  },
+  "Rental period": {
+    "en": "Rental period",
+    "ar": "فترة التأجير"
+  },
+  "فترة التأجير": {
+    "en": "Rental period",
+    "ar": "فترة التأجير"
+  },
+  "Payment method": {
+    "en": "Payment method",
+    "ar": "طريقة الدفع"
+  },
+  "طريقة الدفع": {
+    "en": "Payment method",
+    "ar": "طريقة الدفع"
+  },
+  "Payment option": {
+    "en": "Payment option",
+    "ar": "خيار الدفع"
+  },
+  "خيار الدفع": {
+    "en": "Payment option",
+    "ar": "خيار الدفع"
+  },
+  "Choose payment later": {
+    "en": "Choose payment later",
+    "ar": "اختر طريقة الدفع لاحقاً"
+  },
+  "اختر طريقة الدفع لاحقاً": {
+    "en": "Choose payment later",
+    "ar": "اختر طريقة الدفع لاحقاً"
+  },
+  "Confirm booking": {
+    "en": "Confirm booking",
+    "ar": "تأكيد الحجز"
+  },
+  "تأكيد الحجز": {
+    "en": "Confirm booking",
+    "ar": "تأكيد الحجز"
+  },
+  "Driver details": {
+    "en": "Driver details",
+    "ar": "بيانات السائق"
+  },
+  "بيانات السائق": {
+    "en": "Driver details",
+    "ar": "بيانات السائق"
+  },
+  "Back to vehicle details": {
+    "en": "Back to vehicle details",
+    "ar": "العودة لتفاصيل السيارة"
+  },
+  "العودة لتفاصيل السيارة": {
+    "en": "Back to vehicle details",
+    "ar": "العودة لتفاصيل السيارة"
+  },
+  "Yalla Car is a Jordan-focused rental marketplace concept connecting licensed rental companies and renters through a clear search, comparison and booking experience.": {
+    "en": "Yalla Car is a Jordan-focused rental marketplace concept connecting licensed rental companies and renters through a clear search, comparison and booking experience.",
+    "ar": "يلا كار مشروع منصة وسيطة لتأجير السيارات في الأردن، يجمع شركات التأجير المرخصة والمستأجرين ضمن تجربة بحث ومقارنة وحجز واضحة."
+  },
+  "يلا كار مشروع منصة وسيطة لتأجير السيارات في الأردن، يجمع شركات التأجير المرخصة والمستأجرين ضمن تجربة بحث ومقارنة وحجز واضحة.": {
+    "en": "Yalla Car is a Jordan-focused rental marketplace concept connecting licensed rental companies and renters through a clear search, comparison and booking experience.",
+    "ar": "يلا كار مشروع منصة وسيطة لتأجير السيارات في الأردن، يجمع شركات التأجير المرخصة والمستأجرين ضمن تجربة بحث ومقارنة وحجز واضحة."
+  },
+  "The Yalla Car idea": {
+    "en": "The Yalla Car idea",
+    "ar": "فكرة يلا كار"
+  },
+  "فكرة يلا كار": {
+    "en": "The Yalla Car idea",
+    "ar": "فكرة يلا كار"
+  },
+  "About us": {
+    "en": "About us",
+    "ar": "من نحن"
+  },
+  "How do I search for a car?": {
+    "en": "How do I search for a car?",
+    "ar": "كيف أبحث عن سيارة؟"
+  },
+  "كيف أبحث عن سيارة؟": {
+    "en": "How do I search for a car?",
+    "ar": "كيف أبحث عن سيارة؟"
+  },
+  "Select your pick-up city and dates. Availability will appear once the system is connected.": {
+    "en": "Select your pick-up city and dates. Availability will appear once the system is connected.",
+    "ar": "اختر مدينة الاستلام وتواريخ التأجير. ستظهر نتائج التوفر بعد ربط النظام."
+  },
+  "اختر مدينة الاستلام وتواريخ التأجير. ستظهر نتائج التوفر بعد ربط النظام.": {
+    "en": "Select your pick-up city and dates. Availability will appear once the system is connected.",
+    "ar": "اختر مدينة الاستلام وتواريخ التأجير. ستظهر نتائج التوفر بعد ربط النظام."
+  },
+  "What does the rental cost include?": {
+    "en": "What does the rental cost include?",
+    "ar": "ما الذي تتضمنه التكلفة؟"
+  },
+  "ما الذي تتضمنه التكلفة؟": {
+    "en": "What does the rental cost include?",
+    "ar": "ما الذي تتضمنه التكلفة؟"
+  },
+  "Rental price, fees, insurance and deposit will be shown separately before confirmation.": {
+    "en": "Rental price, fees, insurance and deposit will be shown separately before confirmation.",
+    "ar": "سيتم توضيح سعر الإيجار والرسوم والتأمين والوديعة بشكل منفصل قبل تأكيد الحجز."
+  },
+  "سيتم توضيح سعر الإيجار والرسوم والتأمين والوديعة بشكل منفصل قبل تأكيد الحجز.": {
+    "en": "Rental price, fees, insurance and deposit will be shown separately before confirmation.",
+    "ar": "سيتم توضيح سعر الإيجار والرسوم والتأمين والوديعة بشكل منفصل قبل تأكيد الحجز."
+  },
+  "What are the insurance and deposit terms?": {
+    "en": "What are the insurance and deposit terms?",
+    "ar": "ما شروط التأمين والوديعة؟"
+  },
+  "ما شروط التأمين والوديعة؟": {
+    "en": "What are the insurance and deposit terms?",
+    "ar": "ما شروط التأمين والوديعة؟"
+  },
+  "They vary by supplier and vehicle and must be disclosed before booking.": {
+    "en": "They vary by supplier and vehicle and must be disclosed before booking.",
+    "ar": "تختلف حسب الشركة والسيارة، ويجب عرضها قبل الحجز."
+  },
+  "تختلف حسب الشركة والسيارة، ويجب عرضها قبل الحجز.": {
+    "en": "They vary by supplier and vehicle and must be disclosed before booking.",
+    "ar": "تختلف حسب الشركة والسيارة، ويجب عرضها قبل الحجز."
+  },
+  "How do cancellations work?": {
+    "en": "How do cancellations work?",
+    "ar": "كيف يتم إلغاء الحجز؟"
+  },
+  "كيف يتم إلغاء الحجز؟": {
+    "en": "How do cancellations work?",
+    "ar": "كيف يتم إلغاء الحجز؟"
+  },
+  "The cancellation policy will be shown for each offer before booking; this preview creates no bookings.": {
+    "en": "The cancellation policy will be shown for each offer before booking; this preview creates no bookings.",
+    "ar": "سيتم عرض سياسة الإلغاء لكل عرض قبل الحجز؛ لا توجد حجوزات فعلية في هذه النسخة."
+  },
+  "سيتم عرض سياسة الإلغاء لكل عرض قبل الحجز؛ لا توجد حجوزات فعلية في هذه النسخة.": {
+    "en": "The cancellation policy will be shown for each offer before booking; this preview creates no bookings.",
+    "ar": "سيتم عرض سياسة الإلغاء لكل عرض قبل الحجز؛ لا توجد حجوزات فعلية في هذه النسخة."
+  },
+  "How can a rental company join?": {
+    "en": "How can a rental company join?",
+    "ar": "كيف تنضم شركة تأجير؟"
+  },
+  "كيف تنضم شركة تأجير؟": {
+    "en": "How can a rental company join?",
+    "ar": "كيف تنضم شركة تأجير؟"
+  },
+  "The registration view is available; document verification will be connected in the next phase.": {
+    "en": "The registration view is available; document verification will be connected in the next phase.",
+    "ar": "واجهة تسجيل الشركة موجودة، وسيتم ربط التحقق من الوثائق في المرحلة التالية."
+  },
+  "واجهة تسجيل الشركة موجودة، وسيتم ربط التحقق من الوثائق في المرحلة التالية.": {
+    "en": "The registration view is available; document verification will be connected in the next phase.",
+    "ar": "واجهة تسجيل الشركة موجودة، وسيتم ربط التحقق من الوثائق في المرحلة التالية."
+  },
+  "Frequently asked questions": {
+    "en": "Frequently asked questions",
+    "ar": "الأسئلة الشائعة"
+  },
+  "Subject": {
+    "en": "Subject",
+    "ar": "الموضوع"
+  },
+  "الموضوع": {
+    "en": "Subject",
+    "ar": "الموضوع"
+  },
+  "Choose a topic": {
+    "en": "Choose a topic",
+    "ar": "اختر الموضوع"
+  },
+  "اختر الموضوع": {
+    "en": "Choose a topic",
+    "ar": "اختر الموضوع"
+  },
+  "General enquiry": {
+    "en": "General enquiry",
+    "ar": "استفسار عام"
+  },
+  "استفسار عام": {
+    "en": "General enquiry",
+    "ar": "استفسار عام"
+  },
+  "Booking": {
+    "en": "Booking",
+    "ar": "الحجز"
+  },
+  "Message": {
+    "en": "Message",
+    "ar": "الرسالة"
+  },
+  "الرسالة": {
+    "en": "Message",
+    "ar": "الرسالة"
+  },
+  "Send message": {
+    "en": "Send message",
+    "ar": "إرسال الرسالة"
+  },
+  "إرسال الرسالة": {
+    "en": "Send message",
+    "ar": "إرسال الرسالة"
+  },
+  "Send a message": {
+    "en": "Send a message",
+    "ar": "أرسل رسالة"
+  },
+  "أرسل رسالة": {
+    "en": "Send a message",
+    "ar": "أرسل رسالة"
+  },
+  "Verified support channels will be added before launch.": {
+    "en": "Verified support channels will be added before launch.",
+    "ar": "قنوات التواصل الرسمية ستضاف قبل الإطلاق."
+  },
+  "قنوات التواصل الرسمية ستضاف قبل الإطلاق.": {
+    "en": "Verified support channels will be added before launch.",
+    "ar": "قنوات التواصل الرسمية ستضاف قبل الإطلاق."
+  },
+  "Help": {
+    "en": "Help",
+    "ar": "المساعدة"
+  },
+  "المساعدة": {
+    "en": "Help",
+    "ar": "المساعدة"
+  },
+  "Yalla Car is designed to help licensed rental companies manage listings and reservations.": {
+    "en": "Yalla Car is designed to help licensed rental companies manage listings and reservations.",
+    "ar": "صُممت يلا كار لتسهيل عرض السيارات وإدارة الحجوزات للشركات المرخصة."
+  },
+  "صُممت يلا كار لتسهيل عرض السيارات وإدارة الحجوزات للشركات المرخصة.": {
+    "en": "Yalla Car is designed to help licensed rental companies manage listings and reservations.",
+    "ar": "صُممت يلا كار لتسهيل عرض السيارات وإدارة الحجوزات للشركات المرخصة."
+  },
+  "Register your company": {
+    "en": "Register your company",
+    "ar": "سجّل شركتك"
+  },
+  "سجّل شركتك": {
+    "en": "Register your company",
+    "ar": "سجّل شركتك"
+  },
+  "Manage your fleet in one place": {
+    "en": "Manage your fleet in one place",
+    "ar": "إدارة أسطولك من مكان واحد"
+  },
+  "إدارة أسطولك من مكان واحد": {
+    "en": "Manage your fleet in one place",
+    "ar": "إدارة أسطولك من مكان واحد"
+  },
+  "Fleet management": {
+    "en": "Fleet management",
+    "ar": "إدارة السيارات"
+  },
+  "إدارة السيارات": {
+    "en": "Manage vehicles",
+    "ar": "إدارة السيارات"
+  },
+  "Transparency": {
+    "en": "Transparency",
+    "ar": "الشفافية"
+  },
+  "الشفافية": {
+    "en": "Transparency",
+    "ar": "الشفافية"
+  },
+  "This is a preview, not a binding rental agreement. Eligibility, booking, cancellation and responsibilities will be defined before launch.": {
+    "en": "This is a preview, not a binding rental agreement. Eligibility, booking, cancellation and responsibilities will be defined before launch.",
+    "ar": "هذه صفحة عرض مبدئية وليست عقد تأجير نافذاً. ستُحدد شروط الأهلية والحجز والإلغاء والمسؤوليات قبل الإطلاق التجاري."
+  },
+  "هذه صفحة عرض مبدئية وليست عقد تأجير نافذاً. ستُحدد شروط الأهلية والحجز والإلغاء والمسؤوليات قبل الإطلاق التجاري.": {
+    "en": "This is a preview, not a binding rental agreement. Eligibility, booking, cancellation and responsibilities will be defined before launch.",
+    "ar": "هذه صفحة عرض مبدئية وليست عقد تأجير نافذاً. ستُحدد شروط الأهلية والحجز والإلغاء والمسؤوليات قبل الإطلاق التجاري."
+  },
+  "Current version notice": {
+    "en": "Current version notice",
+    "ar": "ملاحظة النسخة الحالية"
+  },
+  "ملاحظة النسخة الحالية": {
+    "en": "Current version notice",
+    "ar": "ملاحظة النسخة الحالية"
+  },
+  "Terms and conditions": {
+    "en": "Terms and conditions",
+    "ar": "الشروط والأحكام"
+  },
+  "الشروط والأحكام": {
+    "en": "Terms and conditions",
+    "ar": "الشروط والأحكام"
+  },
+  "This preview does not submit or save form data. Only language and theme preferences are stored locally. The data protection policy will be reviewed before launch.": {
+    "en": "This preview does not submit or save form data. Only language and theme preferences are stored locally. The data protection policy will be reviewed before launch.",
+    "ar": "هذه النسخة لا ترسل بيانات النماذج أو تحفظها. يتم حفظ تفضيلات اللغة والثيم فقط محلياً. ستُراجع سياسة حماية البيانات قبل الإطلاق."
+  },
+  "هذه النسخة لا ترسل بيانات النماذج أو تحفظها. يتم حفظ تفضيلات اللغة والثيم فقط محلياً. ستُراجع سياسة حماية البيانات قبل الإطلاق.": {
+    "en": "This preview does not submit or save form data. Only language and theme preferences are stored locally. The data protection policy will be reviewed before launch.",
+    "ar": "هذه النسخة لا ترسل بيانات النماذج أو تحفظها. يتم حفظ تفضيلات اللغة والثيم فقط محلياً. ستُراجع سياسة حماية البيانات قبل الإطلاق."
+  },
+  "عميل": {
+    "en": "Customer",
+    "ar": "عميل"
+  },
+  "شركة": {
+    "en": "Company",
+    "ar": "شركة"
+  },
+  "Show": {
+    "en": "Show",
+    "ar": "إظهار"
+  },
+  "إظهار": {
+    "en": "Show",
+    "ar": "إظهار"
+  },
+  "تسجيل الدخول": {
+    "en": "Sign in",
+    "ar": "تسجيل الدخول"
+  },
+  "Create account": {
+    "en": "Create account",
+    "ar": "إنشاء حساب"
+  },
+  "إنشاء حساب": {
+    "en": "Create account",
+    "ar": "إنشاء حساب"
+  },
+  "Rent with confidence": {
+    "en": "Rent with confidence",
+    "ar": "استأجر بثقة"
+  },
+  "استأجر بثقة": {
+    "en": "Rent with confidence",
+    "ar": "استأجر بثقة"
+  },
+  "Clear search. Simpler booking. Transparent terms.": {
+    "en": "Clear search. Simpler booking. Transparent terms.",
+    "ar": "بحث واضح. حجز أبسط. شروط شفافة."
+  },
+  "بحث واضح. حجز أبسط. شروط شفافة.": {
+    "en": "Clear search. Simpler booking. Transparent terms.",
+    "ar": "بحث واضح. حجز أبسط. شروط شفافة."
+  },
+  "Confirm password": {
+    "en": "Confirm password",
+    "ar": "تأكيد كلمة المرور"
+  },
+  "تأكيد كلمة المرور": {
+    "en": "Confirm password",
+    "ar": "تأكيد كلمة المرور"
+  },
+  "Preview admin workspace (no sign-in)": {
+    "en": "Preview admin workspace (no sign-in)",
+    "ar": "معاينة لوحة الأدمن (بدون تسجيل دخول)"
+  },
+  "معاينة لوحة الأدمن (بدون تسجيل دخول)": {
+    "en": "Preview admin workspace (no sign-in)",
+    "ar": "معاينة لوحة الأدمن (بدون تسجيل دخول)"
+  },
+  "Admin sign in": {
+    "en": "Admin sign in",
+    "ar": "دخول الأدمن"
+  },
+  "دخول الأدمن": {
+    "en": "Admin sign in",
+    "ar": "دخول الأدمن"
+  },
+  "Company information": {
+    "en": "Company information",
+    "ar": "معلومات الشركة"
+  },
+  "معلومات الشركة": {
+    "en": "Company information",
+    "ar": "معلومات الشركة"
+  },
+  "Company name": {
+    "en": "Company name",
+    "ar": "اسم الشركة"
+  },
+  "اسم الشركة": {
+    "en": "Company name",
+    "ar": "اسم الشركة"
+  },
+  "Commercial registration": {
+    "en": "Commercial registration",
+    "ar": "السجل التجاري"
+  },
+  "السجل التجاري": {
+    "en": "Commercial registration",
+    "ar": "السجل التجاري"
+  },
+  "Year established": {
+    "en": "Year established",
+    "ar": "سنة التأسيس"
+  },
+  "عدد السيارات": {
+    "en": "Fleet size",
+    "ar": "عدد السيارات"
+  },
+  "Contact information": {
+    "en": "Contact information",
+    "ar": "معلومات التواصل"
+  },
+  "معلومات التواصل": {
+    "en": "Contact information",
+    "ar": "معلومات التواصل"
+  },
+  "Account details": {
+    "en": "Account details",
+    "ar": "بيانات الحساب"
+  },
+  "بيانات الحساب": {
+    "en": "Account details",
+    "ar": "بيانات الحساب"
+  },
+  "Required documents": {
+    "en": "Required documents",
+    "ar": "الوثائق المطلوبة"
+  },
+  "الوثائق المطلوبة": {
+    "en": "Required documents",
+    "ar": "الوثائق المطلوبة"
+  },
+  "Commercial registration document": {
+    "en": "Commercial registration document",
+    "ar": "السجل التجاري"
+  },
+  "Tax document": {
+    "en": "Tax document",
+    "ar": "وثيقة ضريبية"
+  },
+  "وثيقة ضريبية": {
+    "en": "Tax document",
+    "ar": "وثيقة ضريبية"
+  },
+  "Submit application": {
+    "en": "Submit application",
+    "ar": "إرسال طلب التسجيل"
+  },
+  "إرسال طلب التسجيل": {
+    "en": "Submit application",
+    "ar": "إرسال طلب التسجيل"
+  },
+  "Preview application status": {
+    "en": "Preview application status",
+    "ar": "معاينة حالة الطلب"
+  },
+  "معاينة حالة الطلب": {
+    "en": "Preview application status",
+    "ar": "معاينة حالة الطلب"
+  },
+  "No application has been submitted": {
+    "en": "No application has been submitted",
+    "ar": "لا يوجد طلب فعلي"
+  },
+  "لا يوجد طلب فعلي": {
+    "en": "No application has been submitted",
+    "ar": "لا يوجد طلب فعلي"
+  },
+  "This screen will display application review status after integration.": {
+    "en": "This screen will display application review status after integration.",
+    "ar": "هذه شاشة مخصصة لحالة مراجعة الطلب بعد الربط."
+  },
+  "هذه شاشة مخصصة لحالة مراجعة الطلب بعد الربط.": {
+    "en": "This screen will display application review status after integration.",
+    "ar": "هذه شاشة مخصصة لحالة مراجعة الطلب بعد الربط."
+  },
+  "Company application review": {
+    "en": "Company application review",
+    "ar": "مراجعة طلب الشركة"
+  },
+  "مراجعة طلب الشركة": {
+    "en": "Company application review",
+    "ar": "مراجعة طلب الشركة"
+  },
+  "No bookings to display": {
+    "en": "No bookings to display",
+    "ar": "لا توجد حجوزات للعرض"
+  },
+  "لا توجد حجوزات للعرض": {
+    "en": "No bookings to display",
+    "ar": "لا توجد حجوزات للعرض"
+  },
+  "Bookings will appear when available.": {
+    "en": "Bookings will appear when available.",
+    "ar": "ستظهر الحجوزات عند توفرها."
+  },
+  "ستظهر الحجوزات عند توفرها.": {
+    "en": "Bookings will appear when available.",
+    "ar": "ستظهر الحجوزات عند توفرها."
+  },
+  "Save changes": {
+    "en": "Save changes",
+    "ar": "حفظ التغييرات"
+  },
+  "حفظ التغييرات": {
+    "en": "Save changes",
+    "ar": "حفظ التغييرات"
+  },
+  "Personal information": {
+    "en": "Personal information",
+    "ar": "المعلومات الشخصية"
+  },
+  "المعلومات الشخصية": {
+    "en": "Personal information",
+    "ar": "المعلومات الشخصية"
+  },
+  "Current password": {
+    "en": "Current password",
+    "ar": "كلمة المرور الحالية"
+  },
+  "كلمة المرور الحالية": {
+    "en": "Current password",
+    "ar": "كلمة المرور الحالية"
+  },
+  "Update password": {
+    "en": "Update password",
+    "ar": "تحديث كلمة المرور"
+  },
+  "تحديث كلمة المرور": {
+    "en": "Update password",
+    "ar": "تحديث كلمة المرور"
+  },
+  "Change password": {
+    "en": "Change password",
+    "ar": "تغيير كلمة المرور"
+  },
+  "تغيير كلمة المرور": {
+    "en": "Change password",
+    "ar": "تغيير كلمة المرور"
+  },
+  "Vehicles": {
+    "en": "Vehicles",
+    "ar": "السيارات"
+  },
+  "Active bookings": {
+    "en": "Active bookings",
+    "ar": "الحجوزات النشطة"
+  },
+  "الحجوزات النشطة": {
+    "en": "Active bookings",
+    "ar": "الحجوزات النشطة"
+  },
+  "Revenue": {
+    "en": "Revenue",
+    "ar": "الإيرادات"
+  },
+  "Quick actions": {
+    "en": "Quick actions",
+    "ar": "إجراءات سريعة"
+  },
+  "إجراءات سريعة": {
+    "en": "Quick actions",
+    "ar": "إجراءات سريعة"
+  },
+  "Period": {
+    "en": "Period",
+    "ar": "الفترة"
+  },
+  "الفترة": {
+    "en": "Period",
+    "ar": "الفترة"
+  },
+  "Amount": {
+    "en": "Amount",
+    "ar": "المبلغ"
+  },
+  "المبلغ": {
+    "en": "Amount",
+    "ar": "المبلغ"
+  },
+  "No records to display": {
+    "en": "No records to display",
+    "ar": "لا توجد سجلات للعرض"
+  },
+  "لا توجد سجلات للعرض": {
+    "en": "No records to display",
+    "ar": "لا توجد سجلات للعرض"
+  },
+  "No data is currently available to display.": {
+    "en": "No data is currently available to display.",
+    "ar": "لا توجد بيانات متاحة للعرض حالياً."
+  },
+  "لا توجد بيانات متاحة للعرض حالياً.": {
+    "en": "No data is currently available to display.",
+    "ar": "لا توجد بيانات متاحة للعرض حالياً."
+  },
+  "Company dashboard": {
+    "en": "Company dashboard",
+    "ar": "لوحة الشركة"
+  },
+  "Search vehicles": {
+    "en": "Search vehicles",
+    "ar": "بحث عن سيارة"
+  },
+  "بحث عن سيارة": {
+    "en": "Search vehicles",
+    "ar": "بحث عن سيارة"
+  },
+  "Manage vehicles": {
+    "en": "Manage vehicles",
+    "ar": "إدارة السيارات"
+  },
+  "Vehicle name": {
+    "en": "Vehicle name",
+    "ar": "اسم السيارة"
+  },
+  "اسم السيارة": {
+    "en": "Vehicle name",
+    "ar": "اسم السيارة"
+  },
+  "Choose brand": {
+    "en": "Choose brand",
+    "ar": "اختر الماركة"
+  },
+  "اختر الماركة": {
+    "en": "Choose brand",
+    "ar": "اختر الماركة"
+  },
+  "Kia": {
+    "en": "Kia",
+    "ar": "Kia"
+  },
+  "Toyota": {
+    "en": "Toyota",
+    "ar": "Toyota"
+  },
+  "Hyundai": {
+    "en": "Hyundai",
+    "ar": "Hyundai"
+  },
+  "Mercedes": {
+    "en": "Mercedes",
+    "ar": "Mercedes"
+  },
+  "Nissan": {
+    "en": "Nissan",
+    "ar": "Nissan"
+  },
+  "Other": {
+    "en": "Other",
+    "ar": "Other"
+  },
+  "Model year": {
+    "en": "Model year",
+    "ar": "سنة الصنع"
+  },
+  "سنة الصنع": {
+    "en": "Model year",
+    "ar": "سنة الصنع"
+  },
+  "Daily price (JOD)": {
+    "en": "Daily price (JOD)",
+    "ar": "السعر اليومي (د.أ)"
+  },
+  "السعر اليومي (د.أ)": {
+    "en": "Daily price (JOD)",
+    "ar": "السعر اليومي (د.أ)"
+  },
+  "Choose": {
+    "en": "Choose",
+    "ar": "اختر"
+  },
+  "اختر": {
+    "en": "Choose",
+    "ar": "اختر"
+  },
+  "هايبرد": {
+    "en": "Hybrid",
+    "ar": "هايبرد"
+  },
+  "كهرباء": {
+    "en": "Electric",
+    "ar": "كهرباء"
+  },
+  "Air conditioning": {
+    "en": "Air conditioning",
+    "ar": "مكيف"
+  },
+  "مكيف": {
+    "en": "Air conditioning",
+    "ar": "مكيف"
+  },
+  "Bluetooth": {
+    "en": "Bluetooth",
+    "ar": "بلوتوث"
+  },
+  "بلوتوث": {
+    "en": "Bluetooth",
+    "ar": "بلوتوث"
+  },
+  "GPS": {
+    "en": "GPS",
+    "ar": "ملاحة"
+  },
+  "ملاحة": {
+    "en": "GPS",
+    "ar": "ملاحة"
+  },
+  "USB": {
+    "en": "USB",
+    "ar": "USB"
+  },
+  "Camera": {
+    "en": "Camera",
+    "ar": "كاميرا"
+  },
+  "كاميرا": {
+    "en": "Camera",
+    "ar": "كاميرا"
+  },
+  "Sunroof": {
+    "en": "Sunroof",
+    "ar": "فتحة سقف"
+  },
+  "فتحة سقف": {
+    "en": "Sunroof",
+    "ar": "فتحة سقف"
+  },
+  "Vehicle images": {
+    "en": "Vehicle images",
+    "ar": "صور السيارة"
+  },
+  "صور السيارة": {
+    "en": "Vehicle images",
+    "ar": "صور السيارة"
+  },
+  "Side": {
+    "en": "Side",
+    "ar": "الجانب"
+  },
+  "الجانب": {
+    "en": "Side",
+    "ar": "الجانب"
+  },
+  "Save vehicle": {
+    "en": "Save vehicle",
+    "ar": "حفظ السيارة"
+  },
+  "حفظ السيارة": {
+    "en": "Save vehicle",
+    "ar": "حفظ السيارة"
+  },
+  "Vehicle information": {
+    "en": "Vehicle information",
+    "ar": "معلومات السيارة"
+  },
+  "معلومات السيارة": {
+    "en": "Vehicle information",
+    "ar": "معلومات السيارة"
+  },
+  "Back to fleet": {
+    "en": "Back to fleet",
+    "ar": "العودة للأسطول"
+  },
+  "العودة للأسطول": {
+    "en": "Back to fleet",
+    "ar": "العودة للأسطول"
+  },
+  "قيد المراجعة": {
+    "en": "Pending review",
+    "ar": "قيد المراجعة"
+  },
+  "الملغاة": {
+    "en": "Cancelled",
+    "ar": "الملغاة"
+  },
+  "Incoming bookings": {
+    "en": "Incoming bookings",
+    "ar": "الحجوزات الواردة"
+  },
+  "الحجوزات الواردة": {
+    "en": "Incoming bookings",
+    "ar": "الحجوزات الواردة"
+  },
+  "Gross revenue": {
+    "en": "Gross revenue",
+    "ar": "إجمالي الإيرادات"
+  },
+  "إجمالي الإيرادات": {
+    "en": "Gross revenue",
+    "ar": "إجمالي الإيرادات"
+  },
+  "Platform commission": {
+    "en": "Platform commission",
+    "ar": "عمولة المنصة"
+  },
+  "عمولة المنصة": {
+    "en": "Platform commission",
+    "ar": "عمولة المنصة"
+  },
+  "Net revenue": {
+    "en": "Net revenue",
+    "ar": "صافي الإيرادات"
+  },
+  "صافي الإيرادات": {
+    "en": "Net revenue",
+    "ar": "صافي الإيرادات"
+  },
+  "Completed bookings": {
+    "en": "Completed bookings",
+    "ar": "الحجوزات المكتملة"
+  },
+  "الحجوزات المكتملة": {
+    "en": "Completed bookings",
+    "ar": "الحجوزات المكتملة"
+  },
+  "No activity to display": {
+    "en": "No activity to display",
+    "ar": "لا توجد نشاطات للعرض"
+  },
+  "لا توجد نشاطات للعرض": {
+    "en": "No activity to display",
+    "ar": "لا توجد نشاطات للعرض"
+  },
+  "Recent activity": {
+    "en": "Recent activity",
+    "ar": "النشاطات الأخيرة"
+  },
+  "Admin dashboard": {
+    "en": "Admin dashboard",
+    "ar": "لوحة الأدمن"
+  },
+  "Pending review": {
+    "en": "Pending review",
+    "ar": "قيد المراجعة"
+  },
+  "مقبولة": {
+    "en": "Approved",
+    "ar": "مقبولة"
+  },
+  "مرفوضة": {
+    "en": "Rejected",
+    "ar": "مرفوضة"
+  },
+  "Search companies": {
+    "en": "Search companies",
+    "ar": "البحث عن شركة"
+  },
+  "البحث عن شركة": {
+    "en": "Search companies",
+    "ar": "البحث عن شركة"
+  },
+  "Company applications": {
+    "en": "Company applications",
+    "ar": "طلبات الشركات"
+  },
+  "طلبات اعتماد الشركات": {
+    "en": "Company approvals",
+    "ar": "طلبات اعتماد الشركات"
+  },
+  "We could not find that page": {
+    "en": "We could not find that page",
+    "ar": "لم نجد الصفحة المطلوبة"
+  },
+  "لم نجد الصفحة المطلوبة": {
+    "en": "We could not find that page",
+    "ar": "لم نجد الصفحة المطلوبة"
+  },
+  "Return home or search for a car.": {
+    "en": "Return home or search for a car.",
+    "ar": "يمكنك الرجوع إلى الرئيسية أو البحث عن سيارة."
+  },
+  "يمكنك الرجوع إلى الرئيسية أو البحث عن سيارة.": {
+    "en": "Return home or search for a car.",
+    "ar": "يمكنك الرجوع إلى الرئيسية أو البحث عن سيارة."
+  },
+  "Page not found": {
+    "en": "Page not found",
+    "ar": "الصفحة غير موجودة"
+  },
+  "الصفحة غير موجودة": {
+    "en": "Page not found",
+    "ar": "الصفحة غير موجودة"
+  },
+  "Hide": {
+    "en": "Hide",
+    "ar": "إخفاء"
+  },
+  "إخفاء": {
+    "en": "Hide",
+    "ar": "إخفاء"
+  },
+  "Return date must be after pick-up.": {
+    "en": "Return date must be after pick-up.",
+    "ar": "يجب أن يكون تاريخ الإرجاع بعد الاستلام."
+  },
+  "يجب أن يكون تاريخ الإرجاع بعد الاستلام.": {
+    "en": "Return date must be after pick-up.",
+    "ar": "يجب أن يكون تاريخ الإرجاع بعد الاستلام."
+  },
+  "Explore": {
+    "en": "Explore",
+    "ar": "استكشف"
+  },
+  "استكشف": {
+    "en": "Explore",
+    "ar": "استكشف"
+  },
+  "Help & policies": {
+    "en": "Help & policies",
+    "ar": "المساعدة والشروط"
+  },
+  "المساعدة والشروط": {
+    "en": "Help & policies",
+    "ar": "المساعدة والشروط"
+  },
+  "Illustrative image only": {
+    "en": "Illustrative image only",
+    "ar": "صورة توضيحية فقط"
+  },
+  "صورة توضيحية فقط": {
+    "en": "Illustrative image only",
+    "ar": "صورة توضيحية فقط"
+  },
+  "Vehicle card preview": {
+    "en": "Vehicle card preview",
+    "ar": "معاينة بطاقة السيارة"
+  },
+  "معاينة بطاقة السيارة": {
+    "en": "Vehicle card preview",
+    "ar": "معاينة بطاقة السيارة"
+  },
+  "No result pages": {
+    "en": "No result pages",
+    "ar": "لا توجد صفحات نتائج"
+  },
+  "لا توجد صفحات نتائج": {
+    "en": "No result pages",
+    "ar": "لا توجد صفحات نتائج"
+  },
+  "Rental company": {
+    "en": "Rental company",
+    "ar": "شركة التأجير"
+  },
+  "شركة التأجير": {
+    "en": "Rental company",
+    "ar": "شركة التأجير"
+  },
+  "All companies": {
+    "en": "All companies",
+    "ar": "كل الشركات"
+  },
+  "كل الشركات": {
+    "en": "All companies",
+    "ar": "كل الشركات"
+  },
+  "Sort by": {
+    "en": "Sort by",
+    "ar": "الترتيب"
+  },
+  "Recommended": {
+    "en": "Recommended",
+    "ar": "الملاءمة"
+  },
+  "الملاءمة": {
+    "en": "Recommended",
+    "ar": "الملاءمة"
+  },
+  "Price: low to high": {
+    "en": "Price: low to high",
+    "ar": "السعر: الأقل أولاً"
+  },
+  "السعر: الأقل أولاً": {
+    "en": "Price: low to high",
+    "ar": "السعر: الأقل أولاً"
+  },
+  "Price: high to low": {
+    "en": "Price: high to low",
+    "ar": "السعر: الأعلى أولاً"
+  },
+  "السعر: الأعلى أولاً": {
+    "en": "Price: high to low",
+    "ar": "السعر: الأعلى أولاً"
+  },
+  "Open comparison": {
+    "en": "Open comparison",
+    "ar": "عرض المقارنة"
+  },
+  "عرض المقارنة": {
+    "en": "Open comparison",
+    "ar": "عرض المقارنة"
+  },
+  "Criteria": {
+    "en": "Criteria",
+    "ar": "المعيار"
+  },
+  "المعيار": {
+    "en": "Criteria",
+    "ar": "المعيار"
+  },
+  "Vehicle 1": {
+    "en": "Vehicle 1",
+    "ar": "السيارة 1"
+  },
+  "السيارة 1": {
+    "en": "Vehicle 1",
+    "ar": "السيارة 1"
+  },
+  "Vehicle 2": {
+    "en": "Vehicle 2",
+    "ar": "السيارة 2"
+  },
+  "السيارة 2": {
+    "en": "Vehicle 2",
+    "ar": "السيارة 2"
+  },
+  "Vehicle 3": {
+    "en": "Vehicle 3",
+    "ar": "السيارة 3"
+  },
+  "السيارة 3": {
+    "en": "Vehicle 3",
+    "ar": "السيارة 3"
+  },
+  "Vehicle features": {
+    "en": "Vehicle features",
+    "ar": "مميزات السيارة"
+  },
+  "مميزات السيارة": {
+    "en": "Vehicle features",
+    "ar": "مميزات السيارة"
+  },
+  "No additional features": {
+    "en": "No additional features",
+    "ar": "لا توجد مواصفات إضافية"
+  },
+  "لا توجد مواصفات إضافية": {
+    "en": "No additional features",
+    "ar": "لا توجد مواصفات إضافية"
+  },
+  "Features appear when a vehicle is selected.": {
+    "en": "Features appear when a vehicle is selected.",
+    "ar": "تظهر المميزات عند اختيار سيارة."
+  },
+  "تظهر المميزات عند اختيار سيارة.": {
+    "en": "Features appear when a vehicle is selected.",
+    "ar": "تظهر المميزات عند اختيار سيارة."
+  },
+  "Rental policies": {
+    "en": "Rental policies",
+    "ar": "شروط التأجير"
+  },
+  "Reviews": {
+    "en": "Reviews",
+    "ar": "التقييمات"
+  },
+  "التقييمات": {
+    "en": "Reviews",
+    "ar": "التقييمات"
+  },
+  "Reviews are linked to completed rentals.": {
+    "en": "Reviews are linked to completed rentals.",
+    "ar": "التقييمات ترتبط بالحجوزات المكتملة."
+  },
+  "التقييمات ترتبط بالحجوزات المكتملة.": {
+    "en": "Reviews are linked to completed rentals.",
+    "ar": "التقييمات ترتبط بالحجوزات المكتملة."
+  },
+  "Manage vehicle information and images.": {
+    "en": "Manage vehicle information and images.",
+    "ar": "إدارة بيانات السيارات والصور."
+  },
+  "إدارة بيانات السيارات والصور.": {
+    "en": "Manage vehicle information and images.",
+    "ar": "إدارة بيانات السيارات والصور."
+  },
+  "Track bookings and their status.": {
+    "en": "Track bookings and their status.",
+    "ar": "متابعة الحجوزات وحالاتها."
+  },
+  "متابعة الحجوزات وحالاتها.": {
+    "en": "Track bookings and their status.",
+    "ar": "متابعة الحجوزات وحالاتها."
+  },
+  "Show customers pricing and rental terms.": {
+    "en": "Show customers pricing and rental terms.",
+    "ar": "توضيح السعر والشروط للعميل."
+  },
+  "توضيح السعر والشروط للعميل.": {
+    "en": "Show customers pricing and rental terms.",
+    "ar": "توضيح السعر والشروط للعميل."
+  },
+  "How to join": {
+    "en": "How to join",
+    "ar": "كيف تنضم؟"
+  },
+  "كيف تنضم؟": {
+    "en": "How to join",
+    "ar": "كيف تنضم؟"
+  },
+  "Register": {
+    "en": "Register",
+    "ar": "التسجيل"
+  },
+  "التسجيل": {
+    "en": "Register",
+    "ar": "التسجيل"
+  },
+  "Enter company information.": {
+    "en": "Enter company information.",
+    "ar": "أكمل معلومات الشركة."
+  },
+  "أكمل معلومات الشركة.": {
+    "en": "Enter company information.",
+    "ar": "أكمل معلومات الشركة."
+  },
+  "Verification": {
+    "en": "Verification",
+    "ar": "الاعتماد"
+  },
+  "الاعتماد": {
+    "en": "Verification",
+    "ar": "الاعتماد"
+  },
+  "Provide licensing documents for review.": {
+    "en": "Provide licensing documents for review.",
+    "ar": "قدّم وثائق الترخيص للمراجعة."
+  },
+  "قدّم وثائق الترخيص للمراجعة.": {
+    "en": "Provide licensing documents for review.",
+    "ar": "قدّم وثائق الترخيص للمراجعة."
+  },
+  "List vehicles": {
+    "en": "List vehicles",
+    "ar": "إضافة السيارات"
+  },
+  "إضافة السيارات": {
+    "en": "List vehicles",
+    "ar": "إضافة السيارات"
+  },
+  "Prepare vehicle images and specifications.": {
+    "en": "Prepare vehicle images and specifications.",
+    "ar": "جهّز صور ومواصفات أسطولك."
+  },
+  "جهّز صور ومواصفات أسطولك.": {
+    "en": "Prepare vehicle images and specifications.",
+    "ar": "جهّز صور ومواصفات أسطولك."
+  },
+  "Commission model": {
+    "en": "Commission model",
+    "ar": "نموذج العمولة"
+  },
+  "نموذج العمولة": {
+    "en": "Commission model",
+    "ar": "نموذج العمولة"
+  },
+  "Commission on completed bookings; proposed 8–12%, subject to agreement before launch.": {
+    "en": "Commission on completed bookings; proposed 8–12%, subject to agreement before launch.",
+    "ar": "عمولة على الحجوزات المكتملة؛ النسبة المقترحة 8–12% وتخضع للاتفاق قبل الإطلاق."
+  },
+  "عمولة على الحجوزات المكتملة؛ النسبة المقترحة 8–12% وتخضع للاتفاق قبل الإطلاق.": {
+    "en": "Commission on completed bookings; proposed 8–12%, subject to agreement before launch.",
+    "ar": "عمولة على الحجوزات المكتملة؛ النسبة المقترحة 8–12% وتخضع للاتفاق قبل الإطلاق."
+  },
+  "Trust & inspection": {
+    "en": "Trust & inspection",
+    "ar": "الثقة والتوثيق"
+  },
+  "الثقة والتوثيق": {
+    "en": "Trust & inspection",
+    "ar": "الثقة والتوثيق"
+  },
+  "Clear rental terms and pricing; digital vehicle condition reports are planned for a later phase.": {
+    "en": "Clear rental terms and pricing; digital vehicle condition reports are planned for a later phase.",
+    "ar": "توضيح شروط التأجير والتكلفة؛ توثيق حالة السيارة رقمياً في المرحلة القادمة."
+  },
+  "توضيح شروط التأجير والتكلفة؛ توثيق حالة السيارة رقمياً في المرحلة القادمة.": {
+    "en": "Clear rental terms and pricing; digital vehicle condition reports are planned for a later phase.",
+    "ar": "توضيح شروط التأجير والتكلفة؛ توثيق حالة السيارة رقمياً في المرحلة القادمة."
+  },
+  "Company FAQ": {
+    "en": "Company FAQ",
+    "ar": "أسئلة الشركات"
+  },
+  "أسئلة الشركات": {
+    "en": "Company FAQ",
+    "ar": "أسئلة الشركات"
+  },
+  "Who can join?": {
+    "en": "Who can join?",
+    "ar": "من يمكنه الانضمام؟"
+  },
+  "من يمكنه الانضمام؟": {
+    "en": "Who can join?",
+    "ar": "من يمكنه الانضمام؟"
+  },
+  "Licensed rental companies after document verification.": {
+    "en": "Licensed rental companies after document verification.",
+    "ar": "شركات التأجير المرخصة بعد اعتماد الوثائق."
+  },
+  "شركات التأجير المرخصة بعد اعتماد الوثائق.": {
+    "en": "Licensed rental companies after document verification.",
+    "ar": "شركات التأجير المرخصة بعد اعتماد الوثائق."
+  },
+  "How are bookings managed?": {
+    "en": "How are bookings managed?",
+    "ar": "كيف تتم إدارة الحجوزات؟"
+  },
+  "كيف تتم إدارة الحجوزات؟": {
+    "en": "How are bookings managed?",
+    "ar": "كيف تتم إدارة الحجوزات؟"
+  },
+  "Through the company portal once connected.": {
+    "en": "Through the company portal once connected.",
+    "ar": "من لوحة الشركة عند ربط النظام."
+  },
+  "من لوحة الشركة عند ربط النظام.": {
+    "en": "Through the company portal once connected.",
+    "ar": "من لوحة الشركة عند ربط النظام."
+  },
+  "I agree to the rental and usage terms": {
+    "en": "I agree to the rental and usage terms",
+    "ar": "أوافق على شروط التأجير والاستخدام"
+  },
+  "أوافق على شروط التأجير والاستخدام": {
+    "en": "I agree to the rental and usage terms",
+    "ar": "أوافق على شروط التأجير والاستخدام"
+  },
+  "المقارنة": {
+    "en": "Compare",
+    "ar": "المقارنة"
+  },
+  "Manage": {
+    "en": "Manage",
+    "ar": "متابعة الحجز"
+  },
+  "متابعة الحجز": {
+    "en": "Manage",
+    "ar": "متابعة الحجز"
+  },
+  "Booking details": {
+    "en": "Booking details",
+    "ar": "تفاصيل الحجز"
+  },
+  "تفاصيل الحجز": {
+    "en": "Booking details",
+    "ar": "تفاصيل الحجز"
+  },
+  "نشطة": {
+    "en": "Active",
+    "ar": "نشطة"
+  },
+  "المكتملة": {
+    "en": "Completed",
+    "ar": "المكتملة"
+  },
+  "Preview booking details": {
+    "en": "Preview booking details",
+    "ar": "معاينة تفاصيل الحجز"
+  },
+  "معاينة تفاصيل الحجز": {
+    "en": "Preview booking details",
+    "ar": "معاينة تفاصيل الحجز"
+  },
+  "No attached documents": {
+    "en": "No attached documents",
+    "ar": "لا توجد وثائق مرفقة"
+  },
+  "لا توجد وثائق مرفقة": {
+    "en": "No attached documents",
+    "ar": "لا توجد وثائق مرفقة"
+  },
+  "Preview a local file without uploading it.": {
+    "en": "Preview a local file without uploading it.",
+    "ar": "يمكن معاينة ملف محلي دون رفعه."
+  },
+  "يمكن معاينة ملف محلي دون رفعه.": {
+    "en": "Preview a local file without uploading it.",
+    "ar": "يمكن معاينة ملف محلي دون رفعه."
+  },
+  "Preview local document": {
+    "en": "Preview local document",
+    "ar": "معاينة وثيقة محلية"
+  },
+  "معاينة وثيقة محلية": {
+    "en": "Preview local document",
+    "ar": "معاينة وثيقة محلية"
+  },
+  "Approve": {
+    "en": "Approve",
+    "ar": "اعتماد"
+  },
+  "اعتماد": {
+    "en": "Approve",
+    "ar": "اعتماد"
+  },
+  "Reject": {
+    "en": "Reject",
+    "ar": "رفض"
+  },
+  "رفض": {
+    "en": "Reject",
+    "ar": "رفض"
+  },
+  "Company application details": {
+    "en": "Company application details",
+    "ar": "تفاصيل طلب الشركة"
+  },
+  "تفاصيل طلب الشركة": {
+    "en": "Company application details",
+    "ar": "تفاصيل طلب الشركة"
+  },
+  "Preview application": {
+    "en": "Preview application",
+    "ar": "معاينة تفاصيل الطلب"
+  },
+  "معاينة تفاصيل الطلب": {
+    "en": "Preview application",
+    "ar": "معاينة تفاصيل الطلب"
+  },
+  "Records are not available in preview.": {
+    "en": "Records are not available in preview.",
+    "ar": "البيانات غير متاحة في المعاينة."
+  },
+  "البيانات غير متاحة في المعاينة.": {
+    "en": "Records are not available in preview.",
+    "ar": "البيانات غير متاحة في المعاينة."
+  },
+  "Preview management form": {
+    "en": "Preview management form",
+    "ar": "معاينة نموذج الإدارة"
+  },
+  "معاينة نموذج الإدارة": {
+    "en": "Preview management form",
+    "ar": "معاينة نموذج الإدارة"
+  },
+  "Archive record": {
+    "en": "Archive record",
+    "ar": "أرشفة السجل"
+  },
+  "أرشفة السجل": {
+    "en": "Archive record",
+    "ar": "أرشفة السجل"
+  },
+  "Record management form": {
+    "en": "Record management form",
+    "ar": "نموذج إدارة السجل"
+  },
+  "نموذج إدارة السجل": {
+    "en": "Record management form",
+    "ar": "نموذج إدارة السجل"
+  },
+  "Back to sign-in preview": {
+    "en": "Back to sign-in preview",
+    "ar": "العودة لواجهة الدخول"
+  },
+  "العودة لواجهة الدخول": {
+    "en": "Back to sign-in preview",
+    "ar": "العودة لواجهة الدخول"
+  },
+  "Loading language…": {
+    "en": "Loading language…",
+    "ar": "جاري تحميل اللغة…"
+  },
+  "جاري تحميل اللغة…": {
+    "en": "Loading language…",
+    "ar": "جاري تحميل اللغة…"
+  },
+  "Could not load language. Try the language switch again.": {
+    "en": "Could not load language. Try the language switch again.",
+    "ar": "تعذّر تحميل اللغة. أعد المحاولة من زر اللغة."
+  },
+  "تعذّر تحميل اللغة. أعد المحاولة من زر اللغة.": {
+    "en": "Could not load language. Try the language switch again.",
+    "ar": "تعذّر تحميل اللغة. أعد المحاولة من زر اللغة."
+  },
+  "Drivetrain": {
+    "en": "Drivetrain",
+    "ar": "نظام الدفع"
+  },
+  "نظام الدفع": {
+    "en": "Drivetrain",
+    "ar": "نظام الدفع"
+  },
+  "رقم تسجيل السيارة": {
+    "en": "Vehicle registration",
+    "ar": "رقم تسجيل السيارة"
+  },
+  "Booking card preview": {
+    "en": "Booking card preview",
+    "ar": "معاينة بطاقة الحجز"
+  },
+  "معاينة بطاقة الحجز": {
+    "en": "Booking card preview",
+    "ar": "معاينة بطاقة الحجز"
+  },
+  "No booking reference or selected vehicle.": {
+    "en": "No booking reference or selected vehicle.",
+    "ar": "لا يوجد رقم حجز أو سيارة محددة."
+  },
+  "لا يوجد رقم حجز أو سيارة محددة.": {
+    "en": "No booking reference or selected vehicle.",
+    "ar": "لا يوجد رقم حجز أو سيارة محددة."
+  },
+  "Preview company portal": {
+    "en": "Preview company portal",
+    "ar": "معاينة لوحة الشركة"
+  },
+  "معاينة لوحة الشركة": {
+    "en": "Preview company portal",
+    "ar": "معاينة لوحة الشركة"
+  },
+  "Loading…": {
+    "en": "Loading…",
+    "ar": "جارٍ التحميل…"
+  },
+  "جارٍ التحميل…": {
+    "en": "Loading…",
+    "ar": "جارٍ التحميل…"
+  },
+  "Edit": {
+    "en": "Edit",
+    "ar": "تعديل"
+  },
+  "تعديل": {
+    "en": "Edit",
+    "ar": "تعديل"
+  },
+  "Archive": {
+    "en": "Archive",
+    "ar": "أرشفة"
+  },
+  "أرشفة": {
+    "en": "Archive",
+    "ar": "أرشفة"
+  },
+  "Archive this record?": {
+    "en": "Archive this record?",
+    "ar": "أرشفة هذا السجل؟"
+  },
+  "أرشفة هذا السجل؟": {
+    "en": "Archive this record?",
+    "ar": "أرشفة هذا السجل؟"
+  },
+  "Historical record": {
+    "en": "Historical record",
+    "ar": "سجل تاريخي"
+  },
+  "سجل تاريخي": {
+    "en": "Historical record",
+    "ar": "سجل تاريخي"
+  },
+  "No matching records.": {
+    "en": "No matching records.",
+    "ar": "لا توجد سجلات مطابقة."
+  },
+  "لا توجد سجلات مطابقة.": {
+    "en": "No matching records.",
+    "ar": "لا توجد سجلات مطابقة."
+  },
+  "Database records loaded.": {
+    "en": "Database records loaded.",
+    "ar": "تم تحميل البيانات."
+  },
+  "تم تحميل البيانات.": {
+    "en": "Database records loaded.",
+    "ar": "تم تحميل البيانات."
+  },
+  "Saving…": {
+    "en": "Saving…",
+    "ar": "جارٍ الحفظ…"
+  },
+  "جارٍ الحفظ…": {
+    "en": "Saving…",
+    "ar": "جارٍ الحفظ…"
+  },
+  "Saved.": {
+    "en": "Saved.",
+    "ar": "تم الحفظ."
+  },
+  "تم الحفظ.": {
+    "en": "Saved.",
+    "ar": "تم الحفظ."
+  },
+  "Download": {
+    "en": "Download",
+    "ar": "تنزيل"
+  },
+  "تنزيل": {
+    "en": "Download",
+    "ar": "تنزيل"
+  },
+  "No documents.": {
+    "en": "No documents.",
+    "ar": "لا توجد وثائق."
+  },
+  "لا توجد وثائق.": {
+    "en": "No documents.",
+    "ar": "لا توجد وثائق."
+  },
+  "Pay securely with Stripe (TEST)": {
+    "en": "Pay securely with Stripe (TEST)",
+    "ar": "الدفع الآمن عبر Stripe (تجريبي)"
+  },
+  "الدفع الآمن عبر Stripe (تجريبي)": {
+    "en": "Pay securely with Stripe (TEST)",
+    "ar": "الدفع الآمن عبر Stripe (تجريبي)"
+  },
+  "TEST ONLY": {
+    "en": "TEST ONLY",
+    "ar": "تجريبي فقط"
+  },
+  "تجريبي فقط": {
+    "en": "TEST ONLY",
+    "ar": "تجريبي فقط"
+  },
+  "Ledger": {
+    "en": "Ledger",
+    "ar": "المبلغ المسجل"
+  },
+  "المبلغ المسجل": {
+    "en": "Ledger",
+    "ar": "المبلغ المسجل"
+  },
+  "Deposit separately at pickup. Continue?": {
+    "en": "Deposit separately at pickup. Continue?",
+    "ar": "الوديعة منفصلة عند الاستلام. هل تريد المتابعة؟"
+  },
+  "الوديعة منفصلة عند الاستلام. هل تريد المتابعة؟": {
+    "en": "Deposit separately at pickup. Continue?",
+    "ar": "الوديعة منفصلة عند الاستلام. هل تريد المتابعة؟"
+  },
+  "Rental passport & review": {
+    "en": "Rental passport & review",
+    "ar": "جواز الإيجار والتقييم"
+  },
+  "جواز الإيجار والتقييم": {
+    "en": "Rental passport & review",
+    "ar": "جواز الإيجار والتقييم"
+  },
+  "No bookings.": {
+    "en": "No bookings.",
+    "ar": "لا توجد حجوزات."
+  },
+  "لا توجد حجوزات.": {
+    "en": "No bookings.",
+    "ar": "لا توجد حجوزات."
+  },
+  "Stripe TEST credentials are not configured.": {
+    "en": "Stripe TEST credentials are not configured.",
+    "ar": "مفاتيح Stripe التجريبية غير مهيأة."
+  },
+  "مفاتيح Stripe التجريبية غير مهيأة.": {
+    "en": "Stripe TEST credentials are not configured.",
+    "ar": "مفاتيح Stripe التجريبية غير مهيأة."
+  },
+  "This Stripe account does not support the configured test currency. Configure and disclose a supported currency.": {
+    "en": "This Stripe account does not support the configured test currency. Configure and disclose a supported currency.",
+    "ar": "حساب Stripe لا يدعم العملة التجريبية المحددة. اضبط عملة مدعومة ووضّحها للعميل."
+  },
+  "حساب Stripe لا يدعم العملة التجريبية المحددة. اضبط عملة مدعومة ووضّحها للعميل.": {
+    "en": "This Stripe account does not support the configured test currency. Configure and disclose a supported currency.",
+    "ar": "حساب Stripe لا يدعم العملة التجريبية المحددة. اضبط عملة مدعومة ووضّحها للعميل."
+  },
+  "Live payments are disabled.": {
+    "en": "Live payments are disabled.",
+    "ar": "المدفوعات الحقيقية معطلة."
+  },
+  "المدفوعات الحقيقية معطلة.": {
+    "en": "Live payments are disabled.",
+    "ar": "المدفوعات الحقيقية معطلة."
+  },
+  "Amount exceeds the academic checkout limit.": {
+    "en": "Amount exceeds the academic checkout limit.",
+    "ar": "المبلغ يتجاوز حد الدفع للنسخة الأكاديمية."
+  },
+  "المبلغ يتجاوز حد الدفع للنسخة الأكاديمية.": {
+    "en": "Amount exceeds the academic checkout limit.",
+    "ar": "المبلغ يتجاوز حد الدفع للنسخة الأكاديمية."
+  },
+  "Configure JOD or an explicitly disclosed USD test conversion.": {
+    "en": "Configure JOD or an explicitly disclosed USD test conversion.",
+    "ar": "اضبط الدينار الأردني أو تحويلًا تجريبيًا معلنًا إلى الدولار الأمريكي."
+  },
+  "اضبط الدينار الأردني أو تحويلًا تجريبيًا معلنًا إلى الدولار الأمريكي.": {
+    "en": "Configure JOD or an explicitly disclosed USD test conversion.",
+    "ar": "اضبط الدينار الأردني أو تحويلًا تجريبيًا معلنًا إلى الدولار الأمريكي."
+  },
+  "Payment requires a current approved booking.": {
+    "en": "Payment requires a current approved booking.",
+    "ar": "يتطلب الدفع حجزًا موافقًا عليه ضمن المهلة."
+  },
+  "يتطلب الدفع حجزًا موافقًا عليه ضمن المهلة.": {
+    "en": "Payment requires a current approved booking.",
+    "ar": "يتطلب الدفع حجزًا موافقًا عليه ضمن المهلة."
+  },
+  "Review and accept the displayed payment currency and amount.": {
+    "en": "Review and accept the displayed payment currency and amount.",
+    "ar": "راجع عملة الدفع والمبلغ المعروضين ووافق عليهما."
+  },
+  "راجع عملة الدفع والمبلغ المعروضين ووافق عليهما.": {
+    "en": "Review and accept the displayed payment currency and amount.",
+    "ar": "راجع عملة الدفع والمبلغ المعروضين ووافق عليهما."
+  },
+  "A payment attempt already exists.": {
+    "en": "A payment attempt already exists.",
+    "ar": "توجد محاولة دفع لهذا الحجز بالفعل."
+  },
+  "توجد محاولة دفع لهذا الحجز بالفعل.": {
+    "en": "A payment attempt already exists.",
+    "ar": "توجد محاولة دفع لهذا الحجز بالفعل."
+  },
+  "Idempotency key was used for another refund.": {
+    "en": "Idempotency key was used for another refund.",
+    "ar": "استُخدم معرّف الطلب لعملية استرداد أخرى."
+  },
+  "استُخدم معرّف الطلب لعملية استرداد أخرى.": {
+    "en": "Idempotency key was used for another refund.",
+    "ar": "استُخدم معرّف الطلب لعملية استرداد أخرى."
+  },
+  "Only verified payments can be refunded.": {
+    "en": "Only verified payments can be refunded.",
+    "ar": "يمكن استرداد المدفوعات المؤكدة فقط."
+  },
+  "يمكن استرداد المدفوعات المؤكدة فقط.": {
+    "en": "Only verified payments can be refunded.",
+    "ar": "يمكن استرداد المدفوعات المؤكدة فقط."
+  },
+  "Refund exceeds eligible remaining amount.": {
+    "en": "Refund exceeds eligible remaining amount.",
+    "ar": "يتجاوز الاسترداد المبلغ المتبقي المؤهل."
+  },
+  "يتجاوز الاسترداد المبلغ المتبقي المؤهل.": {
+    "en": "Refund exceeds eligible remaining amount.",
+    "ar": "يتجاوز الاسترداد المبلغ المتبقي المؤهل."
+  },
+  "Refund is below the charge currency precision.": {
+    "en": "Refund is below the charge currency precision.",
+    "ar": "مبلغ الاسترداد أقل من أصغر وحدة لعملة الدفع."
+  },
+  "مبلغ الاسترداد أقل من أصغر وحدة لعملة الدفع.": {
+    "en": "Refund is below the charge currency precision.",
+    "ar": "مبلغ الاسترداد أقل من أصغر وحدة لعملة الدفع."
+  },
+  "Failed refunds require review.": {
+    "en": "Failed refunds require review.",
+    "ar": "تتطلب عمليات الاسترداد الفاشلة مراجعة."
+  },
+  "تتطلب عمليات الاسترداد الفاشلة مراجعة.": {
+    "en": "Failed refunds require review.",
+    "ar": "تتطلب عمليات الاسترداد الفاشلة مراجعة."
+  },
+  "Refund response mismatch.": {
+    "en": "Refund response mismatch.",
+    "ar": "استجابة مزود الاسترداد غير مطابقة."
+  },
+  "استجابة مزود الاسترداد غير مطابقة.": {
+    "en": "Refund response mismatch.",
+    "ar": "استجابة مزود الاسترداد غير مطابقة."
+  },
+  "Pickup must occur during the rental period.": {
+    "en": "Pickup must occur during the rental period.",
+    "ar": "يجب أن يتم الاستلام خلال فترة الإيجار."
+  },
+  "يجب أن يتم الاستلام خلال فترة الإيجار.": {
+    "en": "Pickup must occur during the rental period.",
+    "ar": "يجب أن يتم الاستلام خلال فترة الإيجار."
+  },
+  "Company approval is required.": {
+    "en": "Company approval is required.",
+    "ar": "تلزم الموافقة على الشركة."
+  },
+  "تلزم الموافقة على الشركة.": {
+    "en": "Company approval is required.",
+    "ar": "تلزم الموافقة على الشركة."
+  },
+  "The agreement offer changed. Reload and review it before accepting.": {
+    "en": "The agreement offer changed. Reload and review it before accepting.",
+    "ar": "تغيّر عرض الاتفاقية. أعد تحميل الصفحة وراجعه قبل القبول."
+  },
+  "تغيّر عرض الاتفاقية. أعد تحميل الصفحة وراجعه قبل القبول.": {
+    "en": "The agreement offer changed. Reload and review it before accepting.",
+    "ar": "تغيّر عرض الاتفاقية. أعد تحميل الصفحة وراجعه قبل القبول."
+  },
+  "Invalid IBAN checksum.": {
+    "en": "Invalid IBAN checksum.",
+    "ar": "رقم الحساب المصرفي الدولي غير صالح."
+  },
+  "رقم الحساب المصرفي الدولي غير صالح.": {
+    "en": "Invalid IBAN checksum.",
+    "ar": "رقم الحساب المصرفي الدولي غير صالح."
+  },
+  "This block conflicts with a reservation.": {
+    "en": "This block conflicts with a reservation.",
+    "ar": "يتعارض حجب التوفر مع حجز قائم."
+  },
+  "يتعارض حجب التوفر مع حجز قائم.": {
+    "en": "This block conflicts with a reservation.",
+    "ar": "يتعارض حجب التوفر مع حجز قائم."
+  },
+  "Upload failed.": {
+    "en": "Upload failed.",
+    "ar": "تعذر رفع الملف."
+  },
+  "تعذر رفع الملف.": {
+    "en": "Upload failed.",
+    "ar": "تعذر رفع الملف."
+  },
+  "Replaced documents cannot be approved.": {
+    "en": "Replaced documents cannot be approved.",
+    "ar": "لا يمكن اعتماد الوثائق المستبدلة."
+  },
+  "لا يمكن اعتماد الوثائق المستبدلة.": {
+    "en": "Replaced documents cannot be approved.",
+    "ar": "لا يمكن اعتماد الوثائق المستبدلة."
+  },
+  "Document has expired.": {
+    "en": "Document has expired.",
+    "ar": "انتهت صلاحية الوثيقة."
+  },
+  "انتهت صلاحية الوثيقة.": {
+    "en": "Document has expired.",
+    "ar": "انتهت صلاحية الوثيقة."
+  },
+  "Inspection is not available at this stage.": {
+    "en": "Inspection is not available at this stage.",
+    "ar": "الفحص غير متاح في هذه المرحلة."
+  },
+  "الفحص غير متاح في هذه المرحلة.": {
+    "en": "Inspection is not available at this stage.",
+    "ar": "الفحص غير متاح في هذه المرحلة."
+  },
+  "Confirmed evidence cannot be edited.": {
+    "en": "Confirmed evidence cannot be edited.",
+    "ar": "لا يمكن تعديل أدلة الفحص بعد التأكيد."
+  },
+  "لا يمكن تعديل أدلة الفحص بعد التأكيد.": {
+    "en": "Confirmed evidence cannot be edited.",
+    "ar": "لا يمكن تعديل أدلة الفحص بعد التأكيد."
+  },
+  "Confirmed evidence is immutable.": {
+    "en": "Confirmed evidence is immutable.",
+    "ar": "أدلة الفحص المؤكدة غير قابلة للتعديل."
+  },
+  "أدلة الفحص المؤكدة غير قابلة للتعديل.": {
+    "en": "Confirmed evidence is immutable.",
+    "ar": "أدلة الفحص المؤكدة غير قابلة للتعديل."
+  },
+  "Admin review is required.": {
+    "en": "Admin review is required.",
+    "ar": "تلزم مراجعة الإدارة."
+  },
+  "تلزم مراجعة الإدارة.": {
+    "en": "Admin review is required.",
+    "ar": "تلزم مراجعة الإدارة."
+  },
+  "At least one evidence image is required.": {
+    "en": "At least one evidence image is required.",
+    "ar": "يجب رفع صورة إثبات واحدة على الأقل."
+  },
+  "يجب رفع صورة إثبات واحدة على الأقل.": {
+    "en": "At least one evidence image is required.",
+    "ar": "يجب رفع صورة إثبات واحدة على الأقل."
+  },
+  "Only completed rentals can be reviewed.": {
+    "en": "Only completed rentals can be reviewed.",
+    "ar": "يمكن تقييم الإيجارات المكتملة فقط."
+  },
+  "يمكن تقييم الإيجارات المكتملة فقط.": {
+    "en": "Only completed rentals can be reviewed.",
+    "ar": "يمكن تقييم الإيجارات المكتملة فقط."
+  },
+  "This booking already has a review.": {
+    "en": "This booking already has a review.",
+    "ar": "لهذا الحجز تقييم بالفعل."
+  },
+  "لهذا الحجز تقييم بالفعل.": {
+    "en": "This booking already has a review.",
+    "ar": "لهذا الحجز تقييم بالفعل."
+  },
+  "Rental total exceeds ledger limit.": {
+    "en": "Rental total exceeds ledger limit.",
+    "ar": "يتجاوز إجمالي الإيجار الحد المسموح."
+  },
+  "يتجاوز إجمالي الإيجار الحد المسموح.": {
+    "en": "Rental total exceeds ledger limit.",
+    "ar": "يتجاوز إجمالي الإيجار الحد المسموح."
+  },
+  "Completed rentals with verified TEST payments; proportional commission reversal for completed refunds. No payouts.": {
+    "en": "Completed rentals with verified TEST payments; proportional commission reversal for completed refunds. No payouts.",
+    "ar": "إيجارات مكتملة بمدفوعات تجريبية مؤكدة؛ تُعكس العمولة بنسبة الاستردادات المكتملة. لا تُنفذ تحويلات مالية."
+  },
+  "إيجارات مكتملة بمدفوعات تجريبية مؤكدة؛ تُعكس العمولة بنسبة الاستردادات المكتملة. لا تُنفذ تحويلات مالية.": {
+    "en": "Completed rentals with verified TEST payments; proportional commission reversal for completed refunds. No payouts.",
+    "ar": "إيجارات مكتملة بمدفوعات تجريبية مؤكدة؛ تُعكس العمولة بنسبة الاستردادات المكتملة. لا تُنفذ تحويلات مالية."
+  },
+  "gross jod": {
+    "en": "gross jod",
+    "ar": "إجمالي المدفوعات بالدينار"
+  },
+  "إجمالي المدفوعات بالدينار": {
+    "en": "gross jod",
+    "ar": "إجمالي المدفوعات بالدينار"
+  },
+  "refunded jod": {
+    "en": "refunded jod",
+    "ar": "المبالغ المستردة بالدينار"
+  },
+  "المبالغ المستردة بالدينار": {
+    "en": "refunded jod",
+    "ar": "المبالغ المستردة بالدينار"
+  },
+  "commission jod": {
+    "en": "commission jod",
+    "ar": "عمولة المنصة بالدينار"
+  },
+  "عمولة المنصة بالدينار": {
+    "en": "commission jod",
+    "ar": "عمولة المنصة بالدينار"
+  },
+  "company net jod": {
+    "en": "company net jod",
+    "ar": "صافي الشركة بالدينار"
+  },
+  "صافي الشركة بالدينار": {
+    "en": "company net jod",
+    "ar": "صافي الشركة بالدينار"
+  },
+  "replaced": {
+    "en": "replaced",
+    "ar": "مستبدلة"
+  },
+  "مستبدلة": {
+    "en": "replaced",
+    "ar": "مستبدلة"
+  },
+  "Air Conditioning": {
+    "en": "Air Conditioning",
+    "ar": "تكييف الهواء"
+  },
+  "تكييف الهواء": {
+    "en": "Air Conditioning",
+    "ar": "تكييف الهواء"
+  },
+  "Child Seat": {
+    "en": "Child Seat",
+    "ar": "مقعد طفل"
+  },
+  "مقعد طفل": {
+    "en": "Child Seat",
+    "ar": "مقعد طفل"
+  },
+  "air-conditioning": {
+    "en": "air-conditioning",
+    "ar": "تكييف الهواء"
+  },
+  "bluetooth": {
+    "en": "bluetooth",
+    "ar": "بلوتوث"
+  },
+  "child-seat": {
+    "en": "child-seat",
+    "ar": "مقعد طفل"
+  },
+  "Navigation": {
+    "en": "Navigation",
+    "ar": "التنقل"
+  },
+  "التنقل": {
+    "en": "Navigation",
+    "ar": "التنقل"
+  },
+  "Pagination": {
+    "en": "Pagination",
+    "ar": "التنقل بين الصفحات"
+  },
+  "التنقل بين الصفحات": {
+    "en": "Pagination",
+    "ar": "التنقل بين الصفحات"
+  },
+  "Open menu": {
+    "en": "Open menu",
+    "ar": "فتح القائمة"
+  },
+  "فتح القائمة": {
+    "en": "Open menu",
+    "ar": "فتح القائمة"
+  },
+  "Close menu": {
+    "en": "Close menu",
+    "ar": "إغلاق القائمة"
+  },
+  "إغلاق القائمة": {
+    "en": "Close menu",
+    "ar": "إغلاق القائمة"
+  },
+  "Switch theme": {
+    "en": "Switch theme",
+    "ar": "تبديل المظهر"
+  },
+  "تبديل المظهر": {
+    "en": "Switch theme",
+    "ar": "تبديل المظهر"
+  },
+  "password confirmation": {
+    "en": "password confirmation",
+    "ar": "تأكيد كلمة المرور"
+  },
+  "driver name": {
+    "en": "driver name",
+    "ar": "اسم السائق"
+  },
+  "اسم السائق": {
+    "en": "driver name",
+    "ar": "اسم السائق"
+  },
+  "driver phone": {
+    "en": "driver phone",
+    "ar": "هاتف السائق"
+  },
+  "هاتف السائق": {
+    "en": "driver phone",
+    "ar": "هاتف السائق"
+  },
+  "driver license number": {
+    "en": "driver license number",
+    "ar": "رقم رخصة القيادة"
+  },
+  "start at": {
+    "en": "start at",
+    "ar": "وقت البداية"
+  },
+  "وقت البداية": {
+    "en": "start at",
+    "ar": "وقت البداية"
+  },
+  "end at": {
+    "en": "end at",
+    "ar": "وقت النهاية"
+  },
+  "وقت النهاية": {
+    "en": "end at",
+    "ar": "وقت النهاية"
+  },
+  "terms": {
+    "en": "terms",
+    "ar": "الشروط"
+  },
+  "The given data was invalid.": {
+    "en": "The given data was invalid.",
+    "ar": "البيانات المُدخلة غير صالحة."
+  },
+  "البيانات المُدخلة غير صالحة.": {
+    "en": "The given data was invalid.",
+    "ar": "البيانات المُدخلة غير صالحة."
+  },
+  "Server Error": {
+    "en": "Server Error",
+    "ar": "خطأ في الخادم"
+  },
+  "خطأ في الخادم": {
+    "en": "Server Error",
+    "ar": "خطأ في الخادم"
+  },
+  "Not Found": {
+    "en": "Not Found",
+    "ar": "غير موجود"
+  },
+  "غير موجود": {
+    "en": "Not Found",
+    "ar": "غير موجود"
+  },
+  "This action is unauthorized.": {
+    "en": "This action is unauthorized.",
+    "ar": "غير مصرح لك بهذا الإجراء."
+  },
+  "غير مصرح لك بهذا الإجراء.": {
+    "en": "This action is unauthorized.",
+    "ar": "غير مصرح لك بهذا الإجراء."
+  },
+  "We have emailed your password reset link.": {
+    "en": "We have emailed your password reset link.",
+    "ar": "أرسلنا رابط إعادة تعيين كلمة المرور."
+  },
+  "أرسلنا رابط إعادة تعيين كلمة المرور.": {
+    "en": "We have emailed your password reset link.",
+    "ar": "أرسلنا رابط إعادة تعيين كلمة المرور."
+  },
+  "Your password has been reset.": {
+    "en": "Your password has been reset.",
+    "ar": "تمت إعادة تعيين كلمة المرور."
+  },
+  "تمت إعادة تعيين كلمة المرور.": {
+    "en": "Your password has been reset.",
+    "ar": "تمت إعادة تعيين كلمة المرور."
+  },
+  "This password reset token is invalid.": {
+    "en": "This password reset token is invalid.",
+    "ar": "رابط إعادة تعيين كلمة المرور غير صالح."
+  },
+  "رابط إعادة تعيين كلمة المرور غير صالح.": {
+    "en": "This password reset token is invalid.",
+    "ar": "رابط إعادة تعيين كلمة المرور غير صالح."
+  },
+  "Please wait before retrying.": {
+    "en": "Please wait before retrying.",
+    "ar": "يرجى الانتظار قبل إعادة المحاولة."
+  },
+  "يرجى الانتظار قبل إعادة المحاولة.": {
+    "en": "Please wait before retrying.",
+    "ar": "يرجى الانتظار قبل إعادة المحاولة."
+  },
+  "We can't find a user with that email address.": {
+    "en": "We can't find a user with that email address.",
+    "ar": "لا يوجد مستخدم بهذا البريد الإلكتروني."
+  },
+  "لا يوجد مستخدم بهذا البريد الإلكتروني.": {
+    "en": "We can't find a user with that email address.",
+    "ar": "لا يوجد مستخدم بهذا البريد الإلكتروني."
+  },
+  "تم حفظ الرسالة في سجل البريد المحلي للعرض الأكاديمي، ولم تُرسل خارجيًا. Message saved to the local academic mail log; no external email was sent.": {
+    "en": "Message saved to the local academic mail log; no external email was sent.",
+    "ar": "تم حفظ الرسالة في سجل البريد المحلي للعرض الأكاديمي، ولم تُرسل خارجيًا."
+  },
+  "Message saved to the local academic mail log; no external email was sent.": {
+    "en": "Message saved to the local academic mail log; no external email was sent.",
+    "ar": "تم حفظ الرسالة في سجل البريد المحلي للعرض الأكاديمي، ولم تُرسل خارجيًا."
+  },
+  "تم حفظ الرسالة في سجل البريد المحلي للعرض الأكاديمي، ولم تُرسل خارجيًا.": {
+    "en": "Message saved to the local academic mail log; no external email was sent.",
+    "ar": "تم حفظ الرسالة في سجل البريد المحلي للعرض الأكاديمي، ولم تُرسل خارجيًا."
+  }
+}

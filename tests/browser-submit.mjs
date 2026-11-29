@@ -1,0 +1,24 @@
+// Lightweight actual-module test. It does not emulate layout or replace browser E2E QA.
+import assert from 'node:assert/strict';
+const handlers = {};
+const start = {value:'2026-12-10T10:00',defaultValue:'2026-12-10T10:00',addEventListener(){}};
+const end = {value:'2026-12-11T10:00',defaultValue:'2026-12-11T10:00',addEventListener(){}};
+const status = {textContent:''}, button = {disabled:false};
+const form = {elements:{start_at:start,end_at:end,accepted_total:{value:'25.000'}},dataset:{quoteUrl:'/cars/1/quote'},action:'http://127.0.0.1:8001/booking',querySelector(s){return s.includes('button') ? button : status},addEventListener(type,fn){handlers[type]=fn;}};
+let destination, requests=0, reject=false;
+const origin='http://127.0.0.1:8001';
+globalThis.location={origin,assign(url){destination=url;}};
+globalThis.window={location,addEventListener(){}};
+globalThis.document={documentElement:{lang:'en'},querySelector(s){if(s==='[data-booking-form]')return form;if(s.includes('csrf-token'))return {content:'test-token'};return null;},querySelectorAll(){return [];}};
+globalThis.FormData=class { *[Symbol.iterator](){yield ['start_at',start.value];yield ['end_at',end.value];yield ['accepted_total','25.000'];yield ['car_id','1'];yield ['terms','1'];}};
+globalThis.fetch=async (url,options)=>{requests++;if(String(url).includes('/quote'))return {ok:true,status:200,json:async()=>({total:'25.000'})};assert.equal(url,form.action);assert.equal(options.method,'POST');assert.equal(options.headers.Accept,'application/json');assert.equal(options.headers['X-CSRF-TOKEN'],'test-token');assert.equal(JSON.parse(options.body).start_at,start.value);return reject?{ok:false,status:422,json:async()=>({errors:{car_id:['Not available']}})}:{ok:true,status:201,json:async()=>({redirect:'/customer/bookings'})};};
+await import('../resources/js/rental.js');
+let prevented=false;
+reject=true;
+await handlers.submit({preventDefault(){prevented=true;}});
+assert(prevented);assert.equal(destination,undefined);assert.equal(status.textContent,'Not available');assert.equal(button.disabled,false);
+reject=false;
+await handlers.submit({preventDefault(){}});
+assert.equal(destination,origin+'/customer/bookings');assert.equal(button.disabled,true);
+const count=requests;await handlers.submit({preventDefault(){}});assert.equal(requests,count);
+console.log('PASS: Fetch validation failure, same-origin booking redirect, duplicate-submit guard');

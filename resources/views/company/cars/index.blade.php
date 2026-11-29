@@ -1,0 +1,2 @@
+@extends('layouts.company')
+@section('content')<h1>الأسطول / Fleet</h1><section class="panel" data-fleet><p role="status"></p><div data-list></div></section><a href="{{ route('company.cars.create') }}" class="button primary">إضافة سيارة / Add vehicle</a>@endsection

@@ -1,0 +1,2 @@
+@extends('layouts.public')
+@section('content')<div class="container page-space"><section class="panel"><h1>حالة الدفع / Payment status</h1><p>{{ request()->is('payments/cancel') ? 'تم إلغاء عملية الدفع. يمكنك العودة إلى الحجز والمحاولة قبل انتهاء المهلة.' : 'يتم التحقق من حالة الدفع على الخادم. لا يؤكد هذا العرض الحجز قبل اكتمال التحقق.' }}</p><a class="button primary" href="{{ route('customer.bookings') }}">الحجوزات وحالة الدفع / Bookings and payment status</a></section></div>@endsection

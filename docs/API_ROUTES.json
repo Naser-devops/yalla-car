@@ -1,0 +1,1253 @@
+[
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "sanctum/csrf-cookie",
+        "name": "sanctum.csrf-cookie",
+        "action": "Laravel\\Sanctum\\Http\\Controllers\\CsrfCookieController@show",
+        "middleware": [
+            "web"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "POST",
+        "uri": "api/v1/stripe/webhook",
+        "name": null,
+        "action": "App\\Http\\Controllers\\StripeController@webhook",
+        "middleware": [
+            "api",
+            "throttle:api"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "POST",
+        "uri": "api/v1/tokens",
+        "name": null,
+        "action": "App\\Http\\Controllers\\AuthController@token",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "throttle:login"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "POST",
+        "uri": "api/v1/profile",
+        "name": null,
+        "action": "App\\Http\\Controllers\\AccountController@update",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "api/v1/earnings",
+        "name": null,
+        "action": "App\\Http\\Controllers\\AccountController@earnings",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active",
+            "role:admin,company"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "POST",
+        "uri": "api/v1/bookings/{booking}/review",
+        "name": null,
+        "action": "App\\Http\\Controllers\\PassportController@reviewBooking",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "POST",
+        "uri": "api/v1/bookings/{booking}/inspections",
+        "name": null,
+        "action": "App\\Http\\Controllers\\PassportController@save",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "POST",
+        "uri": "api/v1/inspections/{inspection}/images",
+        "name": null,
+        "action": "App\\Http\\Controllers\\PassportController@image",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "POST",
+        "uri": "api/v1/inspections/{inspection}/confirm",
+        "name": null,
+        "action": "App\\Http\\Controllers\\PassportController@confirm",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "POST",
+        "uri": "api/v1/inspections/{inspection}/review",
+        "name": null,
+        "action": "App\\Http\\Controllers\\PassportController@review",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "api/v1/evidence/{image}",
+        "name": null,
+        "action": "App\\Http\\Controllers\\PassportController@download",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "api/v1/evidence/{image}/preview",
+        "name": null,
+        "action": "App\\Http\\Controllers\\PassportController@preview",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "api/v1/bookings/{booking}/payment-quote",
+        "name": null,
+        "action": "App\\Http\\Controllers\\StripeController@quote",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "POST",
+        "uri": "api/v1/bookings/{booking}/checkout",
+        "name": null,
+        "action": "App\\Http\\Controllers\\StripeController@checkout",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "POST",
+        "uri": "api/v1/payments/{payment}/refunds",
+        "name": null,
+        "action": "App\\Http\\Controllers\\StripeController@refund",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active",
+            "role:admin"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "api/v1/bookings",
+        "name": null,
+        "action": "App\\Http\\Controllers\\RentalController@index",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "POST",
+        "uri": "api/v1/bookings",
+        "name": null,
+        "action": "App\\Http\\Controllers\\RentalController@store",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "PATCH",
+        "uri": "api/v1/bookings/{booking}/status",
+        "name": null,
+        "action": "App\\Http\\Controllers\\RentalController@transition",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "api/v1/company/profile",
+        "name": null,
+        "action": "App\\Http\\Controllers\\CompanyWorkspaceController@profile",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active",
+            "role:company"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "PATCH",
+        "uri": "api/v1/company/profile",
+        "name": null,
+        "action": "App\\Http\\Controllers\\CompanyWorkspaceController@update",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active",
+            "role:company"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "POST",
+        "uri": "api/v1/company/agreement",
+        "name": null,
+        "action": "App\\Http\\Controllers\\CompanyWorkspaceController@agreement",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active",
+            "role:company"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "PUT",
+        "uri": "api/v1/company/bank",
+        "name": null,
+        "action": "App\\Http\\Controllers\\CompanyWorkspaceController@bank",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active",
+            "role:company"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "api/v1/company/cars",
+        "name": null,
+        "action": "App\\Http\\Controllers\\CompanyWorkspaceController@cars",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active",
+            "role:company"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "POST",
+        "uri": "api/v1/company/cars",
+        "name": null,
+        "action": "App\\Http\\Controllers\\CompanyWorkspaceController@saveCar",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active",
+            "role:company"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "PATCH",
+        "uri": "api/v1/company/cars/{car}",
+        "name": null,
+        "action": "App\\Http\\Controllers\\CompanyWorkspaceController@saveCar",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active",
+            "role:company"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "POST",
+        "uri": "api/v1/company/cars/{car}/blocks",
+        "name": null,
+        "action": "App\\Http\\Controllers\\CompanyWorkspaceController@block",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active",
+            "role:company"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "api/v1/company/cars/{car}/blocks",
+        "name": null,
+        "action": "App\\Http\\Controllers\\CompanyWorkspaceController@blocks",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active",
+            "role:company"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "DELETE",
+        "uri": "api/v1/company/cars/{car}/blocks/{block}",
+        "name": null,
+        "action": "App\\Http\\Controllers\\CompanyWorkspaceController@removeBlock",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active",
+            "role:company"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "POST",
+        "uri": "api/v1/company/cars/{car}/images",
+        "name": null,
+        "action": "App\\Http\\Controllers\\CompanyWorkspaceController@image",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active",
+            "role:company"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "api/v1/documents/{kind}/{id}/file",
+        "name": null,
+        "action": "App\\Http\\Controllers\\DocumentController@download",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "PATCH",
+        "uri": "api/v1/documents/{kind}/{id}",
+        "name": null,
+        "action": "App\\Http\\Controllers\\DocumentController@review",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active",
+            "role:admin"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "api/v1/{kind}/{id}/documents",
+        "name": null,
+        "action": "App\\Http\\Controllers\\DocumentController@index",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "POST",
+        "uri": "api/v1/{kind}/{id}/documents",
+        "name": null,
+        "action": "App\\Http\\Controllers\\DocumentController@store",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "DELETE",
+        "uri": "api/v1/tokens",
+        "name": null,
+        "action": "App\\Http\\Controllers\\AuthController@revoke",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "DELETE",
+        "uri": "api/v1/tokens/all",
+        "name": null,
+        "action": "App\\Http\\Controllers\\AuthController@revokeAll",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "api/v1/me",
+        "name": null,
+        "action": "Closure",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "PATCH",
+        "uri": "api/v1/admin/companies/{company}/agreement-offer",
+        "name": null,
+        "action": "App\\Http\\Controllers\\AgreementOfferController@update",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active",
+            "role:admin"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "api/v1/admin/banks",
+        "name": null,
+        "action": "App\\Http\\Controllers\\BankReviewController@index",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active",
+            "role:admin"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "PATCH",
+        "uri": "api/v1/admin/banks/{bank}",
+        "name": null,
+        "action": "App\\Http\\Controllers\\BankReviewController@update",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active",
+            "role:admin"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "api/v1/admin/dashboard",
+        "name": null,
+        "action": "App\\Http\\Controllers\\AdminController@dashboard",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active",
+            "role:admin"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "api/v1/admin/{kind}",
+        "name": null,
+        "action": "App\\Http\\Controllers\\AdminController@index",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active",
+            "role:admin"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "POST",
+        "uri": "api/v1/admin/{kind}",
+        "name": null,
+        "action": "App\\Http\\Controllers\\AdminController@store",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active",
+            "role:admin"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "api/v1/admin/{kind}/{id}",
+        "name": null,
+        "action": "App\\Http\\Controllers\\AdminController@show",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active",
+            "role:admin"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "PATCH",
+        "uri": "api/v1/admin/{kind}/{id}",
+        "name": null,
+        "action": "App\\Http\\Controllers\\AdminController@update",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active",
+            "role:admin"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "DELETE",
+        "uri": "api/v1/admin/{kind}/{id}",
+        "name": null,
+        "action": "App\\Http\\Controllers\\AdminController@destroy",
+        "middleware": [
+            "api",
+            "throttle:api",
+            "auth:sanctum",
+            "active",
+            "role:admin"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "up",
+        "name": null,
+        "action": "Closure",
+        "middleware": [],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "smart-finder",
+        "name": null,
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "evidence/{image}/preview",
+        "name": "evidence.preview",
+        "action": "App\\Http\\Controllers\\PassportController@preview",
+        "middleware": [
+            "web",
+            "auth",
+            "active"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "evidence/{image}/download",
+        "name": "evidence.download",
+        "action": "App\\Http\\Controllers\\PassportController@download",
+        "middleware": [
+            "web",
+            "auth",
+            "active"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "company/cars/{car}/edit",
+        "name": null,
+        "action": "Closure",
+        "middleware": [
+            "web",
+            "auth",
+            "active",
+            "role:company"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "admin/payments",
+        "name": null,
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web",
+            "auth",
+            "active",
+            "role:admin"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "bookings/{booking}/passport",
+        "name": null,
+        "action": "Closure",
+        "middleware": [
+            "web",
+            "auth",
+            "active"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "payments/success",
+        "name": null,
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web",
+            "auth",
+            "active",
+            "role:customer"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "payments/cancel",
+        "name": null,
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web",
+            "auth",
+            "active",
+            "role:customer"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "POST",
+        "uri": "login",
+        "name": null,
+        "action": "App\\Http\\Controllers\\AuthController@login",
+        "middleware": [
+            "web",
+            "throttle:login"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "POST",
+        "uri": "register",
+        "name": null,
+        "action": "App\\Http\\Controllers\\AuthController@register",
+        "middleware": [
+            "web",
+            "throttle:login"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "POST",
+        "uri": "company/register",
+        "name": "company.register.store",
+        "action": "App\\Http\\Controllers\\AuthController@register",
+        "middleware": [
+            "web",
+            "throttle:login"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "POST",
+        "uri": "logout",
+        "name": null,
+        "action": "App\\Http\\Controllers\\AuthController@logout",
+        "middleware": [
+            "web",
+            "auth"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "POST",
+        "uri": "forgot-password",
+        "name": null,
+        "action": "App\\Http\\Controllers\\AuthController@forgot",
+        "middleware": [
+            "web",
+            "throttle:login"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "POST",
+        "uri": "reset-password",
+        "name": null,
+        "action": "App\\Http\\Controllers\\AuthController@reset",
+        "middleware": [
+            "web",
+            "throttle:login"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "forgot-password",
+        "name": null,
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "reset-password/{token}",
+        "name": "password.reset",
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "/",
+        "name": "home",
+        "action": "App\\Http\\Controllers\\MarketplaceController@home",
+        "middleware": [
+            "web"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "cars",
+        "name": "cars.index",
+        "action": "App\\Http\\Controllers\\MarketplaceController@index",
+        "middleware": [
+            "web"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "cars/details",
+        "name": "cars.show",
+        "action": "App\\Http\\Controllers\\MarketplaceController@show",
+        "middleware": [
+            "web"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "cars/{car}/quote",
+        "name": null,
+        "action": "App\\Http\\Controllers\\MarketplaceController@rentalQuote",
+        "middleware": [
+            "web",
+            "throttle:api"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "about",
+        "name": "about",
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "contact",
+        "name": "contact",
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "POST",
+        "uri": "contact",
+        "name": null,
+        "action": "App\\Http\\Controllers\\ContactController@store",
+        "middleware": [
+            "web",
+            "throttle:5,1"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "faq",
+        "name": "faq",
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "for-companies",
+        "name": "for-companies",
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "terms",
+        "name": "terms",
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "privacy",
+        "name": "privacy",
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "login",
+        "name": "login",
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "register",
+        "name": "register",
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "booking",
+        "name": "booking",
+        "action": "App\\Http\\Controllers\\MarketplaceController@booking",
+        "middleware": [
+            "web",
+            "auth",
+            "active",
+            "role:customer"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "customer/bookings",
+        "name": "customer.bookings",
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web",
+            "auth",
+            "active",
+            "role:customer"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "customer/profile",
+        "name": "customer.profile",
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web",
+            "auth",
+            "active",
+            "role:customer"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "company/register",
+        "name": "company.register",
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "company/pending-approval",
+        "name": "company.pending",
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web",
+            "auth",
+            "active",
+            "role:company"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "company/dashboard",
+        "name": "company.dashboard",
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web",
+            "auth",
+            "active",
+            "role:company"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "company/cars",
+        "name": "company.cars",
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web",
+            "auth",
+            "active",
+            "role:company"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "company/cars/create",
+        "name": "company.cars.create",
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web",
+            "auth",
+            "active",
+            "role:company"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "company/bookings",
+        "name": "company.bookings",
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web",
+            "auth",
+            "active",
+            "role:company"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "company/earnings",
+        "name": "company.earnings",
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web",
+            "auth",
+            "active",
+            "role:company"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "admin/login",
+        "name": "admin.login",
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "admin/dashboard",
+        "name": "admin.dashboard",
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web",
+            "auth",
+            "active",
+            "role:admin"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "admin/companies/approvals",
+        "name": "admin.approvals",
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web",
+            "auth",
+            "active",
+            "role:admin"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "admin/companies",
+        "name": "admin.companies",
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web",
+            "auth",
+            "active",
+            "role:admin"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "admin/cars",
+        "name": "admin.cars",
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web",
+            "auth",
+            "active",
+            "role:admin"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "admin/users",
+        "name": "admin.users",
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web",
+            "auth",
+            "active",
+            "role:admin"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "admin/bookings",
+        "name": "admin.bookings",
+        "action": "\\Illuminate\\Routing\\ViewController",
+        "middleware": [
+            "web",
+            "auth",
+            "active",
+            "role:admin"
+        ],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
+        "uri": "storage/{path}",
+        "name": "storage.local",
+        "action": "Closure",
+        "middleware": [],
+        "path": null
+    },
+    {
+        "domain": null,
+        "method": "PUT",
+        "uri": "storage/{path}",
+        "name": "storage.local.upload",
+        "action": "Closure",
+        "middleware": [],
+        "path": null
+    }
+]

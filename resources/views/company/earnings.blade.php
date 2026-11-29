@@ -1,0 +1,2 @@
+@extends('layouts.company')
+@section('content')<div class="page-heading"><h1>الإيرادات / Revenue</h1></div><section class="panel" data-earnings><p role="status"></p><dl class="spec-grid"></dl></section>@endsection

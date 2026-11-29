@@ -1,0 +1,2 @@
+<div class="preferences"><button type="button" class="icon-button" data-theme-toggle aria-label="Switch theme" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20.9 13.4A9 9 0 0 1 10.6 3.1 9 9 0 1 0 20.9 13.4Z"/></svg></button><button type="button" class="icon-button language" data-language-toggle aria-label="Switch language">EN</button>
+</div>

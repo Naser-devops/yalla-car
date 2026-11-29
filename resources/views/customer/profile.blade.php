@@ -1,0 +1,2 @@
+@extends('layouts.public')
+@section('content')<div class="container page-space"><div class="page-heading"><h1>الملف الشخصي / Profile</h1></div><section class="panel"><form data-api-form action="/api/v1/profile" method="post" class="form-grid">@foreach(['name','email','phone'] as $field)<div class="field"><label>{{ $field }}<input name="{{ $field }}" value="{{ auth()->user()->$field }}" required></label></div>@endforeach<p role="status"></p><button type="submit" class="button primary">حفظ / Save</button></form></section></div>@endsection
