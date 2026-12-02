@@ -1,4 +1,3 @@
-[README (3).md](https://github.com/user-attachments/files/35753476/README.3.md)
 <div align="center">
 
 # YALLA CAR
