@@ -317,6 +317,14 @@ yalla-car/
 | [Maintenance Release](docs/MAINTENANCE_RELEASE.md) | Latest documented repair scope and acceptance gates |
 | [Startup & Repair](docs/REPAIR_RELEASE.md) | Existing-installation guidance |
 
+## Deployment
+
+Serve Laravel from the `public/` directory over HTTPS. Configure an isolated MySQL or MariaDB database, a unique application key, writable storage, and secure session cookies through host environment variables. The migration suite uses database constraints that require MySQL or MariaDB. A PHP host is required for the application and API. GitHub Pages can host static documentation.
+
+Build the Vite assets with `npm ci` and `npm run build`, then install Composer production dependencies and run `php artisan migrate --force` against the isolated demo database. Configure the queue worker if you enable asynchronous mail and notifications. Use test-mode Stripe keys and the test webhook signing secret on the server.
+
+The included demo seeders are restricted to a local environment and contain known test credentials. Keep those accounts private. For a public evaluation, generate dedicated low-privilege demo accounts in the isolated database, use synthetic rentals and documents, and keep admin, company onboarding records, and storage private. Check login, vehicle search, booking, authorization and Stripe test checkout on the HTTPS URL before listing it.
+
 ## Project Status
 
 YALLA CAR is an individual academic full-stack portfolio project developed as a Masterpiece at Orange Coding Academy. Its published implementation demonstrates the marketplace's principal workflows. External payment acceptance, complete localization and browser QA, scalability testing, and production security review remain release prerequisites. A public production deployment is not claimed here.
