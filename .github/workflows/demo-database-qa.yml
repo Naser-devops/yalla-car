@@ -1,0 +1,65 @@
+name: Demo database QA
+
+on:
+  push:
+    branches:
+      - portfolio/demo-readiness
+
+permissions:
+  contents: read
+
+jobs:
+  mariadb:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    services:
+      database:
+        image: mariadb:11.4
+        env:
+          MARIADB_RANDOM_ROOT_PASSWORD: "1"
+          MARIADB_DATABASE: yalla_car_test
+          MARIADB_USER: portfolio_ci
+          MARIADB_PASSWORD: portfolio_ci_only
+        ports:
+          - 33306:3306
+        options: >-
+          --health-cmd "healthcheck.sh --connect --innodb_initialized"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 12
+
+    env:
+      APP_ENV: testing
+      DB_CONNECTION: mysql
+      DB_HOST: 127.0.0.1
+      DB_PORT: 33306
+      DB_DATABASE: yalla_car_test
+      DB_USERNAME: portfolio_ci
+      DB_PASSWORD: portfolio_ci_only
+      MAIL_MAILER: array
+      QUEUE_CONNECTION: sync
+
+    steps:
+      - name: Check out the review branch
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Install dependencies and build the frontend
+        run: |
+          if php --ri xdebug >/dev/null 2>&1; then sudo phpdismod -s cli xdebug; fi
+          composer install --no-interaction --prefer-dist --no-progress
+          npm ci --no-audit --no-fund
+          npm run build
+
+      - name: Initialize the isolated database
+        run: |
+          cp .env.example .env
+          php artisan key:generate
+          php artisan migrate --force
+
+      - name: Run PHP and MariaDB verification
+        run: |
+          php artisan test --compact
+          php tests/concurrency.php
+          php tests/migration-portability.php
