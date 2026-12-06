@@ -47,6 +47,7 @@ jobs:
 
       - name: Install dependencies and build the frontend
         run: |
+          if php --ri xdebug >/dev/null 2>&1; then sudo phpdismod -s cli xdebug; fi
           composer install --no-interaction --prefer-dist --no-progress
           npm ci --no-audit --no-fund
           npm run build
